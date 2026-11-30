@@ -929,5 +929,30 @@
     "sl": 207.74440138307799,
     "tp": 209.73281029478915,
     "dist_sl": 1.3256059411407686
+  },
+  {
+    "activo": "XAUUSD",
+    "tf": "H4",
+    "params": {
+      "ema": 50,
+      "adx_min": 0,
+      "sl_atr": 2.5,
+      "tp_r": 2.0,
+      "sentido": "ambos",
+      "ruptura_n": 20,
+      "rsi_nivel": 25,
+      "orb_hora": 9,
+      "max_velas": 10,
+      "franja": false,
+      "entrada": "ruptura"
+    },
+    "clave": "(('adx_min', 0), ('ema', 50), ('entrada', 'ruptura'), ('franja', False), ('max_velas', 10), ('orb_hora', 9), ('rsi_nivel', 25), ('ruptura_n', 20), ('sentido', 'ambos'), ('sl_atr', 2.5), ('tp_r', 2.0))",
+    "estado": "abierta",
+    "vela": "2026-11-29 20:00:00",
+    "dir": "LARGO",
+    "entrada": 3709.0,
+    "sl": 3583.4056641300563,
+    "tp": 3960.188671739888,
+    "dist_sl": 125.59433586994395
   }
 ]
