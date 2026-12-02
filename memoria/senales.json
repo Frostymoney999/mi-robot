@@ -948,12 +948,38 @@
       "entrada": "ruptura"
     },
     "clave": "(('adx_min', 0), ('ema', 50), ('entrada', 'ruptura'), ('franja', False), ('max_velas', 10), ('orb_hora', 9), ('rsi_nivel', 25), ('ruptura_n', 20), ('sentido', 'ambos'), ('sl_atr', 2.5), ('tp_r', 2.0))",
-    "estado": "abierta",
+    "estado": "cerrada",
     "vela": "2026-11-29 20:00:00",
     "dir": "LARGO",
     "entrada": 3709.0,
     "sl": 3583.4056641300563,
     "tp": 3960.188671739888,
-    "dist_sl": 125.59433586994395
+    "dist_sl": 125.59433586994395,
+    "R": -0.714
+  },
+  {
+    "activo": "GBPJPY",
+    "tf": "H4",
+    "params": {
+      "ema": 50,
+      "adx_min": 0,
+      "sl_atr": 2.5,
+      "tp_r": 0.5,
+      "sentido": "largos",
+      "ruptura_n": 10,
+      "rsi_nivel": 35,
+      "orb_hora": 15,
+      "max_velas": 100,
+      "franja": false,
+      "entrada": "apoyo"
+    },
+    "clave": "(('adx_min', 0), ('ema', 50), ('entrada', 'apoyo'), ('franja', False), ('max_velas', 100), ('orb_hora', 15), ('rsi_nivel', 35), ('ruptura_n', 10), ('sentido', 'largos'), ('sl_atr', 2.5), ('tp_r', 0.5))",
+    "estado": "abierta",
+    "vela": "2026-12-02 04:00:00",
+    "dir": "LARGO",
+    "entrada": 209.4010009765625,
+    "sl": 208.16265393224367,
+    "tp": 210.0201744987219,
+    "dist_sl": 1.2383470443188198
   }
 ]
