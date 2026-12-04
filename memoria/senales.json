@@ -983,5 +983,30 @@
     "tp": 210.0201744987219,
     "dist_sl": 1.2383470443188198,
     "R": 0.476
+  },
+  {
+    "activo": "NDX100",
+    "tf": "H4",
+    "params": {
+      "ema": 20,
+      "adx_min": 0,
+      "sl_atr": 1.0,
+      "tp_r": 0.75,
+      "sentido": "cortos",
+      "ruptura_n": 10,
+      "rsi_nivel": 25,
+      "orb_hora": 15,
+      "max_velas": 10,
+      "franja": false,
+      "entrada": "inside"
+    },
+    "clave": "(('adx_min', 0), ('ema', 20), ('entrada', 'inside'), ('franja', False), ('max_velas', 10), ('orb_hora', 15), ('rsi_nivel', 25), ('ruptura_n', 10), ('sentido', 'cortos'), ('sl_atr', 1.0), ('tp_r', 0.75))",
+    "estado": "abierta",
+    "vela": "2026-12-04 12:00:00",
+    "dir": "CORTO",
+    "entrada": 27047.77734375,
+    "sl": 27430.908126770843,
+    "tp": 26760.429256484367,
+    "dist_sl": 383.13078302084153
   }
 ]
