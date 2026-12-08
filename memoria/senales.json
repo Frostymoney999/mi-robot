@@ -1001,13 +1001,14 @@
       "entrada": "inside"
     },
     "clave": "(('adx_min', 0), ('ema', 20), ('entrada', 'inside'), ('franja', False), ('max_velas', 10), ('orb_hora', 15), ('rsi_nivel', 25), ('ruptura_n', 10), ('sentido', 'cortos'), ('sl_atr', 1.0), ('tp_r', 0.75))",
-    "estado": "abierta",
+    "estado": "cerrada",
     "vela": "2026-12-04 12:00:00",
     "dir": "CORTO",
     "entrada": 27047.77734375,
     "sl": 27430.908126770843,
     "tp": 26760.429256484367,
-    "dist_sl": 383.13078302084153
+    "dist_sl": 383.13078302084153,
+    "R": 1.323
   },
   {
     "activo": "GBPJPY",
@@ -1033,5 +1034,30 @@
     "sl": 207.70235318020184,
     "tp": 209.57233110032877,
     "dist_sl": 1.2466519467512722
+  },
+  {
+    "activo": "BTCUSD",
+    "tf": "H4",
+    "params": {
+      "ema": 20,
+      "adx_min": 30,
+      "sl_atr": 2.5,
+      "tp_r": 1.5,
+      "sentido": "ambos",
+      "ruptura_n": 20,
+      "rsi_nivel": 35,
+      "orb_hora": 9,
+      "max_velas": 50,
+      "franja": false,
+      "entrada": "inside"
+    },
+    "clave": "(('adx_min', 30), ('ema', 20), ('entrada', 'inside'), ('franja', False), ('max_velas', 50), ('orb_hora', 9), ('rsi_nivel', 35), ('ruptura_n', 20), ('sentido', 'ambos'), ('sl_atr', 2.5), ('tp_r', 1.5))",
+    "estado": "abierta",
+    "vela": "2026-12-08 00:00:00",
+    "dir": "CORTO",
+    "entrada": 47025.69140625,
+    "sl": 51382.95704033077,
+    "tp": 40489.79295512884,
+    "dist_sl": 4357.2656340807725
   }
 ]
