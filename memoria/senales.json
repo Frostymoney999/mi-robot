@@ -1027,13 +1027,14 @@
       "entrada": "apoyo"
     },
     "clave": "(('adx_min', 0), ('ema', 50), ('entrada', 'apoyo'), ('franja', False), ('max_velas', 100), ('orb_hora', 15), ('rsi_nivel', 35), ('ruptura_n', 10), ('sentido', 'largos'), ('sl_atr', 2.5), ('tp_r', 0.5))",
-    "estado": "abierta",
+    "estado": "cerrada",
     "vela": "2026-12-07 00:00:00",
     "dir": "LARGO",
     "entrada": 208.94900512695312,
     "sl": 207.70235318020184,
     "tp": 209.57233110032877,
-    "dist_sl": 1.2466519467512722
+    "dist_sl": 1.2466519467512722,
+    "R": 0.476
   },
   {
     "activo": "BTCUSD",
