@@ -1085,5 +1085,80 @@
     "sl": 0.8413553543245498,
     "tp": 0.7318446330869492,
     "dist_sl": 0.05475536061880025
+  },
+  {
+    "activo": "XAUUSD",
+    "tf": "H4",
+    "params": {
+      "ema": 50,
+      "adx_min": 0,
+      "sl_atr": 3.0,
+      "tp_r": 1.0,
+      "sentido": "ambos",
+      "ruptura_n": 20,
+      "rsi_nivel": 35,
+      "orb_hora": 15,
+      "max_velas": 10,
+      "franja": false,
+      "entrada": "ruptura"
+    },
+    "clave": "(('adx_min', 0), ('ema', 50), ('entrada', 'ruptura'), ('franja', False), ('max_velas', 10), ('orb_hora', 15), ('rsi_nivel', 35), ('ruptura_n', 20), ('sentido', 'ambos'), ('sl_atr', 3.0), ('tp_r', 1.0))",
+    "estado": "abierta",
+    "vela": "2026-12-10 20:00:00",
+    "dir": "CORTO",
+    "entrada": 3687.10009765625,
+    "sl": 3842.033289725634,
+    "tp": 3532.166905586866,
+    "dist_sl": 154.93319206938372
+  },
+  {
+    "activo": "BTCUSD",
+    "tf": "H1",
+    "params": {
+      "ema": 200,
+      "adx_min": 30,
+      "sl_atr": 3.0,
+      "tp_r": 0.75,
+      "sentido": "cortos",
+      "ruptura_n": 20,
+      "rsi_nivel": 35,
+      "orb_hora": 9,
+      "max_velas": 100,
+      "franja": true,
+      "entrada": "ruptura"
+    },
+    "clave": "(('adx_min', 30), ('ema', 200), ('entrada', 'ruptura'), ('franja', True), ('max_velas', 100), ('orb_hora', 9), ('rsi_nivel', 35), ('ruptura_n', 20), ('sentido', 'cortos'), ('sl_atr', 3.0), ('tp_r', 0.75))",
+    "estado": "abierta",
+    "vela": "2026-12-11 02:00:00",
+    "dir": "CORTO",
+    "entrada": 46703.28125,
+    "sl": 48277.3906619486,
+    "tp": 45522.69919103855,
+    "dist_sl": 1574.1094119486024
+  },
+  {
+    "activo": "GBPJPY",
+    "tf": "D1",
+    "params": {
+      "ema": 50,
+      "adx_min": 0,
+      "sl_atr": 1.0,
+      "tp_r": 0.75,
+      "sentido": "largos",
+      "ruptura_n": 55,
+      "rsi_nivel": 35,
+      "orb_hora": 15,
+      "max_velas": 20,
+      "franja": false,
+      "entrada": "cruce"
+    },
+    "clave": "(('adx_min', 0), ('ema', 50), ('entrada', 'cruce'), ('franja', False), ('max_velas', 20), ('orb_hora', 15), ('rsi_nivel', 35), ('ruptura_n', 55), ('sentido', 'largos'), ('sl_atr', 1.0), ('tp_r', 0.75))",
+    "estado": "abierta",
+    "vela": "2026-12-10 00:00:00",
+    "dir": "LARGO",
+    "entrada": 210.22900390625,
+    "sl": 208.8836744496643,
+    "tp": 211.23800099868927,
+    "dist_sl": 1.3453294565856853
   }
 ]
