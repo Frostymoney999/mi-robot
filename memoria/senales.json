@@ -1078,13 +1078,14 @@
       "entrada": "inside"
     },
     "clave": "(('adx_min', 0), ('ema', 200), ('entrada', 'inside'), ('franja', False), ('max_velas', 20), ('orb_hora', 9), ('rsi_nivel', 40), ('ruptura_n', 55), ('sentido', 'cortos'), ('sl_atr', 2.5), ('tp_r', 1.0))",
-    "estado": "abierta",
+    "estado": "cerrada",
     "vela": "2026-12-09 00:00:00",
     "dir": "CORTO",
     "entrada": 0.7865999937057495,
     "sl": 0.8413553543245498,
     "tp": 0.7318446330869492,
-    "dist_sl": 0.05475536061880025
+    "dist_sl": 0.05475536061880025,
+    "R": 0.047
   },
   {
     "activo": "XAUUSD",
@@ -1160,5 +1161,55 @@
     "sl": 208.8836744496643,
     "tp": 211.23800099868927,
     "dist_sl": 1.3453294565856853
+  },
+  {
+    "activo": "EURUSD",
+    "tf": "D1",
+    "params": {
+      "ema": 20,
+      "adx_min": 0,
+      "sl_atr": 2.5,
+      "tp_r": 0.5,
+      "sentido": "ambos",
+      "ruptura_n": 10,
+      "rsi_nivel": 40,
+      "orb_hora": 9,
+      "max_velas": 50,
+      "franja": false,
+      "entrada": "macd"
+    },
+    "clave": "(('adx_min', 0), ('ema', 20), ('entrada', 'macd'), ('franja', False), ('max_velas', 50), ('orb_hora', 9), ('rsi_nivel', 40), ('ruptura_n', 10), ('sentido', 'ambos'), ('sl_atr', 2.5), ('tp_r', 0.5))",
+    "estado": "abierta",
+    "vela": "2026-12-11 00:00:00",
+    "dir": "CORTO",
+    "entrada": 1.0761945247650146,
+    "sl": 1.0944651124777698,
+    "tp": 1.067059230908637,
+    "dist_sl": 0.018270587712755203
+  },
+  {
+    "activo": "XAUUSD",
+    "tf": "H1",
+    "params": {
+      "ema": 50,
+      "adx_min": 0,
+      "sl_atr": 1.5,
+      "tp_r": 1.0,
+      "sentido": "cortos",
+      "ruptura_n": 20,
+      "rsi_nivel": 35,
+      "orb_hora": 9,
+      "max_velas": 20,
+      "franja": false,
+      "entrada": "macd"
+    },
+    "clave": "(('adx_min', 0), ('ema', 50), ('entrada', 'macd'), ('franja', False), ('max_velas', 20), ('orb_hora', 9), ('rsi_nivel', 35), ('ruptura_n', 20), ('sentido', 'cortos'), ('sl_atr', 1.5), ('tp_r', 1.0))",
+    "estado": "abierta",
+    "vela": "2026-12-14 06:00:00",
+    "dir": "CORTO",
+    "entrada": 3731.39990234375,
+    "sl": 3759.991213411221,
+    "tp": 3702.808591276279,
+    "dist_sl": 28.591311067470944
   }
 ]
