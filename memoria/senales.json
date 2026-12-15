@@ -1104,13 +1104,14 @@
       "entrada": "ruptura"
     },
     "clave": "(('adx_min', 0), ('ema', 50), ('entrada', 'ruptura'), ('franja', False), ('max_velas', 10), ('orb_hora', 15), ('rsi_nivel', 35), ('ruptura_n', 20), ('sentido', 'ambos'), ('sl_atr', 3.0), ('tp_r', 1.0))",
-    "estado": "abierta",
+    "estado": "cerrada",
     "vela": "2026-12-10 20:00:00",
     "dir": "CORTO",
     "entrada": 3687.10009765625,
     "sl": 3842.033289725634,
     "tp": 3532.166905586866,
-    "dist_sl": 154.93319206938372
+    "dist_sl": 154.93319206938372,
+    "R": -0.164
   },
   {
     "activo": "BTCUSD",
