@@ -1053,13 +1053,14 @@
       "entrada": "inside"
     },
     "clave": "(('adx_min', 30), ('ema', 20), ('entrada', 'inside'), ('franja', False), ('max_velas', 50), ('orb_hora', 9), ('rsi_nivel', 35), ('ruptura_n', 20), ('sentido', 'ambos'), ('sl_atr', 2.5), ('tp_r', 1.5))",
-    "estado": "abierta",
+    "estado": "cerrada",
     "vela": "2026-12-08 00:00:00",
     "dir": "CORTO",
     "entrada": 47025.69140625,
     "sl": 51382.95704033077,
     "tp": 40489.79295512884,
-    "dist_sl": 4357.2656340807725
+    "dist_sl": 4357.2656340807725,
+    "R": 0.704
   },
   {
     "activo": "XRPUSD",
@@ -1230,12 +1231,38 @@
       "entrada": "macd"
     },
     "clave": "(('adx_min', 0), ('ema', 50), ('entrada', 'macd'), ('franja', False), ('max_velas', 20), ('orb_hora', 9), ('rsi_nivel', 35), ('ruptura_n', 20), ('sentido', 'cortos'), ('sl_atr', 1.5), ('tp_r', 1.0))",
-    "estado": "abierta",
+    "estado": "cerrada",
     "vela": "2026-12-16 00:00:00",
     "dir": "CORTO",
     "entrada": 3718.5,
     "sl": 3742.973845530579,
     "tp": 3694.026154469421,
-    "dist_sl": 24.473845530579304
+    "dist_sl": 24.473845530579304,
+    "R": 0.986
+  },
+  {
+    "activo": "NDX100",
+    "tf": "H1",
+    "params": {
+      "ema": 50,
+      "adx_min": 0,
+      "sl_atr": 3.0,
+      "tp_r": 0.5,
+      "sentido": "cortos",
+      "ruptura_n": 55,
+      "rsi_nivel": 25,
+      "orb_hora": 9,
+      "max_velas": 10,
+      "franja": false,
+      "entrada": "cruce"
+    },
+    "clave": "(('adx_min', 0), ('ema', 50), ('entrada', 'cruce'), ('franja', False), ('max_velas', 10), ('orb_hora', 9), ('rsi_nivel', 25), ('ruptura_n', 55), ('sentido', 'cortos'), ('sl_atr', 3.0), ('tp_r', 0.5))",
+    "estado": "abierta",
+    "vela": "2026-12-16 20:30:00",
+    "dir": "CORTO",
+    "entrada": 26229.82421875,
+    "sl": 26838.559134461757,
+    "tp": 25925.45676089412,
+    "dist_sl": 608.7349157117582
   }
 ]
