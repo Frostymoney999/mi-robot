@@ -1292,5 +1292,30 @@
     "sl": 1.074253539576159,
     "tp": 1.0701599414139598,
     "dist_sl": 0.0016374392648796539
+  },
+  {
+    "activo": "BTCUSD",
+    "tf": "H1",
+    "params": {
+      "ema": 200,
+      "adx_min": 30,
+      "sl_atr": 2.0,
+      "tp_r": 1.0,
+      "sentido": "cortos",
+      "ruptura_n": 20,
+      "rsi_nivel": 35,
+      "orb_hora": 15,
+      "max_velas": 20,
+      "franja": true,
+      "entrada": "ruptura"
+    },
+    "clave": "(('adx_min', 30), ('ema', 200), ('entrada', 'ruptura'), ('franja', True), ('max_velas', 20), ('orb_hora', 15), ('rsi_nivel', 35), ('ruptura_n', 20), ('sentido', 'cortos'), ('sl_atr', 2.0), ('tp_r', 1.0))",
+    "estado": "abierta",
+    "vela": "2026-12-18 13:00:00",
+    "dir": "CORTO",
+    "entrada": 44052.91015625,
+    "sl": 44933.05224899081,
+    "tp": 43172.76806350919,
+    "dist_sl": 880.1420927408138
   }
 ]
