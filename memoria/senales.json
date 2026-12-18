@@ -1285,13 +1285,14 @@
       "entrada": "macd"
     },
     "clave": "(('adx_min', 20), ('ema', 100), ('entrada', 'macd'), ('franja', False), ('max_velas', 50), ('orb_hora', 15), ('rsi_nivel', 40), ('ruptura_n', 20), ('sentido', 'cortos'), ('sl_atr', 1.5), ('tp_r', 1.5))",
-    "estado": "abierta",
+    "estado": "cerrada",
     "vela": "2026-12-18 07:00:00",
     "dir": "CORTO",
     "entrada": 1.0726161003112793,
     "sl": 1.074253539576159,
     "tp": 1.0701599414139598,
-    "dist_sl": 0.0016374392648796539
+    "dist_sl": 0.0016374392648796539,
+    "R": 1.427
   },
   {
     "activo": "BTCUSD",
