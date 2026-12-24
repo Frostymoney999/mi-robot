@@ -1395,5 +1395,55 @@
     "sl": 26853.214104892057,
     "tp": 28420.26697099147,
     "dist_sl": 1044.701910732943
+  },
+  {
+    "activo": "EURJPY",
+    "tf": "H4",
+    "params": {
+      "ema": 50,
+      "adx_min": 15,
+      "sl_atr": 1.5,
+      "tp_r": 0.75,
+      "sentido": "ambos",
+      "ruptura_n": 10,
+      "rsi_nivel": 35,
+      "orb_hora": 9,
+      "max_velas": 10,
+      "franja": false,
+      "entrada": "apoyo"
+    },
+    "clave": "(('adx_min', 15), ('ema', 50), ('entrada', 'apoyo'), ('franja', False), ('max_velas', 10), ('orb_hora', 9), ('rsi_nivel', 35), ('ruptura_n', 10), ('sentido', 'ambos'), ('sl_atr', 1.5), ('tp_r', 0.75))",
+    "estado": "abierta",
+    "vela": "2026-12-24 12:00:00",
+    "dir": "LARGO",
+    "entrada": 173.34800720214844,
+    "sl": 172.78624137563813,
+    "tp": 173.76933157203118,
+    "dist_sl": 0.5617658265103185
+  },
+  {
+    "activo": "GBPJPY",
+    "tf": "H4",
+    "params": {
+      "ema": 50,
+      "adx_min": 0,
+      "sl_atr": 2.5,
+      "tp_r": 0.5,
+      "sentido": "largos",
+      "ruptura_n": 10,
+      "rsi_nivel": 35,
+      "orb_hora": 15,
+      "max_velas": 100,
+      "franja": false,
+      "entrada": "apoyo"
+    },
+    "clave": "(('adx_min', 0), ('ema', 50), ('entrada', 'apoyo'), ('franja', False), ('max_velas', 100), ('orb_hora', 15), ('rsi_nivel', 35), ('ruptura_n', 10), ('sentido', 'largos'), ('sl_atr', 2.5), ('tp_r', 0.5))",
+    "estado": "abierta",
+    "vela": "2026-12-24 12:00:00",
+    "dir": "LARGO",
+    "entrada": 207.1929931640625,
+    "sl": 205.86248096642893,
+    "tp": 207.8582492628793,
+    "dist_sl": 1.3305121976335692
   }
 ]
