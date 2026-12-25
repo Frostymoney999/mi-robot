@@ -1445,5 +1445,30 @@
     "sl": 205.86248096642893,
     "tp": 207.8582492628793,
     "dist_sl": 1.3305121976335692
+  },
+  {
+    "activo": "EURJPY",
+    "tf": "H4",
+    "params": {
+      "ema": 50,
+      "adx_min": 15,
+      "sl_atr": 1.5,
+      "tp_r": 0.75,
+      "sentido": "ambos",
+      "ruptura_n": 10,
+      "rsi_nivel": 35,
+      "orb_hora": 9,
+      "max_velas": 10,
+      "franja": false,
+      "entrada": "apoyo"
+    },
+    "clave": "(('adx_min', 15), ('ema', 50), ('entrada', 'apoyo'), ('franja', False), ('max_velas', 10), ('orb_hora', 9), ('rsi_nivel', 35), ('ruptura_n', 10), ('sentido', 'ambos'), ('sl_atr', 1.5), ('tp_r', 0.75))",
+    "estado": "abierta",
+    "vela": "2026-12-25 04:00:00",
+    "dir": "CORTO",
+    "entrada": 173.01800537109375,
+    "sl": 173.61428652197904,
+    "tp": 172.57079450792978,
+    "dist_sl": 0.5962811508852811
   }
 ]
