@@ -1413,13 +1413,14 @@
       "entrada": "apoyo"
     },
     "clave": "(('adx_min', 15), ('ema', 50), ('entrada', 'apoyo'), ('franja', False), ('max_velas', 10), ('orb_hora', 9), ('rsi_nivel', 35), ('ruptura_n', 10), ('sentido', 'ambos'), ('sl_atr', 1.5), ('tp_r', 0.75))",
-    "estado": "abierta",
+    "estado": "cerrada",
     "vela": "2026-12-24 12:00:00",
     "dir": "LARGO",
     "entrada": 173.34800720214844,
     "sl": 172.78624137563813,
     "tp": 173.76933157203118,
-    "dist_sl": 0.5617658265103185
+    "dist_sl": 0.5617658265103185,
+    "R": -1.036
   },
   {
     "activo": "GBPJPY",
@@ -1470,5 +1471,55 @@
     "sl": 173.61428652197904,
     "tp": 172.57079450792978,
     "dist_sl": 0.5962811508852811
+  },
+  {
+    "activo": "ETHUSD",
+    "tf": "H4",
+    "params": {
+      "ema": 200,
+      "adx_min": 20,
+      "sl_atr": 1.5,
+      "tp_r": 0.5,
+      "sentido": "ambos",
+      "ruptura_n": 55,
+      "rsi_nivel": 35,
+      "orb_hora": 9,
+      "max_velas": 100,
+      "franja": false,
+      "entrada": "apoyo"
+    },
+    "clave": "(('adx_min', 20), ('ema', 200), ('entrada', 'apoyo'), ('franja', False), ('max_velas', 100), ('orb_hora', 9), ('rsi_nivel', 35), ('ruptura_n', 55), ('sentido', 'ambos'), ('sl_atr', 1.5), ('tp_r', 0.5))",
+    "estado": "abierta",
+    "vela": "2026-12-25 12:00:00",
+    "dir": "CORTO",
+    "entrada": 1573.489990234375,
+    "sl": 1626.7333631636718,
+    "tp": 1546.8683037697265,
+    "dist_sl": 53.243372929296875
+  },
+  {
+    "activo": "GBPJPY",
+    "tf": "H4",
+    "params": {
+      "ema": 50,
+      "adx_min": 0,
+      "sl_atr": 2.5,
+      "tp_r": 0.5,
+      "sentido": "largos",
+      "ruptura_n": 10,
+      "rsi_nivel": 35,
+      "orb_hora": 15,
+      "max_velas": 100,
+      "franja": false,
+      "entrada": "apoyo"
+    },
+    "clave": "(('adx_min', 0), ('ema', 50), ('entrada', 'apoyo'), ('franja', False), ('max_velas', 100), ('orb_hora', 15), ('rsi_nivel', 35), ('ruptura_n', 10), ('sentido', 'largos'), ('sl_atr', 2.5), ('tp_r', 0.5))",
+    "estado": "abierta",
+    "vela": "2026-12-25 08:00:00",
+    "dir": "LARGO",
+    "entrada": 207.16099548339844,
+    "sl": 205.69379745614958,
+    "tp": 207.89459449702287,
+    "dist_sl": 1.4671980272488647
   }
 ]
