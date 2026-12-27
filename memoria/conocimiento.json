@@ -1,6 +1,6 @@
 {
   "EURUSD_D1": {
-    "actualizado": "2026-12-20T20:52",
+    "actualizado": "2026-12-27T21:39",
     "params": {
       "ema": 20,
       "adx_min": 0,
@@ -17,103 +17,103 @@
     "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 75,
-      "esperanza": -0.121,
-      "acierto": 0.52,
-      "gana_med": 0.63,
-      "pierde_med": -0.935,
-      "pf": 0.73,
-      "max_dd": 18.569,
-      "sqn": -1.224,
-      "total_R": -9.084
+      "n": 70,
+      "esperanza": -0.182,
+      "acierto": 0.514,
+      "gana_med": 0.591,
+      "pierde_med": -1.001,
+      "pf": 0.625,
+      "max_dd": 16.236,
+      "sqn": -1.88,
+      "total_R": -12.765
     },
     "monte_carlo": {
-      "p5_esperanza": -0.278,
-      "prob_positiva": 0.114
+      "p5_esperanza": -0.341,
+      "prob_positiva": 0.028
     },
     "historico_completo": {
       "n": 83,
-      "esperanza": 0.101,
-      "acierto": 0.735,
-      "gana_med": 0.502,
+      "esperanza": 0.121,
+      "acierto": 0.747,
+      "gana_med": 0.503,
       "pierde_med": -1.009,
-      "pf": 1.379,
-      "max_dd": 5.134,
-      "sqn": 1.376,
-      "total_R": 8.422
+      "pf": 1.472,
+      "max_dd": 4.594,
+      "sqn": 1.658,
+      "total_R": 10.007
     },
     "trades_por_semana": 0.16,
     "ventanas": [
       {
-        "entreno_hasta": "2019-12-18",
-        "prueba_hasta": "2020-12-17",
-        "esperanza_entreno": 0.229,
-        "esperanza_prueba": -0.238,
-        "trades_prueba": 12
+        "entreno_hasta": "2019-12-25",
+        "prueba_hasta": "2020-12-24",
+        "esperanza_entreno": -0.127,
+        "esperanza_prueba": 0.069,
+        "trades_prueba": 7
       },
       {
-        "entreno_hasta": "2020-12-17",
-        "prueba_hasta": "2021-12-17",
-        "esperanza_entreno": -0.008,
-        "esperanza_prueba": -0.258,
-        "trades_prueba": 12
+        "entreno_hasta": "2020-12-24",
+        "prueba_hasta": "2021-12-24",
+        "esperanza_entreno": -0.046,
+        "esperanza_prueba": 0.076,
+        "trades_prueba": 7
       },
       {
-        "entreno_hasta": "2021-12-17",
-        "prueba_hasta": "2022-12-16",
-        "esperanza_entreno": -0.181,
-        "esperanza_prueba": -0.216,
-        "trades_prueba": 4
+        "entreno_hasta": "2021-12-24",
+        "prueba_hasta": "2022-12-23",
+        "esperanza_entreno": 0.142,
+        "esperanza_prueba": 0.159,
+        "trades_prueba": 9
       },
       {
-        "entreno_hasta": "2022-12-16",
-        "prueba_hasta": "2023-12-15",
-        "esperanza_entreno": 0.209,
-        "esperanza_prueba": -0.144,
-        "trades_prueba": 14
+        "entreno_hasta": "2022-12-23",
+        "prueba_hasta": "2023-12-22",
+        "esperanza_entreno": 0.211,
+        "esperanza_prueba": -0.218,
+        "trades_prueba": 15
       },
       {
-        "entreno_hasta": "2023-12-15",
-        "prueba_hasta": "2024-12-16",
-        "esperanza_entreno": 0.598,
-        "esperanza_prueba": -0.367,
-        "trades_prueba": 14
+        "entreno_hasta": "2023-12-22",
+        "prueba_hasta": "2024-12-23",
+        "esperanza_entreno": 0.352,
+        "esperanza_prueba": -0.566,
+        "trades_prueba": 10
       },
       {
-        "entreno_hasta": "2024-12-16",
-        "prueba_hasta": "2025-12-16",
-        "esperanza_entreno": 0.205,
-        "esperanza_prueba": 0.222,
-        "trades_prueba": 11
-      },
-      {
-        "entreno_hasta": "2025-12-16",
-        "prueba_hasta": "2026-12-16",
-        "esperanza_entreno": 0.308,
-        "esperanza_prueba": 0.306,
+        "entreno_hasta": "2024-12-23",
+        "prueba_hasta": "2025-12-23",
+        "esperanza_entreno": 0.227,
+        "esperanza_prueba": -0.133,
         "trades_prueba": 8
+      },
+      {
+        "entreno_hasta": "2025-12-23",
+        "prueba_hasta": "2026-12-23",
+        "esperanza_entreno": 0.201,
+        "esperanza_prueba": -0.372,
+        "trades_prueba": 14
       }
     ],
     "laboratorio": {
-      "apoyo": {
-        "n": 12,
-        "esperanza": -0.238,
-        "prob_positiva": 0.15
-      },
       "cruce": {
-        "n": 51,
-        "esperanza": -0.25,
-        "prob_positiva": 0.03
+        "n": 59,
+        "esperanza": -0.195,
+        "prob_positiva": 0.04
       },
       "ruptura": {
         "n": 52,
-        "esperanza": 0.049,
-        "prob_positiva": 0.71
+        "esperanza": 0.015,
+        "prob_positiva": 0.55
+      },
+      "apoyo": {
+        "n": 0,
+        "esperanza": 0.0,
+        "prob_positiva": 0.0
       },
       "macd": {
-        "n": 19,
-        "esperanza": 0.257,
-        "prob_positiva": 0.97
+        "n": 31,
+        "esperanza": 0.191,
+        "prob_positiva": 0.91
       }
     },
     "degradada": false,
@@ -239,6 +239,23 @@
       },
       {
         "fecha": "2026-12-14T07:16",
+        "params": {
+          "ema": 20,
+          "adx_min": 0,
+          "sl_atr": 2.5,
+          "tp_r": 0.5,
+          "sentido": "ambos",
+          "ruptura_n": 10,
+          "rsi_nivel": 40,
+          "orb_hora": 9,
+          "max_velas": 50,
+          "franja": false,
+          "entrada": "macd"
+        },
+        "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:52",
         "params": {
           "ema": 20,
           "adx_min": 0,
@@ -433,7 +450,7 @@
     }
   },
   "EURUSD_H1": {
-    "actualizado": "2026-12-20T20:52",
+    "actualizado": "2026-12-27T21:39",
     "params": {
       "ema": 100,
       "adx_min": 20,
@@ -450,130 +467,130 @@
     "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 147,
-      "esperanza": -0.063,
-      "acierto": 0.578,
-      "gana_med": 0.579,
-      "pierde_med": -0.945,
-      "pf": 0.841,
-      "max_dd": 17.019,
-      "sqn": -0.797,
-      "total_R": -9.334
+      "n": 198,
+      "esperanza": -0.116,
+      "acierto": 0.5,
+      "gana_med": 0.694,
+      "pierde_med": -0.926,
+      "pf": 0.749,
+      "max_dd": 27.958,
+      "sqn": -1.348,
+      "total_R": -22.969
     },
     "monte_carlo": {
-      "p5_esperanza": -0.17,
-      "prob_positiva": 0.17
+      "p5_esperanza": -0.217,
+      "prob_positiva": 0.032
     },
     "historico_completo": {
-      "n": 147,
-      "esperanza": 0.141,
-      "acierto": 0.483,
+      "n": 146,
+      "esperanza": 0.149,
+      "acierto": 0.486,
       "gana_med": 1.463,
       "pierde_med": -1.095,
-      "pf": 1.248,
+      "pf": 1.265,
       "max_dd": 21.852,
-      "sqn": 1.076,
-      "total_R": 20.677
+      "sqn": 1.139,
+      "total_R": 21.752
     },
     "trades_por_semana": 1.01,
     "ventanas": [
       {
-        "entreno_hasta": "2024-11-29",
-        "prueba_hasta": "2025-02-27",
-        "esperanza_entreno": 0.301,
-        "esperanza_prueba": -0.241,
+        "entreno_hasta": "2024-12-06",
+        "prueba_hasta": "2025-03-06",
+        "esperanza_entreno": 0.197,
+        "esperanza_prueba": -0.145,
+        "trades_prueba": 17
+      },
+      {
+        "entreno_hasta": "2025-03-06",
+        "prueba_hasta": "2025-06-04",
+        "esperanza_entreno": 0.147,
+        "esperanza_prueba": -0.03,
+        "trades_prueba": 32
+      },
+      {
+        "entreno_hasta": "2025-06-04",
+        "prueba_hasta": "2025-09-02",
+        "esperanza_entreno": 0.392,
+        "esperanza_prueba": -0.148,
+        "trades_prueba": 15
+      },
+      {
+        "entreno_hasta": "2025-09-02",
+        "prueba_hasta": "2025-12-01",
+        "esperanza_entreno": 0.175,
+        "esperanza_prueba": -0.186,
+        "trades_prueba": 33
+      },
+      {
+        "entreno_hasta": "2025-12-01",
+        "prueba_hasta": "2026-02-27",
+        "esperanza_entreno": 0.181,
+        "esperanza_prueba": -0.344,
         "trades_prueba": 25
       },
       {
-        "entreno_hasta": "2025-02-27",
-        "prueba_hasta": "2025-05-28",
-        "esperanza_entreno": 0.181,
-        "esperanza_prueba": -0.236,
-        "trades_prueba": 9
+        "entreno_hasta": "2026-02-27",
+        "prueba_hasta": "2026-05-29",
+        "esperanza_entreno": 0.214,
+        "esperanza_prueba": -0.128,
+        "trades_prueba": 33
       },
       {
-        "entreno_hasta": "2025-05-28",
-        "prueba_hasta": "2025-08-26",
-        "esperanza_entreno": 0.283,
-        "esperanza_prueba": 0.167,
-        "trades_prueba": 15
+        "entreno_hasta": "2026-05-29",
+        "prueba_hasta": "2026-08-28",
+        "esperanza_entreno": 0.192,
+        "esperanza_prueba": -0.101,
+        "trades_prueba": 25
       },
       {
-        "entreno_hasta": "2025-08-26",
-        "prueba_hasta": "2025-11-24",
-        "esperanza_entreno": 0.209,
-        "esperanza_prueba": 0.041,
+        "entreno_hasta": "2026-08-28",
+        "prueba_hasta": "2026-11-26",
+        "esperanza_entreno": 0.433,
+        "esperanza_prueba": 0.23,
         "trades_prueba": 18
-      },
-      {
-        "entreno_hasta": "2025-11-24",
-        "prueba_hasta": "2026-02-20",
-        "esperanza_entreno": 0.187,
-        "esperanza_prueba": -0.356,
-        "trades_prueba": 12
-      },
-      {
-        "entreno_hasta": "2026-02-20",
-        "prueba_hasta": "2026-05-22",
-        "esperanza_entreno": 0.231,
-        "esperanza_prueba": -0.154,
-        "trades_prueba": 34
-      },
-      {
-        "entreno_hasta": "2026-05-22",
-        "prueba_hasta": "2026-08-21",
-        "esperanza_entreno": 0.293,
-        "esperanza_prueba": -0.025,
-        "trades_prueba": 15
-      },
-      {
-        "entreno_hasta": "2026-08-21",
-        "prueba_hasta": "2026-11-19",
-        "esperanza_entreno": 0.414,
-        "esperanza_prueba": 0.286,
-        "trades_prueba": 19
       }
     ],
     "laboratorio": {
       "apoyo": {
-        "n": 143,
-        "esperanza": -0.125,
-        "prob_positiva": 0.04
+        "n": 168,
+        "esperanza": -0.13,
+        "prob_positiva": 0.01
       },
       "cruce": {
-        "n": 205,
-        "esperanza": 0.01,
-        "prob_positiva": 0.58
-      },
-      "ruptura": {
-        "n": 131,
-        "esperanza": -0.111,
-        "prob_positiva": 0.05
+        "n": 144,
+        "esperanza": -0.025,
+        "prob_positiva": 0.35
       },
       "orb": {
-        "n": 150,
-        "esperanza": 0.077,
-        "prob_positiva": 0.87
+        "n": 178,
+        "esperanza": 0.075,
+        "prob_positiva": 0.9
+      },
+      "ruptura": {
+        "n": 116,
+        "esperanza": -0.126,
+        "prob_positiva": 0.04
       },
       "rsi": {
-        "n": 47,
-        "esperanza": -0.256,
-        "prob_positiva": 0.02
+        "n": 28,
+        "esperanza": -0.118,
+        "prob_positiva": 0.26
       },
       "macd": {
-        "n": 99,
-        "esperanza": -0.018,
-        "prob_positiva": 0.41
-      },
-      "inside": {
-        "n": 88,
-        "esperanza": -0.213,
-        "prob_positiva": 0.0
+        "n": 136,
+        "esperanza": -0.119,
+        "prob_positiva": 0.04
       },
       "bollinger": {
-        "n": 66,
-        "esperanza": -0.123,
-        "prob_positiva": 0.12
+        "n": 71,
+        "esperanza": -0.136,
+        "prob_positiva": 0.1
+      },
+      "inside": {
+        "n": 119,
+        "esperanza": -0.185,
+        "prob_positiva": 0.01
       }
     },
     "degradada": false,
@@ -699,6 +716,23 @@
       },
       {
         "fecha": "2026-12-14T07:16",
+        "params": {
+          "ema": 100,
+          "adx_min": 20,
+          "sl_atr": 1.5,
+          "tp_r": 1.5,
+          "sentido": "cortos",
+          "ruptura_n": 20,
+          "rsi_nivel": 40,
+          "orb_hora": 15,
+          "max_velas": 50,
+          "franja": false,
+          "entrada": "macd"
+        },
+        "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:52",
         "params": {
           "ema": 100,
           "adx_min": 20,
@@ -1019,7 +1053,7 @@
     }
   },
   "GBPUSD_D1": {
-    "actualizado": "2026-12-20T20:52",
+    "actualizado": "2026-12-27T21:39",
     "params": {
       "ema": 20,
       "adx_min": 15,
@@ -1036,19 +1070,19 @@
     "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 58,
-      "esperanza": -0.011,
-      "acierto": 0.586,
-      "gana_med": 0.463,
-      "pierde_med": -0.683,
-      "pf": 0.961,
-      "max_dd": 4.027,
-      "sqn": -0.135,
-      "total_R": -0.646
+      "n": 60,
+      "esperanza": -0.015,
+      "acierto": 0.583,
+      "gana_med": 0.519,
+      "pierde_med": -0.763,
+      "pf": 0.952,
+      "max_dd": 4.526,
+      "sqn": -0.17,
+      "total_R": -0.925
     },
     "monte_carlo": {
-      "p5_esperanza": -0.146,
-      "prob_positiva": 0.451
+      "p5_esperanza": -0.164,
+      "prob_positiva": 0.444
     },
     "historico_completo": {
       "n": 90,
@@ -1064,50 +1098,50 @@
     "trades_por_semana": 0.17,
     "ventanas": [
       {
-        "entreno_hasta": "2019-12-18",
-        "prueba_hasta": "2020-12-17",
-        "esperanza_entreno": 0.086,
-        "esperanza_prueba": -0.258,
-        "trades_prueba": 8
-      },
-      {
-        "entreno_hasta": "2020-12-17",
-        "prueba_hasta": "2021-12-17",
-        "esperanza_entreno": 0.225,
-        "esperanza_prueba": 0.121,
-        "trades_prueba": 11
-      },
-      {
-        "entreno_hasta": "2021-12-17",
-        "prueba_hasta": "2022-12-16",
-        "esperanza_entreno": 0.187,
-        "esperanza_prueba": 0.243,
+        "entreno_hasta": "2019-12-25",
+        "prueba_hasta": "2020-12-24",
+        "esperanza_entreno": 0.188,
+        "esperanza_prueba": -0.315,
         "trades_prueba": 10
       },
       {
-        "entreno_hasta": "2022-12-16",
-        "prueba_hasta": "2023-12-15",
-        "esperanza_entreno": 0.158,
+        "entreno_hasta": "2020-12-24",
+        "prueba_hasta": "2021-12-24",
+        "esperanza_entreno": 0.233,
+        "esperanza_prueba": 0.084,
+        "trades_prueba": 10
+      },
+      {
+        "entreno_hasta": "2021-12-24",
+        "prueba_hasta": "2022-12-23",
+        "esperanza_entreno": 0.187,
+        "esperanza_prueba": 0.211,
+        "trades_prueba": 10
+      },
+      {
+        "entreno_hasta": "2022-12-23",
+        "prueba_hasta": "2023-12-22",
+        "esperanza_entreno": 0.148,
         "esperanza_prueba": -0.108,
         "trades_prueba": 5
       },
       {
-        "entreno_hasta": "2023-12-15",
-        "prueba_hasta": "2024-12-16",
-        "esperanza_entreno": 0.112,
-        "esperanza_prueba": 0.258,
-        "trades_prueba": 8
-      },
-      {
-        "entreno_hasta": "2024-12-16",
-        "prueba_hasta": "2025-12-16",
-        "esperanza_entreno": 0.207,
-        "esperanza_prueba": -0.278,
+        "entreno_hasta": "2023-12-22",
+        "prueba_hasta": "2024-12-23",
+        "esperanza_entreno": 0.096,
+        "esperanza_prueba": 0.229,
         "trades_prueba": 9
       },
       {
-        "entreno_hasta": "2025-12-16",
-        "prueba_hasta": "2026-12-16",
+        "entreno_hasta": "2024-12-23",
+        "prueba_hasta": "2025-12-23",
+        "esperanza_entreno": 0.292,
+        "esperanza_prueba": -0.099,
+        "trades_prueba": 9
+      },
+      {
+        "entreno_hasta": "2025-12-23",
+        "prueba_hasta": "2026-12-23",
         "esperanza_entreno": 0.217,
         "esperanza_prueba": -0.194,
         "trades_prueba": 7
@@ -1115,24 +1149,24 @@
     ],
     "laboratorio": {
       "macd": {
-        "n": 26,
-        "esperanza": 0.124,
-        "prob_positiva": 0.85
+        "n": 35,
+        "esperanza": -0.021,
+        "prob_positiva": 0.42
       },
       "cruce": {
-        "n": 26,
-        "esperanza": -0.24,
-        "prob_positiva": 0.05
+        "n": 52,
+        "esperanza": -0.021,
+        "prob_positiva": 0.43
       },
       "apoyo": {
-        "n": 28,
-        "esperanza": -0.044,
-        "prob_positiva": 0.39
+        "n": 31,
+        "esperanza": -0.072,
+        "prob_positiva": 0.31
       },
       "ruptura": {
-        "n": 10,
-        "esperanza": 0.189,
-        "prob_positiva": 0.62
+        "n": 34,
+        "esperanza": 0.097,
+        "prob_positiva": 0.69
       }
     },
     "degradada": false,
@@ -1258,6 +1292,23 @@
       },
       {
         "fecha": "2026-12-14T07:16",
+        "params": {
+          "ema": 20,
+          "adx_min": 15,
+          "sl_atr": 1.5,
+          "tp_r": 0.5,
+          "sentido": "cortos",
+          "ruptura_n": 20,
+          "rsi_nivel": 25,
+          "orb_hora": 15,
+          "max_velas": 20,
+          "franja": false,
+          "entrada": "cruce"
+        },
+        "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:52",
         "params": {
           "ema": 20,
           "adx_min": 15,
@@ -1466,147 +1517,147 @@
     }
   },
   "GBPUSD_H1": {
-    "actualizado": "2026-12-20T20:52",
+    "actualizado": "2026-12-27T21:39",
     "params": {
       "ema": 200,
-      "adx_min": 20,
-      "sl_atr": 2.5,
-      "tp_r": 0.5,
+      "adx_min": 0,
+      "sl_atr": 3.0,
+      "tp_r": 0.75,
       "sentido": "cortos",
-      "ruptura_n": 10,
-      "rsi_nivel": 35,
+      "ruptura_n": 55,
+      "rsi_nivel": 40,
       "orb_hora": 15,
-      "max_velas": 20,
-      "franja": false,
-      "entrada": "orb"
+      "max_velas": 50,
+      "franja": true,
+      "entrada": "bollinger"
     },
-    "motivo": "el campeón anterior sigue siendo mejor",
+    "motivo": "el retador supera al campeón anterior",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 91,
-      "esperanza": 0.058,
-      "acierto": 0.484,
-      "gana_med": 1.058,
-      "pierde_med": -0.879,
-      "pf": 1.127,
-      "max_dd": 9.712,
-      "sqn": 0.522,
-      "total_R": 5.262
+      "n": 88,
+      "esperanza": 0.012,
+      "acierto": 0.58,
+      "gana_med": 0.695,
+      "pierde_med": -0.929,
+      "pf": 1.031,
+      "max_dd": 7.189,
+      "sqn": 0.126,
+      "total_R": 1.073
     },
     "monte_carlo": {
-      "p5_esperanza": -0.125,
-      "prob_positiva": 0.693
+      "p5_esperanza": -0.149,
+      "prob_positiva": 0.559
     },
     "historico_completo": {
-      "n": 160,
-      "esperanza": 0.052,
-      "acierto": 0.688,
-      "gana_med": 0.452,
-      "pierde_med": -0.826,
-      "pf": 1.203,
-      "max_dd": 5.583,
-      "sqn": 0.826,
-      "total_R": 8.371
+      "n": 102,
+      "esperanza": 0.184,
+      "acierto": 0.676,
+      "gana_med": 0.733,
+      "pierde_med": -0.965,
+      "pf": 1.588,
+      "max_dd": 7.376,
+      "sqn": 2.228,
+      "total_R": 18.726
     },
-    "trades_por_semana": 1.1,
+    "trades_por_semana": 0.7,
     "ventanas": [
       {
-        "entreno_hasta": "2024-11-29",
-        "prueba_hasta": "2025-02-27",
-        "esperanza_entreno": 0.579,
-        "esperanza_prueba": -0.172,
-        "trades_prueba": 12
-      },
-      {
-        "entreno_hasta": "2025-02-27",
-        "prueba_hasta": "2025-05-28",
-        "esperanza_entreno": 0.433,
-        "esperanza_prueba": 0.049,
-        "trades_prueba": 11
-      },
-      {
-        "entreno_hasta": "2025-05-28",
-        "prueba_hasta": "2025-08-26",
-        "esperanza_entreno": 0.369,
-        "esperanza_prueba": -0.229,
-        "trades_prueba": 16
-      },
-      {
-        "entreno_hasta": "2025-08-26",
-        "prueba_hasta": "2025-11-24",
-        "esperanza_entreno": 0.163,
-        "esperanza_prueba": 0.198,
+        "entreno_hasta": "2024-12-06",
+        "prueba_hasta": "2025-03-06",
+        "esperanza_entreno": 0.344,
+        "esperanza_prueba": -0.259,
         "trades_prueba": 9
       },
       {
-        "entreno_hasta": "2025-11-24",
-        "prueba_hasta": "2026-02-20",
-        "esperanza_entreno": 0.466,
-        "esperanza_prueba": -0.09,
-        "trades_prueba": 11
+        "entreno_hasta": "2025-03-06",
+        "prueba_hasta": "2025-06-04",
+        "esperanza_entreno": 0.777,
+        "esperanza_prueba": 0.047,
+        "trades_prueba": 9
       },
       {
-        "entreno_hasta": "2026-02-20",
-        "prueba_hasta": "2026-05-22",
-        "esperanza_entreno": 0.435,
-        "esperanza_prueba": 0.585,
-        "trades_prueba": 14
+        "entreno_hasta": "2025-06-04",
+        "prueba_hasta": "2025-09-02",
+        "esperanza_entreno": 0.388,
+        "esperanza_prueba": -0.114,
+        "trades_prueba": 19
       },
       {
-        "entreno_hasta": "2026-05-22",
-        "prueba_hasta": "2026-08-21",
-        "esperanza_entreno": 0.411,
-        "esperanza_prueba": -0.314,
+        "entreno_hasta": "2025-09-02",
+        "prueba_hasta": "2025-12-01",
+        "esperanza_entreno": 0.144,
+        "esperanza_prueba": 0.077,
+        "trades_prueba": 10
+      },
+      {
+        "entreno_hasta": "2025-12-01",
+        "prueba_hasta": "2026-02-27",
+        "esperanza_entreno": 0.362,
+        "esperanza_prueba": 0.323,
+        "trades_prueba": 9
+      },
+      {
+        "entreno_hasta": "2026-02-27",
+        "prueba_hasta": "2026-05-29",
+        "esperanza_entreno": 0.386,
+        "esperanza_prueba": 0.073,
+        "trades_prueba": 10
+      },
+      {
+        "entreno_hasta": "2026-05-29",
+        "prueba_hasta": "2026-08-28",
+        "esperanza_entreno": 0.154,
+        "esperanza_prueba": 0.281,
         "trades_prueba": 8
       },
       {
-        "entreno_hasta": "2026-08-21",
-        "prueba_hasta": "2026-11-19",
-        "esperanza_entreno": 0.295,
-        "esperanza_prueba": 0.397,
-        "trades_prueba": 10
+        "entreno_hasta": "2026-08-28",
+        "prueba_hasta": "2026-11-26",
+        "esperanza_entreno": 0.181,
+        "esperanza_prueba": -0.107,
+        "trades_prueba": 14
       }
     ],
     "laboratorio": {
+      "bollinger": {
+        "n": 60,
+        "esperanza": -0.061,
+        "prob_positiva": 0.28
+      },
       "macd": {
-        "n": 97,
-        "esperanza": -0.156,
-        "prob_positiva": 0.06
+        "n": 105,
+        "esperanza": -0.053,
+        "prob_positiva": 0.28
       },
       "ruptura": {
-        "n": 137,
-        "esperanza": -0.11,
-        "prob_positiva": 0.08
-      },
-      "orb": {
-        "n": 149,
-        "esperanza": -0.039,
-        "prob_positiva": 0.29
-      },
-      "inside": {
-        "n": 95,
-        "esperanza": -0.182,
-        "prob_positiva": 0.01
-      },
-      "bollinger": {
-        "n": 55,
-        "esperanza": -0.14,
-        "prob_positiva": 0.16
-      },
-      "apoyo": {
-        "n": 102,
-        "esperanza": 0.005,
-        "prob_positiva": 0.52
+        "n": 123,
+        "esperanza": -0.133,
+        "prob_positiva": 0.07
       },
       "cruce": {
-        "n": 132,
-        "esperanza": -0.004,
-        "prob_positiva": 0.47
+        "n": 121,
+        "esperanza": -0.101,
+        "prob_positiva": 0.08
+      },
+      "apoyo": {
+        "n": 108,
+        "esperanza": -0.049,
+        "prob_positiva": 0.27
+      },
+      "orb": {
+        "n": 133,
+        "esperanza": -0.092,
+        "prob_positiva": 0.1
+      },
+      "inside": {
+        "n": 87,
+        "esperanza": -0.152,
+        "prob_positiva": 0.04
       },
       "rsi": {
-        "n": 12,
-        "esperanza": -0.214,
-        "prob_positiva": 0.2
+        "n": 26,
+        "esperanza": -0.119,
+        "prob_positiva": 0.27
       }
     },
     "degradada": false,
@@ -1746,6 +1797,23 @@
           "entrada": "orb"
         },
         "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:52",
+        "params": {
+          "ema": 200,
+          "adx_min": 20,
+          "sl_atr": 2.5,
+          "tp_r": 0.5,
+          "sentido": "cortos",
+          "ruptura_n": 10,
+          "rsi_nivel": 35,
+          "orb_hora": 15,
+          "max_velas": 20,
+          "franja": false,
+          "entrada": "orb"
+        },
+        "estado": "EN OBSERVACIÓN"
       }
     ],
     "reales": {
@@ -1754,313 +1822,217 @@
     },
     "curva": {
       "t": [
-        "2024-03-26",
         "2024-03-27",
+        "2024-04-01",
+        "2024-04-03",
         "2024-04-11",
-        "2024-04-11",
-        "2024-04-15",
-        "2024-04-16",
-        "2024-04-16",
-        "2024-04-17",
-        "2024-04-24",
-        "2024-04-28",
-        "2024-05-02",
-        "2024-05-29",
-        "2024-06-21",
-        "2024-06-24",
+        "2024-04-19",
+        "2024-04-25",
+        "2024-05-13",
+        "2024-06-10",
+        "2024-06-18",
         "2024-06-26",
-        "2024-06-27",
         "2024-06-28",
-        "2024-07-02",
-        "2024-07-22",
-        "2024-07-24",
+        "2024-07-01",
+        "2024-07-01",
+        "2024-07-29",
         "2024-08-01",
         "2024-08-05",
-        "2024-08-13",
-        "2024-09-02",
-        "2024-09-09",
+        "2024-08-06",
+        "2024-08-07",
+        "2024-08-12",
         "2024-09-10",
-        "2024-10-01",
-        "2024-10-03",
         "2024-10-04",
-        "2024-10-09",
-        "2024-10-10",
-        "2024-10-11",
-        "2024-10-15",
         "2024-10-16",
         "2024-10-18",
         "2024-10-21",
-        "2024-10-23",
         "2024-10-25",
-        "2024-10-31",
         "2024-11-01",
-        "2024-11-01",
-        "2024-11-11",
-        "2024-11-12",
-        "2024-11-12",
-        "2024-11-14",
-        "2024-11-15",
-        "2024-11-15",
+        "2024-11-19",
+        "2024-11-25",
         "2024-11-26",
-        "2024-12-03",
-        "2024-12-12",
         "2024-12-16",
-        "2024-12-19",
+        "2024-12-17",
         "2024-12-20",
-        "2024-12-24",
+        "2024-12-23",
+        "2024-12-26",
         "2024-12-30",
-        "2025-01-03",
-        "2025-01-13",
+        "2025-01-02",
+        "2025-01-06",
+        "2025-01-06",
+        "2025-01-14",
         "2025-01-15",
-        "2025-02-07",
-        "2025-02-11",
-        "2025-02-28",
-        "2025-02-28",
-        "2025-03-21",
-        "2025-03-27",
-        "2025-04-04",
-        "2025-04-08",
-        "2025-05-01",
-        "2025-05-05",
+        "2025-02-03",
+        "2025-04-09",
+        "2025-05-12",
         "2025-05-13",
-        "2025-06-11",
-        "2025-06-19",
-        "2025-07-08",
-        "2025-07-14",
-        "2025-07-14",
-        "2025-07-16",
-        "2025-07-28",
-        "2025-07-30",
-        "2025-08-01",
+        "2025-06-12",
+        "2025-06-23",
+        "2025-07-10",
+        "2025-07-18",
+        "2025-07-22",
         "2025-08-05",
-        "2025-08-21",
-        "2025-08-22",
-        "2025-09-23",
-        "2025-09-26",
-        "2025-09-30",
-        "2025-10-09",
-        "2025-10-09",
-        "2025-10-30",
-        "2025-10-31",
-        "2025-11-05",
-        "2025-11-19",
+        "2025-09-05",
+        "2025-09-24",
+        "2025-09-29",
+        "2025-10-01",
+        "2025-10-14",
+        "2025-10-24",
+        "2025-11-06",
+        "2025-11-06",
+        "2025-11-07",
         "2025-11-21",
-        "2026-01-12",
+        "2025-11-25",
         "2026-01-13",
-        "2026-01-13",
-        "2026-01-21",
-        "2026-02-06",
-        "2026-02-12",
-        "2026-02-13",
         "2026-02-17",
-        "2026-02-18",
-        "2026-02-24",
-        "2026-02-26",
-        "2026-03-03",
-        "2026-03-13",
-        "2026-03-16",
+        "2026-02-23",
+        "2026-02-23",
+        "2026-02-25",
+        "2026-03-09",
+        "2026-03-17",
         "2026-03-18",
-        "2026-03-23",
-        "2026-03-26",
-        "2026-03-27",
-        "2026-03-31",
+        "2026-04-01",
+        "2026-04-01",
         "2026-04-07",
-        "2026-04-30",
         "2026-05-18",
-        "2026-05-26",
-        "2026-05-28",
-        "2026-06-04",
-        "2026-06-04",
-        "2026-06-05",
+        "2026-05-19",
+        "2026-05-21",
+        "2026-05-24",
         "2026-06-09",
         "2026-06-09",
-        "2026-06-17",
-        "2026-06-18",
-        "2026-06-24",
+        "2026-06-10",
+        "2026-06-23",
+        "2026-06-29",
         "2026-07-23",
         "2026-07-27",
-        "2026-08-27",
-        "2026-08-28",
-        "2026-09-16",
-        "2026-09-16",
-        "2026-09-18",
+        "2026-07-29",
+        "2026-09-01",
+        "2026-09-04",
+        "2026-09-14",
         "2026-09-22",
-        "2026-09-25",
-        "2026-09-25",
         "2026-09-27",
-        "2026-10-01",
-        "2026-10-01",
-        "2026-10-14",
-        "2026-10-28",
-        "2026-11-09",
-        "2026-11-10",
-        "2026-11-13",
+        "2026-09-29",
+        "2026-10-05",
+        "2026-10-29",
         "2026-11-16",
-        "2026-11-19",
-        "2026-11-19",
-        "2026-11-20",
-        "2026-11-24",
-        "2026-12-02",
-        "2026-12-10",
-        "2026-12-14",
-        "2026-12-17"
+        "2026-11-18",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-08",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-25"
       ],
       "R": [
-        -0.13,
-        0.3,
-        0.34,
-        -0.7,
-        -1.74,
-        -1.29,
-        -0.84,
-        -0.38,
-        -1.44,
-        -2.48,
-        -3.52,
-        -3.09,
-        -2.66,
-        -3.72,
-        -3.29,
-        -4.36,
-        -3.92,
-        -3.47,
-        -4.54,
-        -3.68,
-        -3.21,
-        -2.74,
-        -3.8,
-        -4.44,
-        -3.97,
-        -3.52,
-        -3.06,
-        -2.6,
-        -3.63,
-        -3.18,
-        -3.48,
-        -4.53,
-        -4.08,
-        -3.62,
-        -3.17,
-        -2.73,
-        -2.29,
-        -3.12,
-        -2.22,
-        -3.25,
-        -2.79,
-        -2.33,
-        -1.88,
-        -1.42,
-        -0.96,
-        -0.5,
-        -0.03,
-        0.43,
-        -0.6,
-        -0.14,
-        -1.18,
-        -0.71,
-        -1.75,
-        -2.15,
-        -3.19,
-        -3.92,
-        -2.99,
-        -2.52,
-        -2.05,
-        -1.59,
-        -1.14,
-        -0.69,
-        -1.74,
-        -2.78,
-        -2.3,
-        -2.31,
-        -1.85,
-        -2.88,
-        -3.27,
-        -2.81,
-        -2.34,
-        -3.38,
-        -2.93,
-        -2.47,
-        -2.74,
-        -1.84,
-        -1.38,
-        -0.9,
-        -0.87,
-        -1.04,
-        -0.59,
-        -1.13,
-        -1.17,
-        -2.23,
-        -1.78,
-        -1.31,
-        -0.85,
-        -0.38,
-        -0.37,
-        0.08,
-        0.54,
-        -0.51,
-        -0.57,
-        -0.12,
-        -0.72,
-        -1.62,
-        -1.16,
-        -2.2,
-        -3.24,
-        -2.79,
-        -2.33,
-        -1.88,
-        -1.4,
-        -0.94,
-        -1.97,
-        -1.51,
-        -1.04,
-        -0.58,
-        -0.12,
-        -1.15,
-        -0.7,
-        -0.25,
-        0.66,
-        1.09,
-        1.53,
-        0.47,
-        0.9,
-        1.35,
-        0.31,
-        0.76,
-        2.04,
-        2.51,
-        2.96,
-        3.4,
-        3.84,
-        4.26,
-        4.7,
-        5.14,
-        5.57,
-        5.54,
-        5.98,
-        5.38,
-        5.81,
-        6.46,
-        6.91,
-        7.37,
-        7.82,
-        8.26,
-        7.19,
-        7.64,
-        8.09,
-        8.54,
-        9.06,
+        0.7,
+        1.39,
+        0.33,
+        1.04,
+        1.75,
+        0.72,
+        -0.32,
+        0.39,
+        1.08,
+        1.77,
+        2.47,
+        1.41,
+        2.11,
+        2.8,
+        3.51,
+        4.28,
+        5.01,
+        5.72,
+        5.39,
+        6.09,
+        6.8,
+        8.45,
+        7.41,
+        8.11,
+        8.8,
         9.52,
+        10.23,
+        10.95,
+        11.67,
+        10.62,
+        9.58,
+        8.55,
+        9.27,
+        9.98,
+        10.69,
+        11.39,
+        10.35,
+        9.31,
+        10.03,
+        10.76,
+        12.27,
+        13.0,
+        13.71,
+        12.68,
+        11.64,
+        12.36,
+        13.08,
+        13.17,
+        12.12,
+        11.6,
+        10.56,
+        11.27,
+        10.23,
+        9.19,
+        9.91,
+        10.62,
+        9.57,
+        8.53,
+        9.25,
         9.96,
-        8.92,
-        8.64,
-        9.1,
-        9.56,
-        8.96
+        8.91,
+        9.62,
+        10.4,
+        9.21,
+        9.92,
+        8.88,
+        9.99,
+        8.95,
+        9.67,
+        8.65,
+        7.62,
+        8.32,
+        7.28,
+        8.01,
+        8.72,
+        7.37,
+        6.34,
+        7.03,
+        7.74,
+        8.46,
+        7.42,
+        8.1,
+        8.81,
+        7.76,
+        8.45,
+        9.15,
+        9.85,
+        10.56,
+        11.35,
+        12.05,
+        12.76,
+        13.47,
+        14.17,
+        14.88,
+        15.58,
+        16.28,
+        16.97,
+        17.66,
+        17.41,
+        18.13,
+        18.83,
+        18.73
       ]
     }
   },
   "XAUUSD_D1": {
-    "actualizado": "2026-12-20T20:52",
+    "actualizado": "2026-12-27T21:39",
     "params": {
       "ema": 100,
       "adx_min": 15,
@@ -2077,19 +2049,19 @@
     "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 89,
-      "esperanza": 0.111,
-      "acierto": 0.663,
-      "gana_med": 0.62,
-      "pierde_med": -0.89,
-      "pf": 1.37,
-      "max_dd": 4.407,
-      "sqn": 1.392,
-      "total_R": 9.874
+      "n": 83,
+      "esperanza": -0.014,
+      "acierto": 0.639,
+      "gana_med": 0.507,
+      "pierde_med": -0.933,
+      "pf": 0.96,
+      "max_dd": 8.37,
+      "sqn": -0.171,
+      "total_R": -1.121
     },
     "monte_carlo": {
-      "p5_esperanza": -0.022,
-      "prob_positiva": 0.917
+      "p5_esperanza": -0.145,
+      "prob_positiva": 0.442
     },
     "historico_completo": {
       "n": 120,
@@ -2105,80 +2077,80 @@
     "trades_por_semana": 0.23,
     "ventanas": [
       {
-        "entreno_hasta": "2019-12-19",
-        "prueba_hasta": "2020-12-18",
-        "esperanza_entreno": 0.191,
-        "esperanza_prueba": 0.081,
-        "trades_prueba": 11
+        "entreno_hasta": "2019-12-26",
+        "prueba_hasta": "2020-12-24",
+        "esperanza_entreno": 0.199,
+        "esperanza_prueba": 0.042,
+        "trades_prueba": 10
       },
       {
-        "entreno_hasta": "2020-12-18",
-        "prueba_hasta": "2021-12-17",
+        "entreno_hasta": "2020-12-24",
+        "prueba_hasta": "2021-12-23",
         "esperanza_entreno": 0.231,
         "esperanza_prueba": 0.181,
         "trades_prueba": 8
       },
       {
-        "entreno_hasta": "2021-12-17",
-        "prueba_hasta": "2022-12-16",
-        "esperanza_entreno": 0.308,
-        "esperanza_prueba": 0.179,
+        "entreno_hasta": "2021-12-23",
+        "prueba_hasta": "2022-12-23",
+        "esperanza_entreno": 0.286,
+        "esperanza_prueba": 0.029,
         "trades_prueba": 9
       },
       {
-        "entreno_hasta": "2022-12-16",
-        "prueba_hasta": "2023-12-18",
-        "esperanza_entreno": 0.214,
-        "esperanza_prueba": 0.077,
-        "trades_prueba": 11
+        "entreno_hasta": "2022-12-23",
+        "prueba_hasta": "2023-12-22",
+        "esperanza_entreno": 0.418,
+        "esperanza_prueba": -0.567,
+        "trades_prueba": 8
       },
       {
-        "entreno_hasta": "2023-12-18",
-        "prueba_hasta": "2024-12-17",
-        "esperanza_entreno": 0.274,
-        "esperanza_prueba": -0.02,
-        "trades_prueba": 18
+        "entreno_hasta": "2023-12-22",
+        "prueba_hasta": "2024-12-24",
+        "esperanza_entreno": 0.209,
+        "esperanza_prueba": -0.156,
+        "trades_prueba": 15
       },
       {
-        "entreno_hasta": "2024-12-17",
-        "prueba_hasta": "2025-12-17",
-        "esperanza_entreno": 0.334,
-        "esperanza_prueba": 0.363,
-        "trades_prueba": 23
+        "entreno_hasta": "2024-12-24",
+        "prueba_hasta": "2025-12-24",
+        "esperanza_entreno": 0.223,
+        "esperanza_prueba": 0.308,
+        "trades_prueba": 24
       },
       {
-        "entreno_hasta": "2025-12-17",
-        "prueba_hasta": "2026-12-17",
+        "entreno_hasta": "2025-12-24",
+        "prueba_hasta": "2026-12-24",
         "esperanza_entreno": 0.566,
-        "esperanza_prueba": -0.323,
+        "esperanza_prueba": -0.419,
         "trades_prueba": 9
       }
     ],
     "laboratorio": {
       "inside": {
         "n": 70,
-        "esperanza": 0.134,
+        "esperanza": 0.139,
         "prob_positiva": 0.94
       },
       "ruptura": {
-        "n": 79,
-        "esperanza": 0.208,
-        "prob_positiva": 0.99
+        "n": 82,
+        "esperanza": 0.087,
+        "prob_positiva": 0.87
       },
       "apoyo": {
-        "n": 69,
-        "esperanza": 0.099,
-        "prob_positiva": 0.84
-      },
-      "macd": {
-        "n": 36,
-        "esperanza": 0.16,
-        "prob_positiva": 0.9
+        "n": 60,
+        "esperanza": -0.113,
+        "prob_positiva": 0.18
       },
       "cruce": {
-        "n": 51,
-        "esperanza": 0.223,
-        "prob_positiva": 0.98
+        "n": 50,
+        "esperanza": 0.246,
+        "prob_positiva": 0.99
+      },
+      "macd": {
+        "n": 21,
+        "esperanza": 0.207,
+        "prob_positiva": 0.96
       }
     },
     "degradada": false,
@@ -2304,6 +2276,23 @@
       },
       {
         "fecha": "2026-12-14T07:16",
+        "params": {
+          "ema": 100,
+          "adx_min": 15,
+          "sl_atr": 1.0,
+          "tp_r": 0.75,
+          "sentido": "largos",
+          "ruptura_n": 10,
+          "rsi_nivel": 40,
+          "orb_hora": 9,
+          "max_velas": 50,
+          "franja": false,
+          "entrada": "ruptura"
+        },
+        "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:52",
         "params": {
           "ema": 100,
           "adx_min": 15,
@@ -2572,7 +2561,7 @@
     }
   },
   "XAUUSD_H1": {
-    "actualizado": "2026-12-20T20:52",
+    "actualizado": "2026-12-27T21:39",
     "params": {
       "ema": 50,
       "adx_min": 0,
@@ -2589,116 +2578,116 @@
     "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 106,
-      "esperanza": 0.015,
-      "acierto": 0.585,
-      "gana_med": 0.699,
-      "pierde_med": -0.949,
-      "pf": 1.037,
-      "max_dd": 11.426,
-      "sqn": 0.168,
-      "total_R": 1.56
+      "n": 91,
+      "esperanza": -0.099,
+      "acierto": 0.505,
+      "gana_med": 0.703,
+      "pierde_med": -0.917,
+      "pf": 0.783,
+      "max_dd": 15.12,
+      "sqn": -1.04,
+      "total_R": -8.969
     },
     "monte_carlo": {
-      "p5_esperanza": -0.133,
-      "prob_positiva": 0.554
+      "p5_esperanza": -0.249,
+      "prob_positiva": 0.142
     },
     "historico_completo": {
-      "n": 214,
-      "esperanza": 0.149,
-      "acierto": 0.579,
+      "n": 213,
+      "esperanza": 0.155,
+      "acierto": 0.582,
       "gana_med": 0.967,
-      "pierde_med": -0.977,
-      "pf": 1.363,
-      "max_dd": 9.344,
-      "sqn": 1.537,
-      "total_R": 31.959
+      "pierde_med": -0.976,
+      "pf": 1.38,
+      "max_dd": 9.192,
+      "sqn": 1.597,
+      "total_R": 33.027
     },
-    "trades_por_semana": 1.73,
+    "trades_por_semana": 1.72,
     "ventanas": [
       {
-        "entreno_hasta": "2025-04-25",
-        "prueba_hasta": "2025-07-25",
-        "esperanza_entreno": 0.265,
-        "esperanza_prueba": 0.207,
-        "trades_prueba": 21
+        "entreno_hasta": "2025-05-02",
+        "prueba_hasta": "2025-08-01",
+        "esperanza_entreno": 0.232,
+        "esperanza_prueba": -0.126,
+        "trades_prueba": 10
       },
       {
-        "entreno_hasta": "2025-07-25",
-        "prueba_hasta": "2025-10-24",
-        "esperanza_entreno": 0.359,
-        "esperanza_prueba": 0.106,
-        "trades_prueba": 12
+        "entreno_hasta": "2025-08-01",
+        "prueba_hasta": "2025-10-30",
+        "esperanza_entreno": 0.364,
+        "esperanza_prueba": 0.292,
+        "trades_prueba": 8
       },
       {
-        "entreno_hasta": "2025-10-24",
-        "prueba_hasta": "2026-01-22",
-        "esperanza_entreno": 0.267,
-        "esperanza_prueba": -0.078,
-        "trades_prueba": 24
+        "entreno_hasta": "2025-10-30",
+        "prueba_hasta": "2026-01-28",
+        "esperanza_entreno": 0.257,
+        "esperanza_prueba": -0.055,
+        "trades_prueba": 29
       },
       {
-        "entreno_hasta": "2026-01-22",
-        "prueba_hasta": "2026-04-22",
-        "esperanza_entreno": 0.523,
-        "esperanza_prueba": -0.3,
-        "trades_prueba": 4
+        "entreno_hasta": "2026-01-28",
+        "prueba_hasta": "2026-04-28",
+        "esperanza_entreno": 1.114,
+        "esperanza_prueba": -0.156,
+        "trades_prueba": 7
       },
       {
-        "entreno_hasta": "2026-04-22",
-        "prueba_hasta": "2026-07-21",
-        "esperanza_entreno": 0.643,
-        "esperanza_prueba": -0.461,
-        "trades_prueba": 12
+        "entreno_hasta": "2026-04-28",
+        "prueba_hasta": "2026-07-27",
+        "esperanza_entreno": 0.743,
+        "esperanza_prueba": -0.586,
+        "trades_prueba": 9
       },
       {
-        "entreno_hasta": "2026-07-21",
-        "prueba_hasta": "2026-10-19",
-        "esperanza_entreno": 0.341,
-        "esperanza_prueba": 0.138,
-        "trades_prueba": 33
+        "entreno_hasta": "2026-07-27",
+        "prueba_hasta": "2026-10-23",
+        "esperanza_entreno": 0.291,
+        "esperanza_prueba": -0.074,
+        "trades_prueba": 28
       }
     ],
     "laboratorio": {
-      "apoyo": {
-        "n": 165,
-        "esperanza": 0.06,
-        "prob_positiva": 0.83
-      },
       "orb": {
-        "n": 56,
-        "esperanza": -0.09,
-        "prob_positiva": 0.19
+        "n": 76,
+        "esperanza": -0.03,
+        "prob_positiva": 0.38
       },
-      "cruce": {
-        "n": 158,
-        "esperanza": -0.023,
-        "prob_positiva": 0.35
+      "apoyo": {
+        "n": 154,
+        "esperanza": -0.03,
+        "prob_positiva": 0.33
       },
       "ruptura": {
-        "n": 154,
-        "esperanza": 0.032,
-        "prob_positiva": 0.62
+        "n": 164,
+        "esperanza": -0.024,
+        "prob_positiva": 0.34
       },
       "macd": {
-        "n": 102,
-        "esperanza": -0.008,
-        "prob_positiva": 0.46
+        "n": 100,
+        "esperanza": -0.197,
+        "prob_positiva": 0.01
+      },
+      "cruce": {
+        "n": 114,
+        "esperanza": -0.042,
+        "prob_positiva": 0.31
       },
       "inside": {
-        "n": 115,
-        "esperanza": -0.056,
-        "prob_positiva": 0.27
+        "n": 119,
+        "esperanza": -0.023,
+        "prob_positiva": 0.4
       },
       "bollinger": {
-        "n": 71,
-        "esperanza": 0.126,
-        "prob_positiva": 0.9
+        "n": 69,
+        "esperanza": 0.093,
+        "prob_positiva": 0.86
       },
       "rsi": {
-        "n": 53,
-        "esperanza": 0.151,
-        "prob_positiva": 0.92
+        "n": 62,
+        "esperanza": 0.083,
+        "prob_positiva": 0.82
       }
     },
     "degradada": false,
@@ -2838,6 +2827,23 @@
           "entrada": "macd"
         },
         "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:52",
+        "params": {
+          "ema": 50,
+          "adx_min": 0,
+          "sl_atr": 1.5,
+          "tp_r": 1.0,
+          "sentido": "cortos",
+          "ruptura_n": 20,
+          "rsi_nivel": 35,
+          "orb_hora": 9,
+          "max_velas": 20,
+          "franja": false,
+          "entrada": "macd"
+        },
+        "estado": "EN OBSERVACIÓN"
       }
     ],
     "reales": {
@@ -2858,88 +2864,87 @@
         "2024-10-25",
         "2024-10-28",
         "2024-11-04",
-        "2024-11-05",
+        "2024-11-06",
         "2024-11-08",
         "2024-11-12",
         "2024-11-17",
         "2024-12-03",
-        "2024-12-04",
+        "2024-12-09",
         "2024-12-13",
-        "2024-12-17",
+        "2024-12-18",
         "2024-12-20",
         "2024-12-24",
         "2025-01-06",
         "2025-01-27",
-        "2025-02-20",
+        "2025-02-24",
         "2025-02-25",
         "2025-02-26",
         "2025-02-28",
         "2025-02-28",
-        "2025-03-07",
+        "2025-03-10",
         "2025-03-21",
-        "2025-03-25",
+        "2025-03-26",
         "2025-03-27",
         "2025-04-04",
-        "2025-04-08",
+        "2025-04-09",
         "2025-04-25",
-        "2025-04-28",
+        "2025-04-30",
         "2025-05-01",
-        "2025-05-05",
         "2025-05-08",
+        "2025-05-12",
         "2025-05-14",
-        "2025-05-15",
+        "2025-05-28",
         "2025-06-04",
-        "2025-06-06",
-        "2025-06-11",
+        "2025-06-10",
         "2025-06-11",
         "2025-06-17",
+        "2025-06-18",
         "2025-06-19",
-        "2025-06-20",
+        "2025-06-23",
         "2025-06-24",
-        "2025-06-25",
         "2025-06-26",
+        "2025-06-30",
         "2025-07-08",
-        "2025-07-09",
+        "2025-07-10",
         "2025-07-15",
-        "2025-07-17",
         "2025-07-25",
-        "2025-08-12",
+        "2025-07-28",
+        "2025-08-14",
         "2025-08-14",
         "2025-08-17",
         "2025-08-19",
-        "2025-08-19",
-        "2025-09-19",
+        "2025-09-17",
         "2025-09-25",
-        "2025-10-02",
+        "2025-09-26",
         "2025-10-03",
+        "2025-10-22",
         "2025-10-24",
-        "2025-10-27",
         "2025-10-28",
-        "2025-11-04",
+        "2025-10-29",
         "2025-11-07",
         "2025-11-17",
         "2025-11-19",
         "2025-11-20",
-        "2025-11-24",
+        "2025-11-21",
         "2025-12-04",
-        "2025-12-09",
+        "2025-12-05",
         "2025-12-11",
         "2025-12-31",
-        "2026-01-08",
+        "2026-01-04",
         "2026-01-15",
-        "2026-02-04",
+        "2026-01-16",
         "2026-02-05",
         "2026-02-17",
         "2026-02-27",
         "2026-03-05",
-        "2026-03-09",
+        "2026-03-06",
         "2026-03-12",
-        "2026-03-15",
+        "2026-03-13",
         "2026-03-16",
         "2026-03-18",
         "2026-03-20",
         "2026-03-30",
-        "2026-04-07",
+        "2026-04-06",
         "2026-04-17",
         "2026-04-19",
         "2026-04-23",
@@ -2963,27 +2968,28 @@
         "2026-06-26",
         "2026-07-07",
         "2026-07-08",
+        "2026-07-15",
         "2026-07-16",
-        "2026-08-03",
+        "2026-07-21",
         "2026-08-19",
-        "2026-08-28",
+        "2026-08-27",
         "2026-08-28",
         "2026-09-01",
         "2026-09-10",
         "2026-09-14",
-        "2026-09-16",
+        "2026-09-15",
         "2026-09-17",
         "2026-09-22",
         "2026-09-24",
         "2026-09-24",
-        "2026-10-01",
+        "2026-09-28",
         "2026-10-01",
         "2026-10-02",
         "2026-10-06",
         "2026-10-07",
         "2026-10-14",
         "2026-10-20",
-        "2026-10-27",
+        "2026-10-22",
         "2026-10-29",
         "2026-10-30",
         "2026-11-11",
@@ -3010,88 +3016,87 @@
         0.54,
         -1.53,
         -2.56,
-        -1.61,
+        -0.64,
         -1.67,
         -2.7,
         -2.75,
         -2.96,
-        -1.97,
+        -2.99,
         -2.0,
-        -1.02,
+        -0.06,
         -1.08,
         -2.13,
         -2.2,
         -1.23,
-        -2.26,
+        -3.29,
         -2.32,
         -3.34,
         -1.4,
         -0.43,
-        -1.45,
+        -1.06,
         -0.1,
-        -0.74,
+        -1.78,
         -2.81,
         -1.82,
-        -2.02,
+        -3.03,
         -2.04,
-        -3.06,
+        -2.96,
         -1.98,
-        -3.0,
         -2.01,
+        -1.02,
         -0.04,
-        0.94,
+        1.92,
         0.9,
-        1.87,
+        0.85,
         -0.17,
-        -1.2,
         -0.22,
+        -1.24,
         -2.26,
-        -1.29,
+        -0.31,
         0.67,
-        -0.36,
         -1.38,
+        -2.4,
         -1.43,
-        -2.46,
+        -3.49,
         -2.52,
-        -1.54,
         -0.58,
-        -1.95,
+        -1.6,
         -2.98,
+        -2.01,
         -1.04,
-        -0.08,
         0.89,
-        -1.15,
+        -0.13,
         -2.16,
-        -4.2,
+        -3.18,
         -5.22,
+        -6.22,
         -5.23,
-        -4.24,
         -3.25,
-        -1.28,
+        -2.26,
         -2.29,
-        -4.32,
+        -3.31,
         -5.33,
         -6.34,
-        -6.36,
+        -5.35,
         -5.37,
-        -6.21,
+        -6.14,
         -7.22,
         -6.24,
-        -6.26,
+        -7.25,
         -7.27,
-        -5.29,
+        -6.29,
         -4.3,
         -3.31,
         -5.33,
         -4.33,
-        -4.35,
+        -5.34,
         -3.36,
-        -3.38,
+        -4.37,
         -4.39,
         -3.88,
         -1.89,
         -2.9,
-        -2.91,
+        -3.9,
         -3.93,
         -2.94,
         -0.96,
@@ -3115,44 +3120,45 @@
         17.75,
         19.72,
         20.71,
-        21.7,
+        20.68,
         21.67,
-        20.65,
-        20.63,
-        21.62,
-        22.61,
+        20.66,
+        20.62,
+        21.61,
+        21.59,
         22.58,
-        23.57,
-        21.54,
-        20.53,
-        21.52,
+        22.55,
+        23.54,
+        22.53,
+        20.5,
         21.49,
-        20.47,
-        22.45,
+        21.46,
+        20.44,
         21.43,
-        23.41,
-        24.39,
-        25.38,
-        27.34,
-        26.32,
-        28.28,
+        21.4,
+        22.39,
+        24.37,
+        25.35,
+        27.31,
+        26.29,
         27.27,
-        28.25,
-        30.22,
-        29.21,
+        27.24,
+        28.22,
+        30.19,
         29.18,
-        30.17,
-        31.16,
-        31.14,
-        30.13,
-        32.1,
-        33.09,
-        33.06
+        29.15,
+        30.14,
+        31.13,
+        31.11,
+        30.1,
+        32.07,
+        33.06,
+        33.03
       ]
     }
   },
   "NDX100_D1": {
-    "actualizado": "2026-12-20T20:52",
+    "actualizado": "2026-12-27T21:39",
     "params": {
       "ema": 50,
       "adx_min": 20,
@@ -3169,108 +3175,108 @@
     "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 103,
-      "esperanza": 0.125,
-      "acierto": 0.602,
-      "gana_med": 0.815,
-      "pierde_med": -0.919,
-      "pf": 1.342,
-      "max_dd": 9.513,
-      "sqn": 1.338,
-      "total_R": 12.884
+      "n": 97,
+      "esperanza": 0.133,
+      "acierto": 0.629,
+      "gana_med": 0.729,
+      "pierde_med": -0.877,
+      "pf": 1.409,
+      "max_dd": 6.145,
+      "sqn": 1.496,
+      "total_R": 12.92
     },
     "monte_carlo": {
-      "p5_esperanza": -0.028,
-      "prob_positiva": 0.909
+      "p5_esperanza": -0.013,
+      "prob_positiva": 0.93
     },
     "historico_completo": {
-      "n": 107,
-      "esperanza": 0.167,
-      "acierto": 0.757,
-      "gana_med": 0.531,
+      "n": 108,
+      "esperanza": 0.166,
+      "acierto": 0.759,
+      "gana_med": 0.526,
       "pierde_med": -0.967,
-      "pf": 1.71,
+      "pf": 1.714,
       "max_dd": 3.807,
       "sqn": 2.497,
-      "total_R": 17.868
+      "total_R": 17.947
     },
     "trades_por_semana": 0.21,
     "ventanas": [
       {
-        "entreno_hasta": "2019-12-18",
-        "prueba_hasta": "2020-12-17",
-        "esperanza_entreno": 0.173,
-        "esperanza_prueba": 0.23,
-        "trades_prueba": 29
+        "entreno_hasta": "2019-12-26",
+        "prueba_hasta": "2020-12-24",
+        "esperanza_entreno": 0.207,
+        "esperanza_prueba": 0.285,
+        "trades_prueba": 22
       },
       {
-        "entreno_hasta": "2020-12-17",
-        "prueba_hasta": "2021-12-17",
-        "esperanza_entreno": 0.757,
+        "entreno_hasta": "2020-12-24",
+        "prueba_hasta": "2021-12-23",
+        "esperanza_entreno": 0.753,
         "esperanza_prueba": -0.334,
         "trades_prueba": 11
       },
       {
-        "entreno_hasta": "2021-12-17",
-        "prueba_hasta": "2022-12-16",
+        "entreno_hasta": "2021-12-23",
+        "prueba_hasta": "2022-12-23",
         "esperanza_entreno": 0.485,
         "esperanza_prueba": 0.021,
         "trades_prueba": 6
       },
       {
-        "entreno_hasta": "2022-12-16",
-        "prueba_hasta": "2023-12-15",
-        "esperanza_entreno": 0.373,
-        "esperanza_prueba": 0.416,
+        "entreno_hasta": "2022-12-23",
+        "prueba_hasta": "2023-12-22",
+        "esperanza_entreno": 0.355,
+        "esperanza_prueba": 0.438,
         "trades_prueba": 14
       },
       {
-        "entreno_hasta": "2023-12-15",
-        "prueba_hasta": "2024-12-16",
-        "esperanza_entreno": 0.444,
+        "entreno_hasta": "2023-12-22",
+        "prueba_hasta": "2024-12-24",
+        "esperanza_entreno": 0.458,
         "esperanza_prueba": 0.083,
         "trades_prueba": 13
       },
       {
-        "entreno_hasta": "2024-12-16",
-        "prueba_hasta": "2025-12-16",
-        "esperanza_entreno": 0.428,
+        "entreno_hasta": "2024-12-24",
+        "prueba_hasta": "2025-12-24",
+        "esperanza_entreno": 0.4,
         "esperanza_prueba": 0.257,
         "trades_prueba": 18
       },
       {
-        "entreno_hasta": "2025-12-16",
-        "prueba_hasta": "2026-12-16",
+        "entreno_hasta": "2025-12-24",
+        "prueba_hasta": "2026-12-24",
         "esperanza_entreno": 0.41,
-        "esperanza_prueba": -0.146,
-        "trades_prueba": 12
+        "esperanza_prueba": -0.126,
+        "trades_prueba": 13
       }
     ],
     "laboratorio": {
       "ruptura": {
-        "n": 117,
-        "esperanza": 0.161,
-        "prob_positiva": 0.98
+        "n": 105,
+        "esperanza": 0.195,
+        "prob_positiva": 1.0
       },
       "inside": {
-        "n": 23,
-        "esperanza": -0.287,
-        "prob_positiva": 0.1
+        "n": 20,
+        "esperanza": -0.255,
+        "prob_positiva": 0.16
       },
       "cruce": {
-        "n": 40,
-        "esperanza": -0.004,
-        "prob_positiva": 0.49
+        "n": 43,
+        "esperanza": -0.01,
+        "prob_positiva": 0.47
       },
       "apoyo": {
-        "n": 39,
-        "esperanza": -0.032,
-        "prob_positiva": 0.42
+        "n": 40,
+        "esperanza": -0.038,
+        "prob_positiva": 0.39
       },
       "macd": {
-        "n": 36,
-        "esperanza": -0.13,
-        "prob_positiva": 0.19
+        "n": 29,
+        "esperanza": 0.139,
+        "prob_positiva": 0.79
       }
     },
     "degradada": false,
@@ -3410,6 +3416,23 @@
           "entrada": "ruptura"
         },
         "estado": "APROBADA"
+      },
+      {
+        "fecha": "2026-12-20T20:52",
+        "params": {
+          "ema": 50,
+          "adx_min": 20,
+          "sl_atr": 1.5,
+          "tp_r": 0.5,
+          "sentido": "largos",
+          "ruptura_n": 10,
+          "rsi_nivel": 30,
+          "orb_hora": 15,
+          "max_velas": 10,
+          "franja": false,
+          "entrada": "ruptura"
+        },
+        "estado": "EN OBSERVACIÓN"
       }
     ],
     "reales": {
@@ -3640,7 +3663,7 @@
     }
   },
   "NDX100_H1": {
-    "actualizado": "2026-12-20T20:52",
+    "actualizado": "2026-12-27T21:39",
     "params": {
       "ema": 50,
       "adx_min": 0,
@@ -3657,120 +3680,120 @@
     "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 103,
-      "esperanza": -0.037,
-      "acierto": 0.534,
-      "gana_med": 0.995,
-      "pierde_med": -1.221,
-      "pf": 0.934,
-      "max_dd": 12.304,
-      "sqn": -0.3,
-      "total_R": -3.859
+      "n": 136,
+      "esperanza": 0.051,
+      "acierto": 0.581,
+      "gana_med": 0.936,
+      "pierde_med": -1.176,
+      "pf": 1.103,
+      "max_dd": 11.62,
+      "sqn": 0.426,
+      "total_R": 6.906
     },
     "monte_carlo": {
-      "p5_esperanza": -0.234,
-      "prob_positiva": 0.391
+      "p5_esperanza": -0.115,
+      "prob_positiva": 0.695
     },
     "historico_completo": {
-      "n": 118,
-      "esperanza": 0.138,
-      "acierto": 0.669,
-      "gana_med": 0.577,
+      "n": 116,
+      "esperanza": 0.135,
+      "acierto": 0.664,
+      "gana_med": 0.585,
       "pierde_med": -0.752,
-      "pf": 1.554,
+      "pf": 1.536,
       "max_dd": 6.763,
-      "sqn": 1.966,
-      "total_R": 16.255
+      "sqn": 1.918,
+      "total_R": 15.705
     },
-    "trades_por_semana": 0.78,
+    "trades_por_semana": 0.77,
     "ventanas": [
       {
-        "entreno_hasta": "2024-10-21",
-        "prueba_hasta": "2025-01-17",
-        "esperanza_entreno": 0.759,
-        "esperanza_prueba": 0.089,
-        "trades_prueba": 20
+        "entreno_hasta": "2024-10-25",
+        "prueba_hasta": "2025-01-24",
+        "esperanza_entreno": 0.351,
+        "esperanza_prueba": 0.056,
+        "trades_prueba": 37
       },
       {
-        "entreno_hasta": "2025-01-17",
-        "prueba_hasta": "2025-04-17",
+        "entreno_hasta": "2025-01-24",
+        "prueba_hasta": "2025-04-25",
+        "esperanza_entreno": 0.707,
+        "esperanza_prueba": -1.093,
+        "trades_prueba": 5
+      },
+      {
+        "entreno_hasta": "2025-04-25",
+        "prueba_hasta": "2025-07-24",
         "esperanza_entreno": 0.273,
-        "esperanza_prueba": -0.674,
+        "esperanza_prueba": 0.045,
         "trades_prueba": 8
       },
       {
-        "entreno_hasta": "2025-04-17",
-        "prueba_hasta": "2025-07-18",
-        "esperanza_entreno": 0.38,
-        "esperanza_prueba": -1.007,
-        "trades_prueba": 3
+        "entreno_hasta": "2025-07-24",
+        "prueba_hasta": "2025-10-22",
+        "esperanza_entreno": 0.553,
+        "esperanza_prueba": 0.368,
+        "trades_prueba": 23
       },
       {
-        "entreno_hasta": "2025-07-18",
-        "prueba_hasta": "2025-10-16",
-        "esperanza_entreno": 0.294,
-        "esperanza_prueba": -0.083,
-        "trades_prueba": 18
+        "entreno_hasta": "2025-10-22",
+        "prueba_hasta": "2026-01-16",
+        "esperanza_entreno": 0.402,
+        "esperanza_prueba": -0.02,
+        "trades_prueba": 24
       },
       {
-        "entreno_hasta": "2025-10-16",
-        "prueba_hasta": "2026-01-13",
-        "esperanza_entreno": 0.387,
-        "esperanza_prueba": 0.306,
-        "trades_prueba": 18
+        "entreno_hasta": "2026-01-16",
+        "prueba_hasta": "2026-04-20",
+        "esperanza_entreno": 0.357,
+        "esperanza_prueba": 0.027,
+        "trades_prueba": 19
       },
       {
-        "entreno_hasta": "2026-01-13",
-        "prueba_hasta": "2026-04-14",
-        "esperanza_entreno": 0.365,
-        "esperanza_prueba": -0.118,
-        "trades_prueba": 15
+        "entreno_hasta": "2026-04-20",
+        "prueba_hasta": "2026-07-17",
+        "esperanza_entreno": 0.503,
+        "esperanza_prueba": 0.389,
+        "trades_prueba": 8
       },
       {
-        "entreno_hasta": "2026-04-14",
-        "prueba_hasta": "2026-07-13",
-        "esperanza_entreno": 0.434,
-        "esperanza_prueba": 0.243,
-        "trades_prueba": 9
-      },
-      {
-        "entreno_hasta": "2026-07-13",
-        "prueba_hasta": "2026-10-09",
-        "esperanza_entreno": 0.446,
+        "entreno_hasta": "2026-07-17",
+        "prueba_hasta": "2026-10-16",
+        "esperanza_entreno": 0.489,
         "esperanza_prueba": -0.139,
         "trades_prueba": 12
       }
     ],
     "laboratorio": {
+      "ruptura": {
+        "n": 168,
+        "esperanza": 0.062,
+        "prob_positiva": 0.73
+      },
       "orb": {
-        "n": 153,
-        "esperanza": 0.1,
-        "prob_positiva": 0.84
+        "n": 200,
+        "esperanza": 0.079,
+        "prob_positiva": 0.83
       },
       "apoyo": {
-        "n": 99,
-        "esperanza": 0.079,
-        "prob_positiva": 0.76
-      },
-      "ruptura": {
-        "n": 136,
-        "esperanza": -0.001,
-        "prob_positiva": 0.5
+        "n": 97,
+        "esperanza": -0.047,
+        "prob_positiva": 0.36
       },
       "cruce": {
-        "n": 97,
-        "esperanza": 0.003,
-        "prob_positiva": 0.52
-      },
-      "inside": {
-        "n": 96,
-        "esperanza": 0.029,
-        "prob_positiva": 0.62
+        "n": 98,
+        "esperanza": 0.026,
+        "prob_positiva": 0.63
       },
       "macd": {
-        "n": 69,
-        "esperanza": -0.118,
-        "prob_positiva": 0.19
+        "n": 73,
+        "esperanza": -0.163,
+        "prob_positiva": 0.14
+      },
+      "inside": {
+        "n": 93,
+        "esperanza": 0.031,
+        "prob_positiva": 0.61
       }
     },
     "degradada": false,
@@ -3910,6 +3933,23 @@
           "entrada": "cruce"
         },
         "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:52",
+        "params": {
+          "ema": 50,
+          "adx_min": 0,
+          "sl_atr": 3.0,
+          "tp_r": 0.5,
+          "sentido": "cortos",
+          "ruptura_n": 55,
+          "rsi_nivel": 25,
+          "orb_hora": 9,
+          "max_velas": 10,
+          "franja": false,
+          "entrada": "cruce"
+        },
+        "estado": "EN OBSERVACIÓN"
       }
     ],
     "reales": {
@@ -4015,8 +4055,8 @@
         "2026-06-23",
         "2026-07-02",
         "2026-07-08",
+        "2026-07-13",
         "2026-07-15",
-        "2026-07-16",
         "2026-07-23",
         "2026-08-19",
         "2026-09-01",
@@ -4135,28 +4175,28 @@
         8.01,
         8.5,
         9.0,
-        10.07,
-        10.56,
-        11.27,
-        12.17,
-        12.28,
-        12.01,
-        11.32,
-        12.06,
-        13.31,
-        15.03,
-        14.03,
-        14.53,
-        15.03,
-        15.61,
-        16.11,
-        16.61,
-        15.61
+        10.17,
+        10.66,
+        11.37,
+        12.27,
+        12.38,
+        12.11,
+        11.42,
+        12.16,
+        13.4,
+        15.13,
+        14.13,
+        14.63,
+        15.13,
+        15.71,
+        16.21,
+        16.71,
+        15.71
       ]
     }
   },
   "BTCUSD_D1": {
-    "actualizado": "2026-12-20T20:52",
+    "actualizado": "2026-12-27T21:39",
     "params": {
       "ema": 50,
       "adx_min": 15,
@@ -4173,19 +4213,19 @@
     "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 94,
-      "esperanza": 0.02,
-      "acierto": 0.532,
-      "gana_med": 0.891,
-      "pierde_med": -0.971,
-      "pf": 1.043,
+      "n": 93,
+      "esperanza": 0.084,
+      "acierto": 0.602,
+      "gana_med": 0.769,
+      "pierde_med": -0.952,
+      "pf": 1.223,
       "max_dd": 11.473,
-      "sqn": 0.165,
-      "total_R": 1.838
+      "sqn": 0.768,
+      "total_R": 7.846
     },
     "monte_carlo": {
-      "p5_esperanza": -0.172,
-      "prob_positiva": 0.563
+      "p5_esperanza": -0.096,
+      "prob_positiva": 0.769
     },
     "historico_completo": {
       "n": 90,
@@ -4201,80 +4241,80 @@
     "trades_por_semana": 0.17,
     "ventanas": [
       {
-        "entreno_hasta": "2019-12-19",
-        "prueba_hasta": "2020-12-18",
-        "esperanza_entreno": 1.116,
-        "esperanza_prueba": -0.121,
-        "trades_prueba": 20
+        "entreno_hasta": "2019-12-26",
+        "prueba_hasta": "2020-12-25",
+        "esperanza_entreno": 1.091,
+        "esperanza_prueba": -0.011,
+        "trades_prueba": 18
       },
       {
-        "entreno_hasta": "2020-12-18",
-        "prueba_hasta": "2021-12-18",
-        "esperanza_entreno": 0.312,
-        "esperanza_prueba": 0.162,
+        "entreno_hasta": "2020-12-25",
+        "prueba_hasta": "2021-12-25",
+        "esperanza_entreno": 0.309,
+        "esperanza_prueba": 0.117,
         "trades_prueba": 15
       },
       {
-        "entreno_hasta": "2021-12-18",
-        "prueba_hasta": "2022-12-18",
+        "entreno_hasta": "2021-12-25",
+        "prueba_hasta": "2022-12-25",
         "esperanza_entreno": 0.451,
-        "esperanza_prueba": -0.759,
+        "esperanza_prueba": -0.791,
         "trades_prueba": 6
       },
       {
-        "entreno_hasta": "2022-12-18",
-        "prueba_hasta": "2023-12-18",
-        "esperanza_entreno": 0.483,
-        "esperanza_prueba": 0.262,
+        "entreno_hasta": "2022-12-25",
+        "prueba_hasta": "2023-12-25",
+        "esperanza_entreno": 0.272,
+        "esperanza_prueba": 0.266,
         "trades_prueba": 15
       },
       {
-        "entreno_hasta": "2023-12-18",
-        "prueba_hasta": "2024-12-17",
+        "entreno_hasta": "2023-12-25",
+        "prueba_hasta": "2024-12-24",
         "esperanza_entreno": 0.216,
         "esperanza_prueba": 0.363,
         "trades_prueba": 12
       },
       {
-        "entreno_hasta": "2024-12-17",
-        "prueba_hasta": "2025-12-17",
+        "entreno_hasta": "2024-12-24",
+        "prueba_hasta": "2025-12-24",
         "esperanza_entreno": 0.307,
-        "esperanza_prueba": -0.127,
-        "trades_prueba": 17
+        "esperanza_prueba": -0.071,
+        "trades_prueba": 16
       },
       {
-        "entreno_hasta": "2025-12-17",
-        "prueba_hasta": "2026-12-17",
-        "esperanza_entreno": 0.194,
-        "esperanza_prueba": 0.029,
-        "trades_prueba": 9
+        "entreno_hasta": "2025-12-24",
+        "prueba_hasta": "2026-12-24",
+        "esperanza_entreno": 0.231,
+        "esperanza_prueba": 0.349,
+        "trades_prueba": 11
       }
     ],
     "laboratorio": {
       "apoyo": {
-        "n": 105,
-        "esperanza": 0.046,
-        "prob_positiva": 0.67
+        "n": 101,
+        "esperanza": 0.102,
+        "prob_positiva": 0.85
       },
       "ruptura": {
-        "n": 91,
-        "esperanza": 0.085,
-        "prob_positiva": 0.79
+        "n": 105,
+        "esperanza": 0.035,
+        "prob_positiva": 0.64
       },
       "cruce": {
         "n": 95,
-        "esperanza": 0.07,
-        "prob_positiva": 0.83
+        "esperanza": 0.052,
+        "prob_positiva": 0.68
       },
       "inside": {
-        "n": 71,
-        "esperanza": 0.041,
-        "prob_positiva": 0.66
+        "n": 67,
+        "esperanza": -0.116,
+        "prob_positiva": 0.13
       },
       "macd": {
-        "n": 26,
-        "esperanza": -0.146,
-        "prob_positiva": 0.16
+        "n": 52,
+        "esperanza": -0.121,
+        "prob_positiva": 0.1
       }
     },
     "degradada": false,
@@ -4400,6 +4440,23 @@
       },
       {
         "fecha": "2026-12-14T07:16",
+        "params": {
+          "ema": 50,
+          "adx_min": 15,
+          "sl_atr": 1.0,
+          "tp_r": 0.5,
+          "sentido": "cortos",
+          "ruptura_n": 10,
+          "rsi_nivel": 30,
+          "orb_hora": 15,
+          "max_velas": 100,
+          "franja": false,
+          "entrada": "cruce"
+        },
+        "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:52",
         "params": {
           "ema": 50,
           "adx_min": 15,
@@ -4608,126 +4665,126 @@
     }
   },
   "BTCUSD_H1": {
-    "actualizado": "2026-12-20T20:52",
+    "actualizado": "2026-12-27T21:39",
     "params": {
       "ema": 200,
       "adx_min": 30,
-      "sl_atr": 2.0,
+      "sl_atr": 2.5,
       "tp_r": 0.75,
       "sentido": "cortos",
-      "ruptura_n": 55,
-      "rsi_nivel": 40,
-      "orb_hora": 9,
-      "max_velas": 10,
+      "ruptura_n": 20,
+      "rsi_nivel": 25,
+      "orb_hora": 15,
+      "max_velas": 20,
       "franja": false,
       "entrada": "inside"
     },
     "motivo": "el retador supera al campeón anterior",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 98,
-      "esperanza": -0.043,
-      "acierto": 0.602,
-      "gana_med": 0.567,
-      "pierde_med": -0.965,
-      "pf": 0.889,
-      "max_dd": 6.762,
-      "sqn": -0.54,
-      "total_R": -4.175
+      "n": 64,
+      "esperanza": -0.132,
+      "acierto": 0.5,
+      "gana_med": 0.577,
+      "pierde_med": -0.841,
+      "pf": 0.686,
+      "max_dd": 12.262,
+      "sqn": -1.39,
+      "total_R": -8.446
     },
     "monte_carlo": {
-      "p5_esperanza": -0.167,
-      "prob_positiva": 0.3
+      "p5_esperanza": -0.293,
+      "prob_positiva": 0.083
     },
     "historico_completo": {
-      "n": 135,
-      "esperanza": 0.1,
-      "acierto": 0.585,
-      "gana_med": 0.677,
-      "pierde_med": -0.713,
-      "pf": 1.339,
-      "max_dd": 4.878,
-      "sqn": 1.361,
-      "total_R": 13.528
+      "n": 125,
+      "esperanza": 0.086,
+      "acierto": 0.584,
+      "gana_med": 0.689,
+      "pierde_med": -0.76,
+      "pf": 1.272,
+      "max_dd": 7.159,
+      "sqn": 1.125,
+      "total_R": 10.763
     },
-    "trades_por_semana": 1.3,
+    "trades_por_semana": 1.21,
     "ventanas": [
       {
-        "entreno_hasta": "2025-09-17",
-        "prueba_hasta": "2025-12-16",
-        "esperanza_entreno": 0.281,
-        "esperanza_prueba": -0.07,
-        "trades_prueba": 16
-      },
-      {
-        "entreno_hasta": "2025-12-16",
-        "prueba_hasta": "2026-03-16",
-        "esperanza_entreno": 0.206,
-        "esperanza_prueba": -0.096,
-        "trades_prueba": 28
-      },
-      {
-        "entreno_hasta": "2026-03-16",
-        "prueba_hasta": "2026-06-14",
-        "esperanza_entreno": 0.261,
-        "esperanza_prueba": 0.01,
-        "trades_prueba": 13
-      },
-      {
-        "entreno_hasta": "2026-06-14",
-        "prueba_hasta": "2026-09-12",
-        "esperanza_entreno": 0.26,
-        "esperanza_prueba": -0.032,
+        "entreno_hasta": "2025-09-24",
+        "prueba_hasta": "2025-12-23",
+        "esperanza_entreno": 0.22,
+        "esperanza_prueba": 0.266,
         "trades_prueba": 10
       },
       {
-        "entreno_hasta": "2026-09-12",
-        "prueba_hasta": "2026-12-11",
-        "esperanza_entreno": 0.132,
-        "esperanza_prueba": -0.005,
+        "entreno_hasta": "2025-12-23",
+        "prueba_hasta": "2026-03-23",
+        "esperanza_entreno": 0.263,
+        "esperanza_prueba": 0.02,
+        "trades_prueba": 9
+      },
+      {
+        "entreno_hasta": "2026-03-23",
+        "prueba_hasta": "2026-06-21",
+        "esperanza_entreno": 0.193,
+        "esperanza_prueba": -0.538,
+        "trades_prueba": 9
+      },
+      {
+        "entreno_hasta": "2026-06-21",
+        "prueba_hasta": "2026-09-19",
+        "esperanza_entreno": 0.283,
+        "esperanza_prueba": -0.677,
+        "trades_prueba": 5
+      },
+      {
+        "entreno_hasta": "2026-09-19",
+        "prueba_hasta": "2026-12-18",
+        "esperanza_entreno": 0.194,
+        "esperanza_prueba": -0.099,
         "trades_prueba": 31
       }
     ],
     "laboratorio": {
-      "bollinger": {
-        "n": 66,
-        "esperanza": 0.046,
-        "prob_positiva": 0.69
-      },
-      "rsi": {
-        "n": 64,
-        "esperanza": -0.074,
-        "prob_positiva": 0.21
-      },
-      "macd": {
-        "n": 94,
-        "esperanza": -0.117,
-        "prob_positiva": 0.1
-      },
-      "orb": {
-        "n": 122,
-        "esperanza": -0.027,
-        "prob_positiva": 0.34
-      },
-      "ruptura": {
-        "n": 170,
-        "esperanza": -0.09,
-        "prob_positiva": 0.11
-      },
       "cruce": {
-        "n": 95,
-        "esperanza": -0.12,
-        "prob_positiva": 0.1
+        "n": 48,
+        "esperanza": -0.103,
+        "prob_positiva": 0.18
+      },
+      "bollinger": {
+        "n": 68,
+        "esperanza": 0.024,
+        "prob_positiva": 0.59
       },
       "apoyo": {
-        "n": 123,
-        "esperanza": -0.096,
-        "prob_positiva": 0.07
+        "n": 103,
+        "esperanza": -0.033,
+        "prob_positiva": 0.33
+      },
+      "orb": {
+        "n": 82,
+        "esperanza": -0.106,
+        "prob_positiva": 0.11
+      },
+      "macd": {
+        "n": 82,
+        "esperanza": -0.088,
+        "prob_positiva": 0.19
+      },
+      "ruptura": {
+        "n": 125,
+        "esperanza": -0.093,
+        "prob_positiva": 0.09
+      },
+      "rsi": {
+        "n": 57,
+        "esperanza": -0.131,
+        "prob_positiva": 0.12
       },
       "inside": {
-        "n": 166,
-        "esperanza": 0.011,
-        "prob_positiva": 0.57
+        "n": 53,
+        "esperanza": 0.078,
+        "prob_positiva": 0.81
       }
     },
     "degradada": false,
@@ -4867,6 +4924,23 @@
           "entrada": "ruptura"
         },
         "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:52",
+        "params": {
+          "ema": 200,
+          "adx_min": 30,
+          "sl_atr": 2.0,
+          "tp_r": 0.75,
+          "sentido": "cortos",
+          "ruptura_n": 55,
+          "rsi_nivel": 40,
+          "orb_hora": 9,
+          "max_velas": 10,
+          "franja": false,
+          "entrada": "inside"
+        },
+        "estado": "EN OBSERVACIÓN"
       }
     ],
     "reales": {
@@ -4875,7 +4949,6 @@
     },
     "curva": {
       "t": [
-        "2025-01-07",
         "2025-01-08",
         "2025-01-09",
         "2025-01-10",
@@ -4893,8 +4966,8 @@
         "2025-02-28",
         "2025-03-04",
         "2025-03-05",
-        "2025-03-08",
-        "2025-03-18",
+        "2025-03-09",
+        "2025-03-19",
         "2025-03-30",
         "2025-03-31",
         "2025-04-06",
@@ -4908,10 +4981,8 @@
         "2025-06-22",
         "2025-08-02",
         "2025-08-16",
-        "2025-08-16",
         "2025-08-18",
         "2025-08-20",
-        "2025-08-21",
         "2025-08-21",
         "2025-08-25",
         "2025-08-26",
@@ -4923,18 +4994,17 @@
         "2025-09-23",
         "2025-09-24",
         "2025-09-26",
-        "2025-10-11",
-        "2025-10-13",
+        "2025-10-12",
+        "2025-10-14",
         "2025-10-14",
         "2025-10-30",
         "2025-10-30",
-        "2025-10-30",
         "2025-10-31",
+        "2025-11-01",
         "2025-11-04",
         "2025-11-07",
         "2025-11-13",
         "2025-11-14",
-        "2025-11-18",
         "2025-11-18",
         "2025-11-21",
         "2025-11-21",
@@ -4958,15 +5028,13 @@
         "2026-02-16",
         "2026-02-23",
         "2026-02-24",
-        "2026-02-24",
         "2026-02-25",
-        "2026-03-07",
+        "2026-03-08",
         "2026-03-08",
         "2026-03-19",
-        "2026-03-27",
         "2026-03-28",
+        "2026-03-29",
         "2026-05-14",
-        "2026-05-16",
         "2026-05-16",
         "2026-05-17",
         "2026-05-24",
@@ -4977,17 +5045,18 @@
         "2026-06-03",
         "2026-06-05",
         "2026-06-06",
-        "2026-06-06",
         "2026-06-19",
         "2026-06-25",
         "2026-07-01",
         "2026-07-25",
         "2026-07-28",
         "2026-07-31",
-        "2026-08-10",
+        "2026-08-11",
         "2026-09-16",
-        "2026-10-23",
-        "2026-10-30",
+        "2026-10-07",
+        "2026-10-15",
+        "2026-10-24",
+        "2026-10-31",
         "2026-11-05",
         "2026-11-06",
         "2026-11-13",
@@ -4997,156 +5066,147 @@
         "2026-11-21",
         "2026-11-23",
         "2026-11-28",
-        "2026-11-28",
+        "2026-11-29",
         "2026-12-03",
         "2026-12-04",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-05",
-        "2026-12-06",
         "2026-12-10",
         "2026-12-12",
-        "2026-12-15"
+        "2026-12-16"
       ],
       "R": [
         0.73,
-        1.45,
-        1.35,
-        0.33,
-        -0.69,
-        -1.7,
-        -0.98,
-        -0.26,
-        0.47,
-        1.2,
+        1.47,
+        0.45,
+        -0.56,
+        -1.58,
+        -0.85,
+        -0.12,
+        0.61,
+        1.34,
+        0.34,
+        1.07,
+        1.81,
+        2.55,
+        3.29,
+        2.28,
+        1.27,
+        0.26,
+        0.22,
+        -0.8,
+        -0.08,
+        -1.11,
+        -0.38,
+        0.35,
+        -0.66,
+        -1.69,
+        -2.72,
+        -1.99,
+        -1.26,
+        -0.53,
         0.19,
         0.92,
-        1.66,
-        1.05,
-        1.78,
-        2.52,
-        1.64,
-        1.16,
-        0.97,
-        -0.06,
-        0.22,
-        -0.43,
-        0.29,
-        1.02,
-        0.0,
-        -1.11,
-        -2.15,
-        -1.42,
-        -0.7,
-        0.02,
-        0.74,
-        1.48,
-        0.85,
-        0.39,
-        -0.64,
-        0.07,
-        -0.95,
-        -0.23,
-        0.5,
-        -0.53,
-        -0.8,
-        -1.01,
-        -1.56,
-        -0.87,
-        -1.9,
-        -1.19,
-        -0.98,
-        -1.49,
-        -0.75,
-        -0.03,
-        0.7,
-        -0.31,
-        0.42,
-        1.15,
-        1.73,
-        2.46,
-        1.86,
-        0.84,
-        1.58,
-        2.31,
-        1.29,
-        2.02,
-        1.01,
-        1.26,
+        0.35,
+        -0.68,
+        0.05,
+        0.18,
         0.91,
-        1.6,
-        2.31,
-        2.17,
-        2.87,
-        3.59,
-        4.3,
-        3.27,
-        4.0,
-        4.73,
-        5.46,
-        6.2,
-        6.93,
-        7.67,
-        6.64,
-        5.61,
-        5.43,
-        6.15,
-        6.87,
-        7.59,
-        6.56,
-        6.36,
-        7.07,
-        7.79,
-        7.55,
-        8.25,
-        7.21,
-        7.91,
-        7.59,
-        8.28,
-        8.98,
-        9.44,
-        10.15,
-        10.88,
-        9.85,
-        10.58,
-        9.56,
-        10.3,
-        10.19,
-        9.15,
-        8.12,
-        7.09,
-        7.05,
-        6.0,
-        6.7,
-        7.39,
-        6.71,
-        7.42,
-        7.23,
-        7.95,
-        8.09,
-        8.81,
-        7.78,
-        8.51,
-        9.23,
-        9.96,
-        10.69,
-        10.87,
-        10.71,
-        11.44,
-        12.18,
-        12.92,
-        12.87,
-        11.86,
-        11.57,
-        12.3,
-        11.27,
-        11.99
+        -0.11,
+        -0.47,
+        -0.62,
+        -0.93,
+        -0.22,
+        -1.25,
+        -0.53,
+        -1.56,
+        -1.71,
+        -2.52,
+        -1.79,
+        -1.05,
+        -2.07,
+        -1.33,
+        -2.35,
+        -2.41,
+        -1.67,
+        -1.74,
+        -2.75,
+        -2.01,
+        -3.03,
+        -2.29,
+        -3.3,
+        -3.55,
+        -3.87,
+        -3.16,
+        -2.45,
+        -1.72,
+        -1.01,
+        -0.28,
+        0.43,
+        -0.59,
+        0.14,
+        0.88,
+        1.61,
+        2.35,
+        3.09,
+        3.83,
+        2.81,
+        1.78,
+        0.75,
+        1.47,
+        2.2,
+        1.18,
+        1.9,
+        2.61,
+        3.34,
+        3.2,
+        3.56,
+        2.53,
+        3.24,
+        3.07,
+        3.79,
+        4.51,
+        5.23,
+        5.96,
+        4.94,
+        5.67,
+        4.66,
+        4.77,
+        3.74,
+        4.47,
+        3.44,
+        2.96,
+        1.92,
+        2.63,
+        2.34,
+        1.99,
+        2.7,
+        3.43,
+        4.15,
+        3.91,
+        4.63,
+        4.65,
+        5.37,
+        4.35,
+        5.08,
+        5.81,
+        6.55,
+        7.28,
+        7.48,
+        8.2,
+        8.93,
+        9.67,
+        10.41,
+        10.33,
+        11.06,
+        10.04,
+        10.76
       ]
     }
   },
   "_huella_ajustes": "037c8dd8ff",
   "EURUSD_H4": {
-    "actualizado": "2026-12-20T20:52",
+    "actualizado": "2026-12-27T21:39",
     "params": {
       "ema": 200,
       "adx_min": 25,
@@ -5163,19 +5223,19 @@
     "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 83,
-      "esperanza": -0.135,
-      "acierto": 0.53,
-      "gana_med": 0.546,
-      "pierde_med": -0.903,
-      "pf": 0.683,
-      "max_dd": 13.557,
-      "sqn": -1.578,
-      "total_R": -11.173
+      "n": 98,
+      "esperanza": -0.111,
+      "acierto": 0.551,
+      "gana_med": 0.526,
+      "pierde_med": -0.892,
+      "pf": 0.724,
+      "max_dd": 13.207,
+      "sqn": -1.44,
+      "total_R": -10.836
     },
     "monte_carlo": {
-      "p5_esperanza": -0.268,
-      "prob_positiva": 0.061
+      "p5_esperanza": -0.237,
+      "prob_positiva": 0.075
     },
     "historico_completo": {
       "n": 83,
@@ -5191,80 +5251,80 @@
     "trades_por_semana": 0.57,
     "ventanas": [
       {
-        "entreno_hasta": "2024-12-27",
-        "prueba_hasta": "2025-03-28",
-        "esperanza_entreno": 0.291,
-        "esperanza_prueba": -0.002,
-        "trades_prueba": 11
+        "entreno_hasta": "2025-01-03",
+        "prueba_hasta": "2025-04-04",
+        "esperanza_entreno": 0.384,
+        "esperanza_prueba": -0.221,
+        "trades_prueba": 12
       },
       {
-        "entreno_hasta": "2025-03-28",
-        "prueba_hasta": "2025-06-27",
-        "esperanza_entreno": 0.369,
-        "esperanza_prueba": -0.106,
+        "entreno_hasta": "2025-04-04",
+        "prueba_hasta": "2025-07-04",
+        "esperanza_entreno": 0.263,
+        "esperanza_prueba": -0.119,
+        "trades_prueba": 16
+      },
+      {
+        "entreno_hasta": "2025-07-04",
+        "prueba_hasta": "2025-10-02",
+        "esperanza_entreno": 0.29,
+        "esperanza_prueba": -0.107,
+        "trades_prueba": 18
+      },
+      {
+        "entreno_hasta": "2025-10-02",
+        "prueba_hasta": "2025-12-31",
+        "esperanza_entreno": 0.2,
+        "esperanza_prueba": 0.001,
         "trades_prueba": 14
       },
       {
-        "entreno_hasta": "2025-06-27",
-        "prueba_hasta": "2025-09-25",
-        "esperanza_entreno": 0.159,
-        "esperanza_prueba": -0.232,
-        "trades_prueba": 19
+        "entreno_hasta": "2025-12-31",
+        "prueba_hasta": "2026-03-31",
+        "esperanza_entreno": 0.201,
+        "esperanza_prueba": -0.42,
+        "trades_prueba": 10
       },
       {
-        "entreno_hasta": "2025-09-25",
-        "prueba_hasta": "2025-12-24",
-        "esperanza_entreno": 0.174,
-        "esperanza_prueba": 0.043,
-        "trades_prueba": 14
+        "entreno_hasta": "2026-03-31",
+        "prueba_hasta": "2026-06-29",
+        "esperanza_entreno": 0.202,
+        "esperanza_prueba": -0.021,
+        "trades_prueba": 18
       },
       {
-        "entreno_hasta": "2025-12-24",
-        "prueba_hasta": "2026-03-24",
-        "esperanza_entreno": 0.265,
-        "esperanza_prueba": -0.424,
-        "trades_prueba": 8
-      },
-      {
-        "entreno_hasta": "2026-03-24",
-        "prueba_hasta": "2026-06-22",
-        "esperanza_entreno": 0.151,
-        "esperanza_prueba": -0.17,
-        "trades_prueba": 7
-      },
-      {
-        "entreno_hasta": "2026-06-22",
-        "prueba_hasta": "2026-09-20",
-        "esperanza_entreno": 0.274,
-        "esperanza_prueba": -0.128,
+        "entreno_hasta": "2026-06-29",
+        "prueba_hasta": "2026-09-27",
+        "esperanza_entreno": 0.244,
+        "esperanza_prueba": 0.022,
         "trades_prueba": 10
       }
     ],
     "laboratorio": {
       "macd": {
-        "n": 72,
-        "esperanza": -0.163,
-        "prob_positiva": 0.05
+        "n": 70,
+        "esperanza": -0.093,
+        "prob_positiva": 0.17
       },
       "ruptura": {
-        "n": 75,
+        "n": 98,
         "esperanza": -0.065,
-        "prob_positiva": 0.24
-      },
-      "apoyo": {
-        "n": 82,
-        "esperanza": -0.11,
-        "prob_positiva": 0.09
-      },
-      "cruce": {
-        "n": 90,
-        "esperanza": -0.069,
         "prob_positiva": 0.21
       },
+      "apoyo": {
+        "n": 96,
+        "esperanza": 0.032,
+        "prob_positiva": 0.69
+      },
+      "cruce": {
+        "n": 97,
+        "esperanza": -0.121,
+        "prob_positiva": 0.08
+      },
       "inside": {
-        "n": 46,
-        "esperanza": -0.147,
-        "prob_positiva": 0.09
+        "n": 55,
+        "esperanza": -0.133,
+        "prob_positiva": 0.11
       }
     },
     "degradada": false,
@@ -5373,6 +5433,23 @@
       },
       {
         "fecha": "2026-12-14T07:16",
+        "params": {
+          "ema": 200,
+          "adx_min": 25,
+          "sl_atr": 2.5,
+          "tp_r": 0.75,
+          "sentido": "ambos",
+          "ruptura_n": 20,
+          "rsi_nivel": 35,
+          "orb_hora": 15,
+          "max_velas": 50,
+          "franja": false,
+          "entrada": "ruptura"
+        },
+        "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:52",
         "params": {
           "ema": 200,
           "adx_min": 25,
@@ -5567,7 +5644,7 @@
     }
   },
   "GBPUSD_H4": {
-    "actualizado": "2026-12-20T20:52",
+    "actualizado": "2026-12-27T21:39",
     "params": {
       "ema": 20,
       "adx_min": 0,
@@ -5581,111 +5658,111 @@
       "franja": false,
       "entrada": "ruptura"
     },
-    "motivo": "el retador supera al campeón anterior",
+    "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 88,
-      "esperanza": -0.078,
-      "acierto": 0.545,
-      "gana_med": 0.613,
-      "pierde_med": -0.907,
-      "pf": 0.81,
-      "max_dd": 14.867,
-      "sqn": -0.914,
-      "total_R": -6.891
+      "n": 81,
+      "esperanza": -0.108,
+      "acierto": 0.519,
+      "gana_med": 0.594,
+      "pierde_med": -0.863,
+      "pf": 0.741,
+      "max_dd": 11.738,
+      "sqn": -1.236,
+      "total_R": -8.709
     },
     "monte_carlo": {
-      "p5_esperanza": -0.218,
-      "prob_positiva": 0.18
+      "p5_esperanza": -0.248,
+      "prob_positiva": 0.101
     },
     "historico_completo": {
-      "n": 147,
-      "esperanza": 0.041,
-      "acierto": 0.707,
+      "n": 143,
+      "esperanza": 0.039,
+      "acierto": 0.706,
       "gana_med": 0.483,
       "pierde_med": -1.027,
-      "pf": 1.137,
+      "pf": 1.13,
       "max_dd": 10.153,
-      "sqn": 0.593,
-      "total_R": 6.042
+      "sqn": 0.566,
+      "total_R": 5.626
     },
-    "trades_por_semana": 1.01,
+    "trades_por_semana": 0.99,
     "ventanas": [
       {
-        "entreno_hasta": "2024-12-27",
-        "prueba_hasta": "2025-03-28",
-        "esperanza_entreno": 0.345,
-        "esperanza_prueba": 0.208,
-        "trades_prueba": 10
-      },
-      {
-        "entreno_hasta": "2025-03-28",
-        "prueba_hasta": "2025-06-27",
-        "esperanza_entreno": 0.236,
-        "esperanza_prueba": 0.255,
+        "entreno_hasta": "2025-01-03",
+        "prueba_hasta": "2025-04-04",
+        "esperanza_entreno": 0.327,
+        "esperanza_prueba": -0.295,
         "trades_prueba": 8
       },
       {
-        "entreno_hasta": "2025-06-27",
-        "prueba_hasta": "2025-09-25",
-        "esperanza_entreno": 0.286,
-        "esperanza_prueba": -0.07,
-        "trades_prueba": 14
+        "entreno_hasta": "2025-04-04",
+        "prueba_hasta": "2025-07-04",
+        "esperanza_entreno": 0.241,
+        "esperanza_prueba": 0.067,
+        "trades_prueba": 11
       },
       {
-        "entreno_hasta": "2025-09-25",
-        "prueba_hasta": "2025-12-24",
-        "esperanza_entreno": 0.252,
-        "esperanza_prueba": -0.396,
+        "entreno_hasta": "2025-07-04",
+        "prueba_hasta": "2025-10-02",
+        "esperanza_entreno": 0.26,
+        "esperanza_prueba": 0.003,
+        "trades_prueba": 13
+      },
+      {
+        "entreno_hasta": "2025-10-02",
+        "prueba_hasta": "2025-12-31",
+        "esperanza_entreno": 0.27,
+        "esperanza_prueba": -0.212,
         "trades_prueba": 12
       },
       {
-        "entreno_hasta": "2025-12-24",
-        "prueba_hasta": "2026-03-24",
-        "esperanza_entreno": 0.185,
-        "esperanza_prueba": -0.187,
-        "trades_prueba": 19
+        "entreno_hasta": "2025-12-31",
+        "prueba_hasta": "2026-03-31",
+        "esperanza_entreno": 0.187,
+        "esperanza_prueba": -0.213,
+        "trades_prueba": 11
       },
       {
-        "entreno_hasta": "2026-03-24",
-        "prueba_hasta": "2026-06-22",
-        "esperanza_entreno": 0.252,
-        "esperanza_prueba": -0.283,
-        "trades_prueba": 14
+        "entreno_hasta": "2026-03-31",
+        "prueba_hasta": "2026-06-29",
+        "esperanza_entreno": 0.24,
+        "esperanza_prueba": -0.23,
+        "trades_prueba": 15
       },
       {
-        "entreno_hasta": "2026-06-22",
-        "prueba_hasta": "2026-09-20",
-        "esperanza_entreno": 0.231,
-        "esperanza_prueba": 0.202,
+        "entreno_hasta": "2026-06-29",
+        "prueba_hasta": "2026-09-27",
+        "esperanza_entreno": 0.116,
+        "esperanza_prueba": 0.11,
         "trades_prueba": 11
       }
     ],
     "laboratorio": {
-      "inside": {
-        "n": 53,
-        "esperanza": -0.117,
-        "prob_positiva": 0.16
-      },
-      "macd": {
-        "n": 50,
-        "esperanza": -0.11,
-        "prob_positiva": 0.19
-      },
       "ruptura": {
         "n": 86,
-        "esperanza": -0.064,
-        "prob_positiva": 0.25
+        "esperanza": -0.136,
+        "prob_positiva": 0.07
       },
-      "apoyo": {
-        "n": 92,
-        "esperanza": -0.122,
-        "prob_positiva": 0.06
+      "macd": {
+        "n": 63,
+        "esperanza": -0.183,
+        "prob_positiva": 0.03
       },
       "cruce": {
-        "n": 66,
-        "esperanza": -0.168,
+        "n": 87,
+        "esperanza": -0.144,
         "prob_positiva": 0.06
+      },
+      "apoyo": {
+        "n": 79,
+        "esperanza": -0.131,
+        "prob_positiva": 0.11
+      },
+      "inside": {
+        "n": 47,
+        "esperanza": -0.015,
+        "prob_positiva": 0.44
       }
     },
     "degradada": false,
@@ -5803,6 +5880,23 @@
           "ruptura_n": 55,
           "rsi_nivel": 25,
           "orb_hora": 9,
+          "max_velas": 50,
+          "franja": false,
+          "entrada": "ruptura"
+        },
+        "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:52",
+        "params": {
+          "ema": 20,
+          "adx_min": 0,
+          "sl_atr": 3.0,
+          "tp_r": 0.5,
+          "sentido": "largos",
+          "ruptura_n": 10,
+          "rsi_nivel": 30,
+          "orb_hora": 15,
           "max_velas": 50,
           "franja": false,
           "entrada": "ruptura"
@@ -5942,8 +6036,8 @@
         "2026-06-29",
         "2026-07-02",
         "2026-07-09",
+        "2026-07-13",
         "2026-07-15",
-        "2026-07-17",
         "2026-07-30",
         "2026-08-10",
         "2026-08-13",
@@ -6087,9 +6181,9 @@
         5.6,
         6.07,
         6.55,
-        7.03,
+        5.53,
         6.01,
-        6.49,
+        6.48,
         6.97,
         5.93,
         6.4,
@@ -6102,13 +6196,13 @@
         6.72,
         7.2,
         6.18,
-        5.16,
+        5.15,
         5.63
       ]
     }
   },
   "XAUUSD_H4": {
-    "actualizado": "2026-12-20T20:52",
+    "actualizado": "2026-12-27T21:39",
     "params": {
       "ema": 50,
       "adx_min": 15,
@@ -6125,101 +6219,101 @@
     "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 70,
-      "esperanza": 0.111,
-      "acierto": 0.614,
-      "gana_med": 0.668,
-      "pierde_med": -0.775,
-      "pf": 1.372,
-      "max_dd": 3.101,
-      "sqn": 1.144,
-      "total_R": 7.797
+      "n": 68,
+      "esperanza": 0.054,
+      "acierto": 0.574,
+      "gana_med": 0.704,
+      "pierde_med": -0.82,
+      "pf": 1.154,
+      "max_dd": 5.622,
+      "sqn": 0.537,
+      "total_R": 3.667
     },
     "monte_carlo": {
-      "p5_esperanza": -0.05,
-      "prob_positiva": 0.867
+      "p5_esperanza": -0.112,
+      "prob_positiva": 0.703
     },
     "historico_completo": {
-      "n": 159,
-      "esperanza": 0.168,
-      "acierto": 0.61,
-      "gana_med": 0.607,
-      "pierde_med": -0.52,
-      "pf": 1.828,
+      "n": 158,
+      "esperanza": 0.171,
+      "acierto": 0.608,
+      "gana_med": 0.609,
+      "pierde_med": -0.507,
+      "pf": 1.858,
       "max_dd": 3.807,
-      "sqn": 2.534,
-      "total_R": 26.674
+      "sqn": 2.597,
+      "total_R": 26.994
     },
-    "trades_por_semana": 1.28,
+    "trades_por_semana": 1.27,
     "ventanas": [
       {
-        "entreno_hasta": "2025-05-27",
-        "prueba_hasta": "2025-08-25",
-        "esperanza_entreno": 0.401,
-        "esperanza_prueba": -1.016,
+        "entreno_hasta": "2025-06-02",
+        "prueba_hasta": "2025-08-29",
+        "esperanza_entreno": 0.296,
+        "esperanza_prueba": -1.008,
         "trades_prueba": 2
       },
       {
-        "entreno_hasta": "2025-08-25",
-        "prueba_hasta": "2025-11-21",
-        "esperanza_entreno": 0.274,
-        "esperanza_prueba": -0.02,
-        "trades_prueba": 15
+        "entreno_hasta": "2025-08-29",
+        "prueba_hasta": "2025-11-28",
+        "esperanza_entreno": 0.268,
+        "esperanza_prueba": -0.106,
+        "trades_prueba": 14
       },
       {
-        "entreno_hasta": "2025-11-21",
-        "prueba_hasta": "2026-02-20",
-        "esperanza_entreno": 0.422,
-        "esperanza_prueba": 0.537,
+        "entreno_hasta": "2025-11-28",
+        "prueba_hasta": "2026-02-27",
+        "esperanza_entreno": 0.399,
+        "esperanza_prueba": 0.283,
+        "trades_prueba": 18
+      },
+      {
+        "entreno_hasta": "2026-02-27",
+        "prueba_hasta": "2026-05-28",
+        "esperanza_entreno": 0.404,
+        "esperanza_prueba": -0.159,
+        "trades_prueba": 9
+      },
+      {
+        "entreno_hasta": "2026-05-28",
+        "prueba_hasta": "2026-08-26",
+        "esperanza_entreno": 0.606,
+        "esperanza_prueba": -0.019,
+        "trades_prueba": 9
+      },
+      {
+        "entreno_hasta": "2026-08-26",
+        "prueba_hasta": "2026-11-24",
+        "esperanza_entreno": 0.33,
+        "esperanza_prueba": 0.229,
         "trades_prueba": 16
-      },
-      {
-        "entreno_hasta": "2026-02-20",
-        "prueba_hasta": "2026-05-22",
-        "esperanza_entreno": 0.378,
-        "esperanza_prueba": -0.155,
-        "trades_prueba": 10
-      },
-      {
-        "entreno_hasta": "2026-05-22",
-        "prueba_hasta": "2026-08-20",
-        "esperanza_entreno": 0.313,
-        "esperanza_prueba": 0.137,
-        "trades_prueba": 12
-      },
-      {
-        "entreno_hasta": "2026-08-20",
-        "prueba_hasta": "2026-11-18",
-        "esperanza_entreno": 0.281,
-        "esperanza_prueba": 0.096,
-        "trades_prueba": 15
       }
     ],
     "laboratorio": {
       "inside": {
-        "n": 55,
-        "esperanza": -0.019,
-        "prob_positiva": 0.42
+        "n": 56,
+        "esperanza": 0.225,
+        "prob_positiva": 0.95
       },
       "ruptura": {
         "n": 77,
-        "esperanza": 0.088,
-        "prob_positiva": 0.82
+        "esperanza": 0.027,
+        "prob_positiva": 0.6
       },
       "macd": {
-        "n": 46,
-        "esperanza": 0.072,
-        "prob_positiva": 0.71
-      },
-      "apoyo": {
-        "n": 84,
-        "esperanza": 0.119,
-        "prob_positiva": 0.85
+        "n": 43,
+        "esperanza": 0.014,
+        "prob_positiva": 0.53
       },
       "cruce": {
-        "n": 75,
-        "esperanza": 0.063,
-        "prob_positiva": 0.7
+        "n": 70,
+        "esperanza": 0.061,
+        "prob_positiva": 0.72
+      },
+      "apoyo": {
+        "n": 70,
+        "esperanza": 0.083,
+        "prob_positiva": 0.79
       }
     },
     "degradada": false,
@@ -6342,6 +6436,23 @@
           "entrada": "ruptura"
         },
         "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:52",
+        "params": {
+          "ema": 50,
+          "adx_min": 15,
+          "sl_atr": 3.0,
+          "tp_r": 1.0,
+          "sentido": "ambos",
+          "ruptura_n": 20,
+          "rsi_nivel": 40,
+          "orb_hora": 9,
+          "max_velas": 10,
+          "franja": false,
+          "entrada": "ruptura"
+        },
+        "estado": "EN OBSERVACIÓN"
       }
     ],
     "reales": {
@@ -6350,7 +6461,7 @@
     },
     "curva": {
       "t": [
-        "2024-09-24",
+        "2024-09-26",
         "2024-09-27",
         "2024-10-10",
         "2024-10-15",
@@ -6474,7 +6585,7 @@
         "2026-06-24",
         "2026-07-06",
         "2026-07-10",
-        "2026-07-20",
+        "2026-07-15",
         "2026-07-22",
         "2026-08-05",
         "2026-08-10",
@@ -6502,161 +6613,161 @@
         "2026-12-23"
       ],
       "R": [
-        0.89,
+        0.48,
+        -0.53,
+        -0.57,
+        -0.94,
+        -0.49,
+        -0.23,
+        -1.24,
+        -0.25,
+        0.74,
+        0.91,
+        1.13,
+        1.72,
+        2.71,
+        1.7,
+        1.33,
+        1.69,
+        1.21,
+        1.22,
+        0.21,
+        0.66,
+        -0.35,
+        0.01,
+        -0.09,
+        -1.1,
         -0.11,
         -0.16,
-        -0.53,
-        -0.08,
-        0.18,
-        -0.83,
-        0.16,
-        1.15,
-        1.32,
-        1.54,
-        2.13,
-        3.12,
-        2.11,
-        1.74,
-        2.1,
-        1.62,
-        1.63,
-        0.62,
-        1.07,
-        0.06,
-        0.42,
-        0.32,
-        -0.69,
-        0.3,
-        0.25,
-        0.35,
-        -0.05,
-        0.94,
-        0.91,
-        0.27,
-        0.39,
-        1.39,
-        2.38,
-        3.2,
-        3.07,
-        2.07,
-        2.26,
-        3.32,
-        4.32,
-        4.13,
-        4.08,
-        4.2,
+        -0.06,
+        -0.46,
+        0.53,
+        0.5,
+        -0.14,
+        -0.02,
+        0.97,
+        1.96,
+        2.79,
+        2.66,
+        1.66,
+        1.85,
+        2.91,
         3.9,
-        3.61,
-        4.18,
-        4.14,
-        3.13,
-        3.22,
-        3.57,
-        3.25,
-        3.11,
+        3.72,
+        3.67,
+        3.78,
+        3.48,
         3.2,
-        3.36,
-        2.35,
-        2.65,
-        3.82,
-        2.82,
-        3.19,
-        3.61,
-        2.6,
-        2.74,
-        2.85,
+        3.77,
+        3.73,
+        2.72,
+        2.81,
+        3.15,
+        2.83,
+        2.7,
+        2.79,
+        2.95,
+        1.94,
+        2.24,
+        3.41,
+        2.41,
+        2.78,
+        3.2,
+        2.19,
+        2.33,
         2.44,
-        2.62,
-        2.97,
-        3.96,
-        5.09,
-        5.32,
-        5.92,
-        5.61,
-        6.6,
-        7.6,
-        7.32,
-        8.32,
-        9.3,
-        10.29,
-        9.29,
-        8.29,
-        8.23,
-        7.8,
-        8.8,
-        8.75,
-        9.43,
-        9.98,
-        10.01,
-        9.62,
-        10.62,
-        11.61,
-        11.8,
-        11.8,
-        12.38,
-        13.17,
-        14.17,
-        15.74,
-        16.74,
-        17.74,
-        16.98,
-        17.12,
-        17.0,
-        18.0,
-        16.99,
-        16.73,
-        16.78,
-        17.78,
-        18.77,
-        19.77,
-        20.29,
-        19.58,
+        2.02,
+        2.21,
+        2.56,
+        3.55,
+        4.67,
+        4.91,
+        5.51,
+        5.2,
+        6.19,
+        7.19,
+        6.91,
+        7.9,
+        8.88,
+        9.88,
+        8.88,
+        7.88,
+        7.81,
+        7.39,
+        8.38,
+        8.34,
+        9.02,
+        9.57,
+        9.6,
+        9.21,
+        10.21,
+        11.2,
+        11.39,
+        11.39,
+        11.97,
+        12.76,
+        13.75,
+        15.33,
+        16.33,
+        17.33,
+        16.57,
+        16.7,
+        16.59,
+        17.59,
+        16.58,
+        16.32,
+        16.37,
+        17.36,
+        18.36,
         19.36,
-        19.93,
-        20.93,
-        20.1,
-        21.09,
-        20.43,
-        20.06,
-        20.06,
-        21.05,
-        20.05,
-        20.32,
-        20.87,
-        21.48,
-        21.67,
-        21.1,
-        20.95,
-        21.57,
-        22.56,
-        23.31,
-        23.28,
-        23.86,
-        24.57,
-        25.12,
-        24.12,
-        24.36,
-        23.94,
+        19.87,
+        19.17,
+        18.95,
+        19.52,
+        20.51,
+        19.69,
+        20.68,
+        20.02,
+        19.64,
+        19.65,
+        20.64,
+        19.64,
+        19.91,
+        20.45,
+        21.06,
+        21.27,
+        20.69,
+        20.61,
+        21.61,
+        22.6,
+        23.35,
+        23.32,
+        23.91,
+        24.62,
+        25.17,
+        24.16,
+        24.41,
         23.99,
-        24.18,
-        23.9,
-        23.28,
-        24.28,
-        23.27,
-        24.27,
-        25.27,
-        26.26,
-        27.26,
-        28.25,
+        24.04,
+        24.23,
+        23.94,
+        23.33,
+        24.33,
+        23.32,
+        24.32,
+        25.31,
+        26.31,
+        27.31,
+        28.3,
+        27.3,
+        26.71,
         27.25,
-        26.66,
-        27.2,
-        26.95
+        26.99
       ]
     }
   },
   "NDX100_H4": {
-    "actualizado": "2026-12-20T20:52",
+    "actualizado": "2026-12-27T21:39",
     "params": {
       "ema": 20,
       "adx_min": 0,
@@ -6673,19 +6784,19 @@
     "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 89,
-      "esperanza": 0.019,
-      "acierto": 0.584,
-      "gana_med": 0.785,
+      "n": 83,
+      "esperanza": 0.013,
+      "acierto": 0.566,
+      "gana_med": 0.833,
       "pierde_med": -1.058,
-      "pf": 1.044,
-      "max_dd": 11.399,
-      "sqn": 0.184,
-      "total_R": 1.708
+      "pf": 1.028,
+      "max_dd": 11.298,
+      "sqn": 0.115,
+      "total_R": 1.048
     },
     "monte_carlo": {
-      "p5_esperanza": -0.158,
-      "prob_positiva": 0.569
+      "p5_esperanza": -0.173,
+      "prob_positiva": 0.544
     },
     "historico_completo": {
       "n": 58,
@@ -6701,82 +6812,82 @@
     "trades_por_semana": 0.38,
     "ventanas": [
       {
-        "entreno_hasta": "2024-11-19",
-        "prueba_hasta": "2025-02-14",
-        "esperanza_entreno": -0.749,
-        "esperanza_prueba": -0.635,
-        "trades_prueba": 8
-      },
-      {
-        "entreno_hasta": "2025-02-14",
-        "prueba_hasta": "2025-05-16",
-        "esperanza_entreno": 0.243,
-        "esperanza_prueba": 0.697,
+        "entreno_hasta": "2024-11-25",
+        "prueba_hasta": "2025-02-21",
+        "esperanza_entreno": -0.801,
+        "esperanza_prueba": -0.581,
         "trades_prueba": 7
       },
       {
-        "entreno_hasta": "2025-05-16",
-        "prueba_hasta": "2025-08-15",
-        "esperanza_entreno": 0.322,
-        "esperanza_prueba": 0.341,
-        "trades_prueba": 12
+        "entreno_hasta": "2025-02-21",
+        "prueba_hasta": "2025-05-23",
+        "esperanza_entreno": 0.238,
+        "esperanza_prueba": 0.41,
+        "trades_prueba": 7
       },
       {
-        "entreno_hasta": "2025-08-15",
-        "prueba_hasta": "2025-11-14",
-        "esperanza_entreno": 0.324,
-        "esperanza_prueba": -0.239,
-        "trades_prueba": 13
+        "entreno_hasta": "2025-05-23",
+        "prueba_hasta": "2025-08-22",
+        "esperanza_entreno": 0.299,
+        "esperanza_prueba": 0.327,
+        "trades_prueba": 11
       },
       {
-        "entreno_hasta": "2025-11-14",
-        "prueba_hasta": "2026-02-12",
-        "esperanza_entreno": 0.333,
-        "esperanza_prueba": -0.334,
+        "entreno_hasta": "2025-08-22",
+        "prueba_hasta": "2025-11-20",
+        "esperanza_entreno": 0.335,
+        "esperanza_prueba": -0.235,
+        "trades_prueba": 11
+      },
+      {
+        "entreno_hasta": "2025-11-20",
+        "prueba_hasta": "2026-02-18",
+        "esperanza_entreno": 0.338,
+        "esperanza_prueba": -0.399,
         "trades_prueba": 14
       },
       {
-        "entreno_hasta": "2026-02-12",
-        "prueba_hasta": "2026-05-13",
-        "esperanza_entreno": 0.395,
-        "esperanza_prueba": 0.152,
-        "trades_prueba": 13
+        "entreno_hasta": "2026-02-18",
+        "prueba_hasta": "2026-05-19",
+        "esperanza_entreno": 0.423,
+        "esperanza_prueba": 0.193,
+        "trades_prueba": 11
       },
       {
-        "entreno_hasta": "2026-05-13",
-        "prueba_hasta": "2026-08-11",
-        "esperanza_entreno": 0.415,
-        "esperanza_prueba": 0.088,
+        "entreno_hasta": "2026-05-19",
+        "prueba_hasta": "2026-08-17",
+        "esperanza_entreno": 0.372,
+        "esperanza_prueba": 0.171,
         "trades_prueba": 10
       },
       {
-        "entreno_hasta": "2026-08-11",
-        "prueba_hasta": "2026-11-09",
-        "esperanza_entreno": 0.339,
-        "esperanza_prueba": 0.229,
+        "entreno_hasta": "2026-08-17",
+        "prueba_hasta": "2026-11-13",
+        "esperanza_entreno": 0.342,
+        "esperanza_prueba": 0.249,
         "trades_prueba": 12
       }
     ],
     "laboratorio": {
       "ruptura": {
-        "n": 82,
-        "esperanza": 0.118,
-        "prob_positiva": 0.89
-      },
-      "cruce": {
-        "n": 48,
-        "esperanza": -0.016,
-        "prob_positiva": 0.47
+        "n": 76,
+        "esperanza": 0.179,
+        "prob_positiva": 0.94
       },
       "apoyo": {
-        "n": 44,
-        "esperanza": -0.243,
-        "prob_positiva": 0.05
+        "n": 62,
+        "esperanza": -0.059,
+        "prob_positiva": 0.31
+      },
+      "cruce": {
+        "n": 47,
+        "esperanza": -0.015,
+        "prob_positiva": 0.43
       },
       "inside": {
-        "n": 54,
-        "esperanza": 0.199,
-        "prob_positiva": 0.94
+        "n": 53,
+        "esperanza": 0.215,
+        "prob_positiva": 0.96
       }
     },
     "degradada": false,
@@ -6899,6 +7010,23 @@
           "entrada": "inside"
         },
         "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:52",
+        "params": {
+          "ema": 20,
+          "adx_min": 0,
+          "sl_atr": 1.0,
+          "tp_r": 0.75,
+          "sentido": "cortos",
+          "ruptura_n": 10,
+          "rsi_nivel": 25,
+          "orb_hora": 15,
+          "max_velas": 10,
+          "franja": false,
+          "entrada": "inside"
+        },
+        "estado": "EN OBSERVACIÓN"
       }
     ],
     "reales": {
@@ -6951,6 +7079,7 @@
         "2026-06-23",
         "2026-06-29",
         "2026-07-08",
+        "2026-07-16",
         "2026-07-24",
         "2026-08-24",
         "2026-09-10",
@@ -7007,27 +7136,28 @@
         -2.25,
         -1.51,
         -2.51,
-        -0.55,
+        -0.56,
         -1.56,
-        -0.81,
-        -0.06,
+        -0.82,
+        -0.07,
         0.68,
-        2.04,
+        1.42,
         2.78,
-        4.0,
-        6.01,
-        6.76,
-        7.51,
-        6.5,
-        5.15,
+        3.52,
+        4.74,
+        6.75,
+        7.5,
+        8.25,
+        7.24,
         5.89,
-        4.89,
-        6.21
+        6.63,
+        5.63,
+        6.95
       ]
     }
   },
   "BTCUSD_H4": {
-    "actualizado": "2026-12-20T20:52",
+    "actualizado": "2026-12-27T21:39",
     "params": {
       "ema": 20,
       "adx_min": 30,
@@ -7044,97 +7174,97 @@
     "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 49,
-      "esperanza": -0.137,
-      "acierto": 0.49,
-      "gana_med": 0.763,
-      "pierde_med": -1.002,
-      "pf": 0.732,
-      "max_dd": 8.481,
-      "sqn": -1.068,
-      "total_R": -6.723
+      "n": 59,
+      "esperanza": -0.119,
+      "acierto": 0.458,
+      "gana_med": 0.882,
+      "pierde_med": -0.963,
+      "pf": 0.772,
+      "max_dd": 12.948,
+      "sqn": -0.959,
+      "total_R": -7.013
     },
     "monte_carlo": {
-      "p5_esperanza": -0.347,
-      "prob_positiva": 0.146
+      "p5_esperanza": -0.321,
+      "prob_positiva": 0.16
     },
     "historico_completo": {
-      "n": 53,
-      "esperanza": 0.462,
-      "acierto": 0.623,
-      "gana_med": 1.26,
+      "n": 54,
+      "esperanza": 0.455,
+      "acierto": 0.63,
+      "gana_med": 1.227,
       "pierde_med": -0.856,
-      "pf": 2.43,
+      "pf": 2.436,
       "max_dd": 3.041,
-      "sqn": 3.022,
-      "total_R": 24.476
+      "sqn": 3.033,
+      "total_R": 24.59
     },
-    "trades_por_semana": 0.51,
+    "trades_por_semana": 0.52,
     "ventanas": [
       {
-        "entreno_hasta": "2025-10-17",
-        "prueba_hasta": "2026-01-15",
-        "esperanza_entreno": 0.204,
-        "esperanza_prueba": 0.059,
-        "trades_prueba": 20
-      },
-      {
-        "entreno_hasta": "2026-01-15",
-        "prueba_hasta": "2026-04-15",
-        "esperanza_entreno": 0.358,
-        "esperanza_prueba": -0.366,
-        "trades_prueba": 8
-      },
-      {
-        "entreno_hasta": "2026-04-15",
-        "prueba_hasta": "2026-07-14",
-        "esperanza_entreno": 0.412,
-        "esperanza_prueba": -0.224,
+        "entreno_hasta": "2025-10-24",
+        "prueba_hasta": "2026-01-22",
+        "esperanza_entreno": 0.426,
+        "esperanza_prueba": 0.119,
         "trades_prueba": 15
       },
       {
-        "entreno_hasta": "2026-07-14",
-        "prueba_hasta": "2026-10-12",
-        "esperanza_entreno": 0.341,
-        "esperanza_prueba": -0.269,
-        "trades_prueba": 6
+        "entreno_hasta": "2026-01-22",
+        "prueba_hasta": "2026-04-22",
+        "esperanza_entreno": 0.367,
+        "esperanza_prueba": 0.001,
+        "trades_prueba": 17
+      },
+      {
+        "entreno_hasta": "2026-04-22",
+        "prueba_hasta": "2026-07-21",
+        "esperanza_entreno": 0.433,
+        "esperanza_prueba": -0.274,
+        "trades_prueba": 16
+      },
+      {
+        "entreno_hasta": "2026-07-21",
+        "prueba_hasta": "2026-10-19",
+        "esperanza_entreno": 0.252,
+        "esperanza_prueba": -0.403,
+        "trades_prueba": 11
       }
     ],
     "laboratorio": {
       "inside": {
-        "n": 49,
-        "esperanza": -0.05,
+        "n": 63,
+        "esperanza": -0.006,
+        "prob_positiva": 0.49
+      },
+      "ruptura": {
+        "n": 62,
+        "esperanza": -0.109,
+        "prob_positiva": 0.17
+      },
+      "cruce": {
+        "n": 53,
+        "esperanza": -0.053,
+        "prob_positiva": 0.34
+      },
+      "rsi": {
+        "n": 11,
+        "esperanza": -0.073,
         "prob_positiva": 0.37
       },
       "apoyo": {
-        "n": 38,
-        "esperanza": 0.032,
-        "prob_positiva": 0.58
-      },
-      "cruce": {
-        "n": 43,
-        "esperanza": -0.049,
-        "prob_positiva": 0.35
-      },
-      "ruptura": {
         "n": 49,
-        "esperanza": -0.2,
-        "prob_positiva": 0.07
-      },
-      "rsi": {
-        "n": 13,
-        "esperanza": 0.05,
-        "prob_positiva": 0.63
+        "esperanza": -0.085,
+        "prob_positiva": 0.26
       },
       "macd": {
-        "n": 46,
-        "esperanza": -0.05,
-        "prob_positiva": 0.34
+        "n": 45,
+        "esperanza": -0.119,
+        "prob_positiva": 0.2
       },
       "bollinger": {
         "n": 9,
-        "esperanza": -0.015,
-        "prob_positiva": 0.38
+        "esperanza": 0.152,
+        "prob_positiva": 0.68
       }
     },
     "degradada": false,
@@ -7257,6 +7387,23 @@
           "entrada": "inside"
         },
         "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:52",
+        "params": {
+          "ema": 20,
+          "adx_min": 30,
+          "sl_atr": 2.5,
+          "tp_r": 1.5,
+          "sentido": "ambos",
+          "ruptura_n": 20,
+          "rsi_nivel": 35,
+          "orb_hora": 9,
+          "max_velas": 50,
+          "franja": false,
+          "entrada": "inside"
+        },
+        "estado": "EN OBSERVACIÓN"
       }
     ],
     "reales": {
@@ -7318,7 +7465,7 @@
         "2026-12-02",
         "2026-12-04",
         "2026-12-09",
-        "2026-12-24"
+        "2026-12-27"
       ],
       "R": [
         1.49,
@@ -7365,21 +7512,21 @@
         18.33,
         19.81,
         18.8,
-        18.97,
+        18.98,
         20.46,
-        21.94,
+        21.95,
         23.43,
         24.92,
-        23.91,
+        23.92,
         23.99,
         25.48,
         24.48,
-        25.97
+        24.59
       ]
     }
   },
   "ETHUSD_D1": {
-    "actualizado": "2026-12-20T20:53",
+    "actualizado": "2026-12-27T21:39",
     "params": {
       "ema": 100,
       "adx_min": 0,
@@ -7613,6 +7760,23 @@
           "entrada": "cruce"
         },
         "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:53",
+        "params": {
+          "ema": 100,
+          "adx_min": 0,
+          "sl_atr": 1.5,
+          "tp_r": 0.5,
+          "sentido": "cortos",
+          "ruptura_n": 55,
+          "rsi_nivel": 40,
+          "orb_hora": 9,
+          "max_velas": 10,
+          "franja": false,
+          "entrada": "cruce"
+        },
+        "estado": "EN OBSERVACIÓN"
       }
     ],
     "reales": {
@@ -7725,7 +7889,7 @@
     }
   },
   "ETHUSD_H4": {
-    "actualizado": "2026-12-20T20:53",
+    "actualizado": "2026-12-27T21:39",
     "params": {
       "ema": 200,
       "adx_min": 20,
@@ -7742,87 +7906,97 @@
     "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 37,
-      "esperanza": 0.098,
-      "acierto": 0.703,
-      "gana_med": 0.538,
-      "pierde_med": -0.94,
-      "pf": 1.352,
-      "max_dd": 3.087,
-      "sqn": 0.853,
-      "total_R": 3.636
+      "n": 44,
+      "esperanza": -0.065,
+      "acierto": 0.636,
+      "gana_med": 0.47,
+      "pierde_med": -1.0,
+      "pf": 0.822,
+      "max_dd": 4.4,
+      "sqn": -0.598,
+      "total_R": -2.855
     },
     "monte_carlo": {
-      "p5_esperanza": -0.095,
-      "prob_positiva": 0.812
+      "p5_esperanza": -0.246,
+      "prob_positiva": 0.274
     },
     "historico_completo": {
-      "n": 42,
-      "esperanza": 0.251,
-      "acierto": 0.857,
-      "gana_med": 0.467,
-      "pierde_med": -1.046,
-      "pf": 2.677,
+      "n": 44,
+      "esperanza": 0.226,
+      "acierto": 0.841,
+      "gana_med": 0.466,
+      "pierde_med": -1.045,
+      "pf": 2.358,
       "max_dd": 1.62,
-      "sqn": 3.03,
-      "total_R": 10.523
+      "sqn": 2.678,
+      "total_R": 9.933
     },
-    "trades_por_semana": 0.4,
+    "trades_por_semana": 0.42,
     "ventanas": [
       {
-        "entreno_hasta": "2025-10-17",
-        "prueba_hasta": "2026-01-15",
-        "esperanza_entreno": 0.325,
-        "esperanza_prueba": 0.208,
-        "trades_prueba": 9
+        "entreno_hasta": "2025-10-24",
+        "prueba_hasta": "2026-01-22",
+        "esperanza_entreno": 0.294,
+        "esperanza_prueba": -0.275,
+        "trades_prueba": 16
       },
       {
-        "entreno_hasta": "2026-01-15",
-        "prueba_hasta": "2026-04-15",
-        "esperanza_entreno": 0.312,
-        "esperanza_prueba": 0.225,
-        "trades_prueba": 12
+        "entreno_hasta": "2026-01-22",
+        "prueba_hasta": "2026-04-22",
+        "esperanza_entreno": 0.299,
+        "esperanza_prueba": 0.202,
+        "trades_prueba": 11
       },
       {
-        "entreno_hasta": "2026-04-15",
-        "prueba_hasta": "2026-07-14",
-        "esperanza_entreno": 0.348,
-        "esperanza_prueba": -0.026,
+        "entreno_hasta": "2026-04-22",
+        "prueba_hasta": "2026-07-21",
+        "esperanza_entreno": 0.24,
+        "esperanza_prueba": -0.041,
         "trades_prueba": 14
       },
       {
-        "entreno_hasta": "2026-07-14",
-        "prueba_hasta": "2026-10-12",
-        "esperanza_entreno": 0.307,
-        "esperanza_prueba": -0.288,
-        "trades_prueba": 2
+        "entreno_hasta": "2026-07-21",
+        "prueba_hasta": "2026-10-19",
+        "esperanza_entreno": 0.301,
+        "esperanza_prueba": -0.034,
+        "trades_prueba": 3
       }
     ],
     "laboratorio": {
-      "inside": {
-        "n": 37,
-        "esperanza": 0.098,
-        "prob_positiva": 0.81
-      },
       "ruptura": {
-        "n": 57,
-        "esperanza": -0.132,
-        "prob_positiva": 0.12
+        "n": 44,
+        "esperanza": -0.348,
+        "prob_positiva": 0.0
+      },
+      "inside": {
+        "n": 42,
+        "esperanza": 0.124,
+        "prob_positiva": 0.91
+      },
+      "bollinger": {
+        "n": 7,
+        "esperanza": -0.189,
+        "prob_positiva": 0.35
       },
       "apoyo": {
-        "n": 46,
-        "esperanza": -0.063,
-        "prob_positiva": 0.34
+        "n": 51,
+        "esperanza": -0.086,
+        "prob_positiva": 0.25
       },
       "macd": {
         "n": 50,
-        "esperanza": -0.008,
-        "prob_positiva": 0.49
+        "esperanza": -0.04,
+        "prob_positiva": 0.35
+      },
+      "rsi": {
+        "n": 12,
+        "esperanza": -0.025,
+        "prob_positiva": 0.38
       },
       "cruce": {
-        "n": 69,
-        "esperanza": 0.068,
-        "prob_positiva": 0.74
+        "n": 70,
+        "esperanza": -0.017,
+        "prob_positiva": 0.43
       }
     },
     "degradada": false,
@@ -7945,6 +8119,23 @@
           "entrada": "apoyo"
         },
         "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:53",
+        "params": {
+          "ema": 200,
+          "adx_min": 20,
+          "sl_atr": 1.5,
+          "tp_r": 0.5,
+          "sentido": "ambos",
+          "ruptura_n": 55,
+          "rsi_nivel": 35,
+          "orb_hora": 9,
+          "max_velas": 100,
+          "franja": false,
+          "entrada": "apoyo"
+        },
+        "estado": "EN OBSERVACIÓN"
       }
     ],
     "reales": {
@@ -7995,7 +8186,8 @@
         "2026-10-08",
         "2026-10-22",
         "2026-11-05",
-        "2026-12-25"
+        "2026-12-26",
+        "2026-12-27"
       ],
       "R": [
         -1.04,
@@ -8040,12 +8232,13 @@
         9.59,
         10.05,
         10.52,
-        9.8
+        9.48,
+        9.93
       ]
     }
   },
   "ETHUSD_H1": {
-    "actualizado": "2026-12-20T20:53",
+    "actualizado": "2026-12-27T21:39",
     "params": {
       "ema": 100,
       "adx_min": 25,
@@ -8059,112 +8252,112 @@
       "franja": false,
       "entrada": "ruptura"
     },
-    "motivo": "el retador supera al campeón anterior",
+    "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 125,
-      "esperanza": -0.056,
-      "acierto": 0.592,
-      "gana_med": 0.546,
-      "pierde_med": -0.93,
-      "pf": 0.853,
-      "max_dd": 12.276,
-      "sqn": -0.739,
-      "total_R": -6.994
+      "n": 126,
+      "esperanza": -0.142,
+      "acierto": 0.548,
+      "gana_med": 0.562,
+      "pierde_med": -0.993,
+      "pf": 0.684,
+      "max_dd": 19.124,
+      "sqn": -1.783,
+      "total_R": -17.868
     },
     "monte_carlo": {
-      "p5_esperanza": -0.172,
-      "prob_positiva": 0.207
+      "p5_esperanza": -0.256,
+      "prob_positiva": 0.021
     },
     "historico_completo": {
-      "n": 230,
-      "esperanza": 0.058,
-      "acierto": 0.622,
+      "n": 232,
+      "esperanza": 0.055,
+      "acierto": 0.616,
       "gana_med": 0.434,
-      "pierde_med": -0.559,
-      "pf": 1.276,
+      "pierde_med": -0.553,
+      "pf": 1.261,
       "max_dd": 5.02,
-      "sqn": 1.092,
-      "total_R": 13.4
+      "sqn": 1.04,
+      "total_R": 12.831
     },
-    "trades_por_semana": 2.22,
+    "trades_por_semana": 2.24,
     "ventanas": [
       {
-        "entreno_hasta": "2025-09-17",
-        "prueba_hasta": "2025-12-16",
-        "esperanza_entreno": 0.435,
-        "esperanza_prueba": -0.15,
-        "trades_prueba": 23
+        "entreno_hasta": "2025-09-24",
+        "prueba_hasta": "2025-12-23",
+        "esperanza_entreno": 0.456,
+        "esperanza_prueba": -0.338,
+        "trades_prueba": 20
       },
       {
-        "entreno_hasta": "2025-12-16",
-        "prueba_hasta": "2026-03-16",
-        "esperanza_entreno": 0.246,
+        "entreno_hasta": "2025-12-23",
+        "prueba_hasta": "2026-03-23",
+        "esperanza_entreno": 0.242,
         "esperanza_prueba": 0.065,
         "trades_prueba": 37
       },
       {
-        "entreno_hasta": "2026-03-16",
-        "prueba_hasta": "2026-06-14",
-        "esperanza_entreno": 0.238,
-        "esperanza_prueba": -0.091,
-        "trades_prueba": 30
+        "entreno_hasta": "2026-03-23",
+        "prueba_hasta": "2026-06-21",
+        "esperanza_entreno": 0.233,
+        "esperanza_prueba": -0.104,
+        "trades_prueba": 32
       },
       {
-        "entreno_hasta": "2026-06-14",
-        "prueba_hasta": "2026-09-12",
-        "esperanza_entreno": 0.226,
-        "esperanza_prueba": -0.289,
-        "trades_prueba": 15
+        "entreno_hasta": "2026-06-21",
+        "prueba_hasta": "2026-09-19",
+        "esperanza_entreno": 0.225,
+        "esperanza_prueba": -0.312,
+        "trades_prueba": 13
       },
       {
-        "entreno_hasta": "2026-09-12",
-        "prueba_hasta": "2026-12-11",
-        "esperanza_entreno": 0.145,
-        "esperanza_prueba": 0.056,
-        "trades_prueba": 20
+        "entreno_hasta": "2026-09-19",
+        "prueba_hasta": "2026-12-18",
+        "esperanza_entreno": 0.211,
+        "esperanza_prueba": -0.255,
+        "trades_prueba": 24
       }
     ],
     "laboratorio": {
       "cruce": {
-        "n": 73,
-        "esperanza": -0.14,
-        "prob_positiva": 0.1
+        "n": 105,
+        "esperanza": -0.234,
+        "prob_positiva": 0.01
       },
       "macd": {
-        "n": 83,
-        "esperanza": -0.199,
-        "prob_positiva": 0.04
-      },
-      "apoyo": {
-        "n": 124,
-        "esperanza": -0.156,
-        "prob_positiva": 0.03
+        "n": 72,
+        "esperanza": -0.257,
+        "prob_positiva": 0.01
       },
       "ruptura": {
         "n": 123,
-        "esperanza": -0.046,
-        "prob_positiva": 0.23
+        "esperanza": -0.163,
+        "prob_positiva": 0.02
+      },
+      "apoyo": {
+        "n": 121,
+        "esperanza": -0.111,
+        "prob_positiva": 0.1
       },
       "orb": {
-        "n": 71,
-        "esperanza": -0.091,
-        "prob_positiva": 0.19
+        "n": 110,
+        "esperanza": -0.04,
+        "prob_positiva": 0.34
       },
       "bollinger": {
-        "n": 54,
-        "esperanza": -0.007,
-        "prob_positiva": 0.48
+        "n": 59,
+        "esperanza": 0.015,
+        "prob_positiva": 0.53
       },
       "inside": {
-        "n": 100,
-        "esperanza": -0.079,
-        "prob_positiva": 0.2
+        "n": 99,
+        "esperanza": -0.036,
+        "prob_positiva": 0.32
       },
       "rsi": {
-        "n": 44,
-        "esperanza": -0.133,
-        "prob_positiva": 0.15
+        "n": 32,
+        "esperanza": -0.245,
+        "prob_positiva": 0.07
       }
     },
     "degradada": false,
@@ -8287,6 +8480,23 @@
           "entrada": "ruptura"
         },
         "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:53",
+        "params": {
+          "ema": 100,
+          "adx_min": 25,
+          "sl_atr": 3.0,
+          "tp_r": 0.5,
+          "sentido": "cortos",
+          "ruptura_n": 20,
+          "rsi_nivel": 25,
+          "orb_hora": 9,
+          "max_velas": 10,
+          "franja": false,
+          "entrada": "ruptura"
+        },
+        "estado": "EN OBSERVACIÓN"
       }
     ],
     "reales": {
@@ -8304,7 +8514,7 @@
         "2025-01-27",
         "2025-02-02",
         "2025-02-02",
-        "2025-02-03",
+        "2025-02-02",
         "2025-02-08",
         "2025-02-21",
         "2025-02-22",
@@ -8313,7 +8523,7 @@
         "2025-02-27",
         "2025-02-28",
         "2025-03-03",
-        "2025-03-07",
+        "2025-03-04",
         "2025-03-09",
         "2025-03-10",
         "2025-03-11",
@@ -8322,54 +8532,55 @@
         "2025-03-29",
         "2025-03-30",
         "2025-04-06",
-        "2025-04-07",
+        "2025-04-06",
         "2025-04-09",
-        "2025-04-17",
+        "2025-04-13",
         "2025-04-20",
         "2025-04-22",
-        "2025-05-23",
+        "2025-05-18",
         "2025-05-25",
-        "2025-05-31",
+        "2025-05-30",
         "2025-06-01",
+        "2025-06-06",
         "2025-06-13",
-        "2025-06-13",
-        "2025-06-17",
+        "2025-06-14",
         "2025-06-17",
         "2025-06-22",
-        "2025-07-04",
+        "2025-07-02",
         "2025-07-06",
+        "2025-07-24",
         "2025-08-01",
         "2025-08-01",
-        "2025-08-03",
         "2025-08-06",
-        "2025-08-18",
+        "2025-08-15",
+        "2025-08-25",
         "2025-08-26",
-        "2025-08-29",
-        "2025-09-15",
+        "2025-08-30",
         "2025-09-16",
-        "2025-09-22",
+        "2025-09-20",
         "2025-09-22",
         "2025-09-25",
+        "2025-09-25",
         "2025-09-30",
-        "2025-10-07",
+        "2025-10-09",
         "2025-10-10",
-        "2025-10-10",
-        "2025-10-14",
+        "2025-10-12",
         "2025-10-17",
-        "2025-10-22",
+        "2025-10-17",
         "2025-10-23",
+        "2025-10-28",
         "2025-10-30",
         "2025-10-31",
         "2025-11-04",
         "2025-11-04",
-        "2025-11-04",
+        "2025-11-07",
         "2025-11-13",
-        "2025-11-13",
-        "2025-11-20",
+        "2025-11-14",
+        "2025-11-21",
         "2025-12-01",
-        "2025-12-02",
+        "2025-12-06",
         "2025-12-11",
-        "2025-12-11",
+        "2025-12-15",
         "2025-12-23",
         "2026-01-08",
         "2026-01-19",
@@ -8378,23 +8589,23 @@
         "2026-01-21",
         "2026-01-25",
         "2026-01-29",
-        "2026-01-29",
+        "2026-01-30",
         "2026-01-31",
-        "2026-01-31",
+        "2026-02-01",
         "2026-02-03",
         "2026-02-04",
         "2026-02-05",
         "2026-02-11",
-        "2026-02-12",
+        "2026-02-15",
         "2026-02-16",
-        "2026-02-24",
+        "2026-02-27",
         "2026-02-28",
-        "2026-03-07",
+        "2026-03-08",
         "2026-03-18",
         "2026-03-23",
         "2026-03-26",
         "2026-04-02",
-        "2026-04-02",
+        "2026-04-12",
         "2026-04-18",
         "2026-04-19",
         "2026-04-23",
@@ -8421,20 +8632,19 @@
         "2026-07-31",
         "2026-08-01",
         "2026-08-12",
-        "2026-09-02",
+        "2026-08-31",
         "2026-09-04",
-        "2026-10-07",
+        "2026-10-02",
         "2026-10-08",
         "2026-10-09",
         "2026-10-12",
         "2026-10-15",
         "2026-10-18",
         "2026-10-24",
-        "2026-10-29",
+        "2026-10-28",
         "2026-10-30",
-        "2026-11-08",
-        "2026-11-09",
-        "2026-11-12",
+        "2026-11-05",
+        "2026-11-10",
         "2026-11-13",
         "2026-11-14",
         "2026-11-20",
@@ -8456,99 +8666,100 @@
         -0.99,
         -0.51,
         0.45,
-        1.42,
+        0.93,
         1.29,
         0.72,
         0.24,
         1.19,
         1.67,
         2.63,
-        2.84,
+        3.11,
         3.32,
-        3.46,
+        2.98,
         3.92,
         3.86,
         3.05,
         2.99,
         3.45,
         3.35,
-        3.45,
+        3.0,
         3.89,
-        4.84,
+        4.36,
         4.57,
-        2.84,
+        3.53,
         3.25,
         2.62,
-        1.64,
+        1.59,
         1.44,
-        1.27,
+        0.8,
         1.44,
-        1.27,
+        0.79,
         0.88,
-        1.03,
+        1.34,
         1.5,
         2.44,
-        3.36,
+        2.9,
         2.71,
-        2.52,
+        2.04,
         3.0,
-        3.97,
-        3.99,
-        2.65,
-        2.81,
-        3.29,
-        2.89,
-        3.36,
         3.48,
+        3.99,
+        3.14,
+        3.14,
+        2.81,
+        2.84,
+        3.36,
+        3.01,
         3.95,
-        4.91,
+        4.43,
+        5.39,
         4.36,
-        4.85,
+        4.98,
         5.47,
-        5.96,
-        5.64,
+        5.15,
         5.83,
-        6.76,
+        6.32,
         5.74,
-        6.7,
+        6.22,
+        7.19,
         6.17,
-        5.69,
+        5.55,
         6.04,
-        6.53,
+        5.51,
         5.21,
-        5.69,
-        4.43,
+        5.44,
+        4.91,
         5.05,
-        4.43,
-        4.56,
-        3.53,
         4.47,
-        4.34,
+        4.56,
+        4.01,
+        4.47,
+        4.81,
         4.76,
-        5.22,
-        6.15,
+        5.68,
+        6.62,
         5.6,
-        6.04,
+        6.5,
         6.96,
-        7.43,
+        7.28,
         7.75,
-        8.24,
+        8.72,
         9.2,
         8.66,
         9.15,
         10.1,
-        9.53,
+        10.0,
         9.75,
-        10.03,
+        10.5,
         9.46,
-        9.22,
+        9.67,
         10.14,
         10.43,
         10.89,
         11.45,
-        10.82,
+        11.27,
         11.19,
-        11.64,
+        12.1,
         12.57,
         13.49,
         13.71,
@@ -8573,35 +8784,34 @@
         10.73,
         10.5,
         10.08,
-        9.24,
-        9.2,
-        10.12,
-        9.83,
         9.58,
-        10.04,
-        10.97,
-        9.92,
-        10.84,
-        9.43,
-        9.91,
-        10.11,
-        9.56,
-        10.48,
-        10.95,
-        11.89,
-        10.62,
-        11.1,
-        11.28,
-        11.74,
-        12.64,
-        12.29,
-        11.71,
-        11.16
+        9.2,
+        9.67,
+        9.82,
+        9.59,
+        10.05,
+        10.98,
+        9.94,
+        10.85,
+        9.8,
+        10.03,
+        10.5,
+        10.7,
+        11.62,
+        12.09,
+        12.32,
+        12.79,
+        12.97,
+        13.43,
+        14.33,
+        13.98,
+        13.4,
+        12.83
       ]
     }
   },
   "SOLUSD_D1": {
-    "actualizado": "2026-12-20T20:53",
+    "actualizado": "2026-12-27T21:39",
     "params": {
       "ema": 200,
       "adx_min": 0,
@@ -8800,6 +9010,23 @@
       },
       {
         "fecha": "2026-12-14T07:16",
+        "params": {
+          "ema": 200,
+          "adx_min": 0,
+          "sl_atr": 1.5,
+          "tp_r": 1.5,
+          "sentido": "ambos",
+          "ruptura_n": 20,
+          "rsi_nivel": 40,
+          "orb_hora": 9,
+          "max_velas": 10,
+          "franja": false,
+          "entrada": "ruptura"
+        },
+        "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:53",
         "params": {
           "ema": 200,
           "adx_min": 0,
@@ -9016,7 +9243,7 @@
     }
   },
   "SOLUSD_H4": {
-    "actualizado": "2026-12-20T20:53",
+    "actualizado": "2026-12-27T21:39",
     "params": {
       "ema": 200,
       "adx_min": 15,
@@ -9033,87 +9260,92 @@
     "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 51,
-      "esperanza": -0.068,
-      "acierto": 0.529,
-      "gana_med": 0.74,
-      "pierde_med": -0.977,
-      "pf": 0.852,
-      "max_dd": 8.691,
-      "sqn": -0.541,
-      "total_R": -3.473
+      "n": 57,
+      "esperanza": -0.147,
+      "acierto": 0.456,
+      "gana_med": 0.758,
+      "pierde_med": -0.906,
+      "pf": 0.702,
+      "max_dd": 11.746,
+      "sqn": -1.259,
+      "total_R": -8.374
     },
     "monte_carlo": {
-      "p5_esperanza": -0.264,
-      "prob_positiva": 0.292
+      "p5_esperanza": -0.332,
+      "prob_positiva": 0.097
     },
     "historico_completo": {
       "n": 64,
-      "esperanza": 0.46,
+      "esperanza": 0.451,
       "acierto": 0.578,
-      "gana_med": 1.341,
-      "pierde_med": -0.748,
-      "pf": 2.456,
+      "gana_med": 1.353,
+      "pierde_med": -0.785,
+      "pf": 2.361,
       "max_dd": 3.823,
-      "sqn": 3.077,
-      "total_R": 29.418
+      "sqn": 2.987,
+      "total_R": 28.857
     },
     "trades_por_semana": 0.62,
     "ventanas": [
       {
-        "entreno_hasta": "2025-10-17",
-        "prueba_hasta": "2026-01-15",
-        "esperanza_entreno": 0.428,
+        "entreno_hasta": "2025-10-24",
+        "prueba_hasta": "2026-01-22",
+        "esperanza_entreno": 0.467,
         "esperanza_prueba": 0.064,
         "trades_prueba": 8
       },
       {
-        "entreno_hasta": "2026-01-15",
-        "prueba_hasta": "2026-04-15",
-        "esperanza_entreno": 0.473,
-        "esperanza_prueba": -0.089,
-        "trades_prueba": 16
+        "entreno_hasta": "2026-01-22",
+        "prueba_hasta": "2026-04-22",
+        "esperanza_entreno": 0.461,
+        "esperanza_prueba": 0.02,
+        "trades_prueba": 18
       },
       {
-        "entreno_hasta": "2026-04-15",
-        "prueba_hasta": "2026-07-14",
-        "esperanza_entreno": 0.242,
-        "esperanza_prueba": -0.022,
-        "trades_prueba": 11
+        "entreno_hasta": "2026-04-22",
+        "prueba_hasta": "2026-07-21",
+        "esperanza_entreno": 0.305,
+        "esperanza_prueba": -0.341,
+        "trades_prueba": 14
       },
       {
-        "entreno_hasta": "2026-07-14",
-        "prueba_hasta": "2026-10-12",
-        "esperanza_entreno": 0.255,
-        "esperanza_prueba": -0.145,
-        "trades_prueba": 16
+        "entreno_hasta": "2026-07-21",
+        "prueba_hasta": "2026-10-19",
+        "esperanza_entreno": 0.188,
+        "esperanza_prueba": -0.263,
+        "trades_prueba": 17
       }
     ],
     "laboratorio": {
       "macd": {
-        "n": 45,
-        "esperanza": -0.023,
-        "prob_positiva": 0.44
-      },
-      "ruptura": {
-        "n": 57,
-        "esperanza": -0.028,
-        "prob_positiva": 0.4
+        "n": 56,
+        "esperanza": -0.058,
+        "prob_positiva": 0.33
       },
       "cruce": {
-        "n": 68,
-        "esperanza": -0.15,
-        "prob_positiva": 0.08
+        "n": 65,
+        "esperanza": -0.244,
+        "prob_positiva": 0.01
       },
-      "apoyo": {
-        "n": 60,
-        "esperanza": -0.143,
-        "prob_positiva": 0.09
+      "ruptura": {
+        "n": 59,
+        "esperanza": -0.054,
+        "prob_positiva": 0.3
       },
       "inside": {
-        "n": 32,
-        "esperanza": -0.175,
-        "prob_positiva": 0.1
+        "n": 52,
+        "esperanza": -0.049,
+        "prob_positiva": 0.34
+      },
+      "apoyo": {
+        "n": 75,
+        "esperanza": -0.07,
+        "prob_positiva": 0.23
+      },
+      "rsi": {
+        "n": 12,
+        "esperanza": -0.037,
+        "prob_positiva": 0.38
       },
       "bollinger": {
         "n": 9,
@@ -9227,6 +9459,23 @@
       },
       {
         "fecha": "2026-12-14T07:16",
+        "params": {
+          "ema": 200,
+          "adx_min": 15,
+          "sl_atr": 1.5,
+          "tp_r": 2.0,
+          "sentido": "ambos",
+          "ruptura_n": 10,
+          "rsi_nivel": 35,
+          "orb_hora": 9,
+          "max_velas": 10,
+          "franja": false,
+          "entrada": "bollinger"
+        },
+        "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:53",
         "params": {
           "ema": 200,
           "adx_min": 15,
@@ -9375,15 +9624,15 @@
         23.46,
         25.39,
         27.34,
-        27.68,
-        29.44,
-        29.92,
-        28.85
+        27.69,
+        29.45,
+        29.93,
+        28.86
       ]
     }
   },
   "SOLUSD_H1": {
-    "actualizado": "2026-12-20T20:53",
+    "actualizado": "2026-12-27T21:40",
     "params": {
       "ema": 100,
       "adx_min": 30,
@@ -9397,22 +9646,22 @@
       "franja": true,
       "entrada": "inside"
     },
-    "motivo": "el retador supera al campeón anterior",
+    "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 81,
-      "esperanza": -0.227,
-      "acierto": 0.42,
-      "gana_med": 0.943,
-      "pierde_med": -1.073,
-      "pf": 0.635,
-      "max_dd": 20.565,
-      "sqn": -1.926,
-      "total_R": -18.399
+      "n": 93,
+      "esperanza": -0.204,
+      "acierto": 0.419,
+      "gana_med": 1.0,
+      "pierde_med": -1.074,
+      "pf": 0.673,
+      "max_dd": 21.265,
+      "sqn": -1.86,
+      "total_R": -18.986
     },
     "monte_carlo": {
-      "p5_esperanza": -0.419,
-      "prob_positiva": 0.027
+      "p5_esperanza": -0.384,
+      "prob_positiva": 0.03
     },
     "historico_completo": {
       "n": 84,
@@ -9428,81 +9677,81 @@
     "trades_por_semana": 0.81,
     "ventanas": [
       {
-        "entreno_hasta": "2025-09-17",
-        "prueba_hasta": "2025-12-16",
-        "esperanza_entreno": 0.784,
-        "esperanza_prueba": -0.44,
-        "trades_prueba": 9
+        "entreno_hasta": "2025-09-24",
+        "prueba_hasta": "2025-12-23",
+        "esperanza_entreno": 0.248,
+        "esperanza_prueba": -0.18,
+        "trades_prueba": 20
       },
       {
-        "entreno_hasta": "2025-12-16",
-        "prueba_hasta": "2026-03-16",
+        "entreno_hasta": "2025-12-23",
+        "prueba_hasta": "2026-03-23",
         "esperanza_entreno": 0.231,
-        "esperanza_prueba": -0.186,
+        "esperanza_prueba": -0.227,
         "trades_prueba": 28
       },
       {
-        "entreno_hasta": "2026-03-16",
-        "prueba_hasta": "2026-06-14",
-        "esperanza_entreno": 0.51,
-        "esperanza_prueba": -0.302,
-        "trades_prueba": 27
+        "entreno_hasta": "2026-03-23",
+        "prueba_hasta": "2026-06-21",
+        "esperanza_entreno": 0.489,
+        "esperanza_prueba": -0.357,
+        "trades_prueba": 26
       },
       {
-        "entreno_hasta": "2026-06-14",
-        "prueba_hasta": "2026-09-12",
-        "esperanza_entreno": 0.51,
-        "esperanza_prueba": 0.406,
-        "trades_prueba": 2
+        "entreno_hasta": "2026-06-21",
+        "prueba_hasta": "2026-09-19",
+        "esperanza_entreno": 0.529,
+        "esperanza_prueba": 0.584,
+        "trades_prueba": 3
       },
       {
-        "entreno_hasta": "2026-09-12",
-        "prueba_hasta": "2026-12-11",
-        "esperanza_entreno": 0.354,
-        "esperanza_prueba": -0.126,
-        "trades_prueba": 15
+        "entreno_hasta": "2026-09-19",
+        "prueba_hasta": "2026-12-18",
+        "esperanza_entreno": 0.561,
+        "esperanza_prueba": -0.094,
+        "trades_prueba": 16
       }
     ],
     "laboratorio": {
-      "ruptura": {
-        "n": 65,
-        "esperanza": -0.16,
-        "prob_positiva": 0.07
+      "orb": {
+        "n": 102,
+        "esperanza": -0.23,
+        "prob_positiva": 0.01
       },
       "inside": {
-        "n": 69,
-        "esperanza": 0.024,
-        "prob_positiva": 0.6
+        "n": 101,
+        "esperanza": 0.045,
+        "prob_positiva": 0.69
       },
       "cruce": {
-        "n": 79,
-        "esperanza": -0.243,
+        "n": 114,
+        "esperanza": -0.301,
         "prob_positiva": 0.0
-      },
-      "orb": {
-        "n": 107,
-        "esperanza": -0.172,
-        "prob_positiva": 0.04
       },
       "macd": {
-        "n": 86,
-        "esperanza": -0.071,
-        "prob_positiva": 0.2
-      },
-      "rsi": {
-        "n": 49,
-        "esperanza": -0.178,
-        "prob_positiva": 0.07
+        "n": 79,
+        "esperanza": -0.066,
+        "prob_positiva": 0.21
       },
       "apoyo": {
-        "n": 81,
-        "esperanza": -0.266,
-        "prob_positiva": 0.0
+        "n": 99,
+        "esperanza": -0.071,
+        "prob_positiva": 0.21
+      },
+      "rsi": {
+        "n": 24,
+        "esperanza": -0.05,
+        "prob_positiva": 0.38
+      },
+      "ruptura": {
+        "n": 126,
+        "esperanza": -0.071,
+        "prob_positiva": 0.16
       },
       "bollinger": {
-        "n": 18,
-        "esperanza": -0.434,
-        "prob_positiva": 0.0
+        "n": 12,
+        "esperanza": -0.208,
+        "prob_positiva": 0.11
       }
     },
     "degradada": false,
@@ -9625,6 +9874,23 @@
           "entrada": "inside"
         },
         "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:53",
+        "params": {
+          "ema": 100,
+          "adx_min": 30,
+          "sl_atr": 3.0,
+          "tp_r": 0.75,
+          "sentido": "cortos",
+          "ruptura_n": 55,
+          "rsi_nivel": 30,
+          "orb_hora": 9,
+          "max_velas": 100,
+          "franja": true,
+          "entrada": "inside"
+        },
+        "estado": "EN OBSERVACIÓN"
       }
     ],
     "reales": {
@@ -9711,9 +9977,10 @@
         "2026-11-08",
         "2026-11-13",
         "2026-11-20",
-        "2026-11-22",
+        "2026-11-21",
         "2026-12-03",
         "2026-12-06",
+        "2026-12-07",
         "2026-12-16",
         "2026-12-18"
       ],
@@ -9789,23 +10056,24 @@
         10.55,
         11.24,
         11.95,
-        10.91,
-        11.59,
-        12.26,
-        12.97,
-        13.69,
-        14.37,
-        15.06,
-        14.02,
-        14.72,
-        13.7,
-        14.36,
-        13.29
+        12.66,
+        13.34,
+        14.01,
+        14.73,
+        15.44,
+        16.12,
+        16.81,
+        15.77,
+        16.47,
+        15.45,
+        16.15,
+        16.82,
+        15.75
       ]
     }
   },
   "XRPUSD_D1": {
-    "actualizado": "2026-12-20T20:53",
+    "actualizado": "2026-12-27T21:40",
     "params": {
       "ema": 20,
       "adx_min": 20,
@@ -10039,6 +10307,23 @@
           "entrada": "apoyo"
         },
         "estado": "APROBADA"
+      },
+      {
+        "fecha": "2026-12-20T20:53",
+        "params": {
+          "ema": 20,
+          "adx_min": 20,
+          "sl_atr": 1.5,
+          "tp_r": 0.75,
+          "sentido": "cortos",
+          "ruptura_n": 10,
+          "rsi_nivel": 40,
+          "orb_hora": 9,
+          "max_velas": 10,
+          "franja": false,
+          "entrada": "apoyo"
+        },
+        "estado": "APROBADA"
       }
     ],
     "reales": {
@@ -10231,7 +10516,7 @@
     }
   },
   "XRPUSD_H4": {
-    "actualizado": "2026-12-20T20:53",
+    "actualizado": "2026-12-27T21:40",
     "params": {
       "ema": 200,
       "adx_min": 0,
@@ -10248,87 +10533,87 @@
     "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 31,
-      "esperanza": -0.255,
-      "acierto": 0.452,
-      "gana_med": 0.745,
-      "pierde_med": -1.079,
-      "pf": 0.569,
-      "max_dd": 11.334,
-      "sqn": -1.491,
-      "total_R": -7.908
+      "n": 52,
+      "esperanza": -0.111,
+      "acierto": 0.481,
+      "gana_med": 0.681,
+      "pierde_med": -0.844,
+      "pf": 0.747,
+      "max_dd": 10.141,
+      "sqn": -0.89,
+      "total_R": -5.754
     },
     "monte_carlo": {
-      "p5_esperanza": -0.523,
-      "prob_positiva": 0.066
+      "p5_esperanza": -0.301,
+      "prob_positiva": 0.182
     },
     "historico_completo": {
       "n": 95,
-      "esperanza": 0.177,
-      "acierto": 0.6,
-      "gana_med": 0.802,
-      "pierde_med": -0.76,
-      "pf": 1.583,
+      "esperanza": 0.189,
+      "acierto": 0.611,
+      "gana_med": 0.804,
+      "pierde_med": -0.774,
+      "pf": 1.628,
       "max_dd": 4.154,
-      "sqn": 2.052,
-      "total_R": 16.832
+      "sqn": 2.188,
+      "total_R": 17.996
     },
     "trades_por_semana": 0.92,
     "ventanas": [
       {
-        "entreno_hasta": "2025-10-17",
-        "prueba_hasta": "2026-01-15",
-        "esperanza_entreno": 0.323,
+        "entreno_hasta": "2025-10-24",
+        "prueba_hasta": "2026-01-22",
+        "esperanza_entreno": 0.377,
         "esperanza_prueba": -0.174,
         "trades_prueba": 4
       },
       {
-        "entreno_hasta": "2026-01-15",
-        "prueba_hasta": "2026-04-15",
-        "esperanza_entreno": 0.404,
-        "esperanza_prueba": -0.322,
+        "entreno_hasta": "2026-01-22",
+        "prueba_hasta": "2026-04-22",
+        "esperanza_entreno": 0.203,
+        "esperanza_prueba": -0.113,
+        "trades_prueba": 23
+      },
+      {
+        "entreno_hasta": "2026-04-22",
+        "prueba_hasta": "2026-07-21",
+        "esperanza_entreno": 0.234,
+        "esperanza_prueba": -0.317,
         "trades_prueba": 10
       },
       {
-        "entreno_hasta": "2026-04-15",
-        "prueba_hasta": "2026-07-14",
-        "esperanza_entreno": 0.241,
-        "esperanza_prueba": -0.399,
-        "trades_prueba": 9
-      },
-      {
-        "entreno_hasta": "2026-07-14",
-        "prueba_hasta": "2026-10-12",
-        "esperanza_entreno": 0.525,
-        "esperanza_prueba": -0.05,
-        "trades_prueba": 8
+        "entreno_hasta": "2026-07-21",
+        "prueba_hasta": "2026-10-19",
+        "esperanza_entreno": 0.394,
+        "esperanza_prueba": 0.047,
+        "trades_prueba": 15
       }
     ],
     "laboratorio": {
       "apoyo": {
-        "n": 38,
-        "esperanza": -0.197,
-        "prob_positiva": 0.11
-      },
-      "cruce": {
-        "n": 51,
-        "esperanza": -0.011,
-        "prob_positiva": 0.45
-      },
-      "ruptura": {
-        "n": 57,
-        "esperanza": -0.131,
-        "prob_positiva": 0.13
+        "n": 32,
+        "esperanza": -0.415,
+        "prob_positiva": 0.0
       },
       "inside": {
         "n": 63,
-        "esperanza": 0.03,
-        "prob_positiva": 0.6
+        "esperanza": 0.075,
+        "prob_positiva": 0.79
+      },
+      "cruce": {
+        "n": 74,
+        "esperanza": -0.026,
+        "prob_positiva": 0.39
+      },
+      "ruptura": {
+        "n": 51,
+        "esperanza": -0.13,
+        "prob_positiva": 0.19
       },
       "macd": {
         "n": 42,
-        "esperanza": -0.065,
-        "prob_positiva": 0.28
+        "esperanza": -0.039,
+        "prob_positiva": 0.39
       }
     },
     "degradada": false,
@@ -10451,6 +10736,23 @@
           "entrada": "inside"
         },
         "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:53",
+        "params": {
+          "ema": 200,
+          "adx_min": 0,
+          "sl_atr": 2.5,
+          "tp_r": 1.0,
+          "sentido": "cortos",
+          "ruptura_n": 55,
+          "rsi_nivel": 40,
+          "orb_hora": 9,
+          "max_velas": 20,
+          "franja": false,
+          "entrada": "inside"
+        },
+        "estado": "EN OBSERVACIÓN"
       }
     ],
     "reales": {
@@ -10546,6 +10848,7 @@
         "2026-11-12",
         "2026-11-14",
         "2026-11-23",
+        "2026-11-26",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
@@ -10642,18 +10945,19 @@
         16.7,
         17.65,
         16.61,
-        16.41,
-        17.33,
-        18.28,
-        18.33,
-        19.23,
-        18.13,
-        19.05
+        15.55,
+        15.35,
+        16.27,
+        17.22,
+        17.27,
+        18.17,
+        17.08,
+        18.0
       ]
     }
   },
   "XRPUSD_H1": {
-    "actualizado": "2026-12-20T20:53",
+    "actualizado": "2026-12-27T21:40",
     "params": {
       "ema": 20,
       "adx_min": 30,
@@ -10670,109 +10974,109 @@
     "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 80,
-      "esperanza": 0.125,
-      "acierto": 0.637,
-      "gana_med": 0.797,
-      "pierde_med": -1.058,
-      "pf": 1.325,
-      "max_dd": 3.884,
-      "sqn": 1.104,
-      "total_R": 9.975
+      "n": 84,
+      "esperanza": -0.095,
+      "acierto": 0.488,
+      "gana_med": 0.882,
+      "pierde_med": -1.027,
+      "pf": 0.819,
+      "max_dd": 15.132,
+      "sqn": -0.821,
+      "total_R": -8.001
     },
     "monte_carlo": {
-      "p5_esperanza": -0.06,
-      "prob_positiva": 0.863
+      "p5_esperanza": -0.288,
+      "prob_positiva": 0.21
     },
     "historico_completo": {
       "n": 116,
-      "esperanza": 0.265,
-      "acierto": 0.534,
-      "gana_med": 1.369,
-      "pierde_med": -1.003,
-      "pf": 1.567,
+      "esperanza": 0.268,
+      "acierto": 0.543,
+      "gana_med": 1.354,
+      "pierde_med": -1.024,
+      "pf": 1.572,
       "max_dd": 13.487,
-      "sqn": 2.192,
-      "total_R": 30.718
+      "sqn": 2.215,
+      "total_R": 31.04
     },
     "trades_por_semana": 1.12,
     "ventanas": [
       {
-        "entreno_hasta": "2025-09-17",
-        "prueba_hasta": "2025-12-16",
-        "esperanza_entreno": 0.181,
-        "esperanza_prueba": 0.121,
-        "trades_prueba": 23
+        "entreno_hasta": "2025-09-24",
+        "prueba_hasta": "2025-12-23",
+        "esperanza_entreno": 0.2,
+        "esperanza_prueba": -0.235,
+        "trades_prueba": 22
       },
       {
-        "entreno_hasta": "2025-12-16",
-        "prueba_hasta": "2026-03-16",
-        "esperanza_entreno": 0.27,
-        "esperanza_prueba": 0.004,
-        "trades_prueba": 8
-      },
-      {
-        "entreno_hasta": "2026-03-16",
-        "prueba_hasta": "2026-06-14",
-        "esperanza_entreno": 0.709,
-        "esperanza_prueba": -0.096,
+        "entreno_hasta": "2025-12-23",
+        "prueba_hasta": "2026-03-23",
+        "esperanza_entreno": 0.43,
+        "esperanza_prueba": 0.01,
         "trades_prueba": 12
       },
       {
-        "entreno_hasta": "2026-06-14",
-        "prueba_hasta": "2026-09-12",
-        "esperanza_entreno": 0.706,
-        "esperanza_prueba": 0.017,
-        "trades_prueba": 10
+        "entreno_hasta": "2026-03-23",
+        "prueba_hasta": "2026-06-21",
+        "esperanza_entreno": 0.702,
+        "esperanza_prueba": -0.454,
+        "trades_prueba": 16
       },
       {
-        "entreno_hasta": "2026-09-12",
-        "prueba_hasta": "2026-12-11",
-        "esperanza_entreno": 0.264,
-        "esperanza_prueba": 0.301,
-        "trades_prueba": 27
+        "entreno_hasta": "2026-06-21",
+        "prueba_hasta": "2026-09-19",
+        "esperanza_entreno": 0.838,
+        "esperanza_prueba": -0.198,
+        "trades_prueba": 12
+      },
+      {
+        "entreno_hasta": "2026-09-19",
+        "prueba_hasta": "2026-12-18",
+        "esperanza_entreno": 0.359,
+        "esperanza_prueba": 0.304,
+        "trades_prueba": 22
       }
     ],
     "laboratorio": {
       "orb": {
-        "n": 115,
-        "esperanza": -0.141,
-        "prob_positiva": 0.04
+        "n": 89,
+        "esperanza": -0.037,
+        "prob_positiva": 0.34
       },
       "macd": {
-        "n": 44,
-        "esperanza": -0.088,
-        "prob_positiva": 0.19
+        "n": 49,
+        "esperanza": -0.123,
+        "prob_positiva": 0.12
       },
       "ruptura": {
-        "n": 132,
-        "esperanza": -0.222,
-        "prob_positiva": 0.0
+        "n": 79,
+        "esperanza": -0.062,
+        "prob_positiva": 0.29
       },
       "cruce": {
-        "n": 110,
-        "esperanza": 0.044,
-        "prob_positiva": 0.67
-      },
-      "apoyo": {
-        "n": 137,
-        "esperanza": -0.06,
-        "prob_positiva": 0.25
+        "n": 97,
+        "esperanza": 0.1,
+        "prob_positiva": 0.82
       },
       "inside": {
-        "n": 121,
-        "esperanza": -0.093,
-        "prob_positiva": 0.14
+        "n": 83,
+        "esperanza": -0.085,
+        "prob_positiva": 0.22
       },
-      "rsi": {
-        "n": 48,
-        "esperanza": 0.056,
-        "prob_positiva": 0.64
+      "apoyo": {
+        "n": 90,
+        "esperanza": 0.079,
+        "prob_positiva": 0.8
       },
       "bollinger": {
-        "n": 30,
-        "esperanza": -0.133,
-        "prob_positiva": 0.22
+        "n": 55,
+        "esperanza": -0.097,
+        "prob_positiva": 0.23
+      },
+      "rsi": {
+        "n": 55,
+        "esperanza": -0.147,
+        "prob_positiva": 0.15
       }
     },
     "degradada": false,
@@ -10881,6 +11185,23 @@
       },
       {
         "fecha": "2026-12-14T07:16",
+        "params": {
+          "ema": 20,
+          "adx_min": 30,
+          "sl_atr": 3.0,
+          "tp_r": 1.5,
+          "sentido": "cortos",
+          "ruptura_n": 55,
+          "rsi_nivel": 25,
+          "orb_hora": 9,
+          "max_velas": 100,
+          "franja": true,
+          "entrada": "cruce"
+        },
+        "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:53",
         "params": {
           "ema": 20,
           "adx_min": 30,
@@ -11006,7 +11327,6 @@
         "2026-09-08",
         "2026-09-14",
         "2026-09-15",
-        "2026-09-28",
         "2026-10-07",
         "2026-10-15",
         "2026-10-18",
@@ -11019,7 +11339,7 @@
         "2026-12-16",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-25"
+        "2026-12-27"
       ],
       "R": [
         1.46,
@@ -11125,25 +11445,24 @@
         23.54,
         22.48,
         23.92,
-        25.37,
-        26.75,
-        28.17,
-        29.55,
-        30.96,
-        29.87,
-        28.76,
-        30.1,
-        31.53,
-        30.48,
-        31.82,
-        33.16,
-        31.98,
-        31.92
+        25.3,
+        26.72,
+        28.1,
+        29.52,
+        28.42,
+        27.31,
+        28.65,
+        30.08,
+        29.04,
+        30.38,
+        31.72,
+        30.54,
+        31.04
       ]
     }
   },
   "EURJPY_D1": {
-    "actualizado": "2026-12-20T20:53",
+    "actualizado": "2026-12-27T21:40",
     "params": {
       "ema": 20,
       "adx_min": 0,
@@ -11157,101 +11476,101 @@
       "franja": false,
       "entrada": "cruce"
     },
-    "motivo": "el retador supera al campeón anterior",
+    "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 65,
-      "esperanza": 0.123,
-      "acierto": 0.708,
-      "gana_med": 0.515,
-      "pierde_med": -0.824,
-      "pf": 1.512,
-      "max_dd": 3.063,
-      "sqn": 1.498,
-      "total_R": 8.017
+      "n": 64,
+      "esperanza": 0.075,
+      "acierto": 0.688,
+      "gana_med": 0.475,
+      "pierde_med": -0.805,
+      "pf": 1.3,
+      "max_dd": 4.582,
+      "sqn": 0.939,
+      "total_R": 4.822
     },
     "monte_carlo": {
-      "p5_esperanza": -0.015,
-      "prob_positiva": 0.928
+      "p5_esperanza": -0.059,
+      "prob_positiva": 0.829
     },
     "historico_completo": {
       "n": 100,
-      "esperanza": 0.097,
-      "acierto": 0.73,
+      "esperanza": 0.08,
+      "acierto": 0.72,
       "gana_med": 0.498,
-      "pierde_med": -0.986,
-      "pf": 1.366,
+      "pierde_med": -0.997,
+      "pf": 1.286,
       "max_dd": 5.316,
-      "sqn": 1.463,
-      "total_R": 9.745
+      "sqn": 1.178,
+      "total_R": 7.967
     },
     "trades_por_semana": 0.19,
     "ventanas": [
       {
-        "entreno_hasta": "2019-12-18",
-        "prueba_hasta": "2020-12-17",
-        "esperanza_entreno": 0.039,
-        "esperanza_prueba": -0.045,
-        "trades_prueba": 13
+        "entreno_hasta": "2019-12-25",
+        "prueba_hasta": "2020-12-24",
+        "esperanza_entreno": -0.033,
+        "esperanza_prueba": -0.328,
+        "trades_prueba": 11
       },
       {
-        "entreno_hasta": "2020-12-17",
-        "prueba_hasta": "2021-12-17",
+        "entreno_hasta": "2020-12-24",
+        "prueba_hasta": "2021-12-24",
         "esperanza_entreno": 0.263,
         "esperanza_prueba": 0.188,
         "trades_prueba": 15
       },
       {
-        "entreno_hasta": "2021-12-17",
-        "prueba_hasta": "2022-12-16",
+        "entreno_hasta": "2021-12-24",
+        "prueba_hasta": "2022-12-23",
         "esperanza_entreno": 0.22,
         "esperanza_prueba": -0.409,
         "trades_prueba": 5
       },
       {
-        "entreno_hasta": "2022-12-16",
-        "prueba_hasta": "2023-12-15",
-        "esperanza_entreno": 0.146,
+        "entreno_hasta": "2022-12-23",
+        "prueba_hasta": "2023-12-22",
+        "esperanza_entreno": 0.136,
         "esperanza_prueba": 0.0,
         "trades_prueba": 0
       },
       {
-        "entreno_hasta": "2023-12-15",
-        "prueba_hasta": "2024-12-16",
+        "entreno_hasta": "2023-12-22",
+        "prueba_hasta": "2024-12-23",
         "esperanza_entreno": 0.17,
-        "esperanza_prueba": 0.369,
-        "trades_prueba": 12
+        "esperanza_prueba": 0.367,
+        "trades_prueba": 13
       },
       {
-        "entreno_hasta": "2024-12-16",
-        "prueba_hasta": "2025-12-16",
-        "esperanza_entreno": 0.329,
+        "entreno_hasta": "2024-12-23",
+        "prueba_hasta": "2025-12-23",
+        "esperanza_entreno": 0.324,
         "esperanza_prueba": 0.191,
         "trades_prueba": 10
       },
       {
-        "entreno_hasta": "2025-12-16",
-        "prueba_hasta": "2026-12-16",
+        "entreno_hasta": "2025-12-23",
+        "prueba_hasta": "2026-12-23",
         "esperanza_entreno": 0.289,
-        "esperanza_prueba": 0.15,
+        "esperanza_prueba": 0.097,
         "trades_prueba": 10
       }
     ],
     "laboratorio": {
-      "cruce": {
-        "n": 68,
-        "esperanza": 0.099,
-        "prob_positiva": 0.87
-      },
       "apoyo": {
         "n": 20,
         "esperanza": 0.038,
         "prob_positiva": 0.61
       },
+      "cruce": {
+        "n": 49,
+        "esperanza": 0.111,
+        "prob_positiva": 0.9
+      },
       "ruptura": {
-        "n": 47,
-        "esperanza": 0.068,
-        "prob_positiva": 0.76
+        "n": 45,
+        "esperanza": -0.02,
+        "prob_positiva": 0.44
       }
     },
     "degradada": false,
@@ -11366,6 +11685,23 @@
           "sl_atr": 1.5,
           "tp_r": 0.75,
           "sentido": "ambos",
+          "ruptura_n": 20,
+          "rsi_nivel": 35,
+          "orb_hora": 15,
+          "max_velas": 100,
+          "franja": false,
+          "entrada": "cruce"
+        },
+        "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:53",
+        "params": {
+          "ema": 20,
+          "adx_min": 0,
+          "sl_atr": 2.0,
+          "tp_r": 0.5,
+          "sentido": "largos",
           "ruptura_n": 20,
           "rsi_nivel": 35,
           "orb_hora": 15,
@@ -11588,7 +11924,7 @@
     }
   },
   "EURJPY_H4": {
-    "actualizado": "2026-12-20T20:53",
+    "actualizado": "2026-12-27T21:40",
     "params": {
       "ema": 50,
       "adx_min": 15,
@@ -11602,111 +11938,111 @@
       "franja": false,
       "entrada": "apoyo"
     },
-    "motivo": "el retador supera al campeón anterior",
+    "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 65,
-      "esperanza": -0.1,
-      "acierto": 0.477,
-      "gana_med": 0.882,
+      "n": 68,
+      "esperanza": -0.108,
+      "acierto": 0.544,
+      "gana_med": 0.634,
       "pierde_med": -0.995,
-      "pf": 0.808,
-      "max_dd": 12.068,
-      "sqn": -0.838,
-      "total_R": -6.481
+      "pf": 0.761,
+      "max_dd": 12.059,
+      "sqn": -1.041,
+      "total_R": -7.377
     },
     "monte_carlo": {
-      "p5_esperanza": -0.294,
-      "prob_positiva": 0.195
+      "p5_esperanza": -0.273,
+      "prob_positiva": 0.15
     },
     "historico_completo": {
-      "n": 158,
-      "esperanza": 0.116,
-      "acierto": 0.639,
+      "n": 159,
+      "esperanza": 0.104,
+      "acierto": 0.629,
       "gana_med": 0.698,
-      "pierde_med": -0.915,
-      "pf": 1.353,
+      "pierde_med": -0.902,
+      "pf": 1.312,
       "max_dd": 10.496,
-      "sqn": 1.456,
-      "total_R": 18.393
+      "sqn": 1.304,
+      "total_R": 16.608
     },
-    "trades_por_semana": 1.09,
+    "trades_por_semana": 1.1,
     "ventanas": [
       {
-        "entreno_hasta": "2024-12-27",
-        "prueba_hasta": "2025-03-28",
-        "esperanza_entreno": 0.466,
-        "esperanza_prueba": -0.013,
+        "entreno_hasta": "2025-01-03",
+        "prueba_hasta": "2025-04-04",
+        "esperanza_entreno": 0.632,
+        "esperanza_prueba": -0.486,
         "trades_prueba": 14
       },
       {
-        "entreno_hasta": "2025-03-28",
-        "prueba_hasta": "2025-06-27",
-        "esperanza_entreno": 0.382,
-        "esperanza_prueba": -0.042,
-        "trades_prueba": 10
-      },
-      {
-        "entreno_hasta": "2025-06-27",
-        "prueba_hasta": "2025-09-25",
-        "esperanza_entreno": 0.374,
-        "esperanza_prueba": -0.152,
-        "trades_prueba": 12
-      },
-      {
-        "entreno_hasta": "2025-09-25",
-        "prueba_hasta": "2025-12-24",
-        "esperanza_entreno": 0.382,
-        "esperanza_prueba": -0.16,
+        "entreno_hasta": "2025-04-04",
+        "prueba_hasta": "2025-07-04",
+        "esperanza_entreno": 0.401,
+        "esperanza_prueba": 0.097,
         "trades_prueba": 9
       },
       {
-        "entreno_hasta": "2025-12-24",
-        "prueba_hasta": "2026-03-24",
-        "esperanza_entreno": 0.581,
-        "esperanza_prueba": -0.225,
+        "entreno_hasta": "2025-07-04",
+        "prueba_hasta": "2025-10-02",
+        "esperanza_entreno": 0.247,
+        "esperanza_prueba": 0.04,
+        "trades_prueba": 11
+      },
+      {
+        "entreno_hasta": "2025-10-02",
+        "prueba_hasta": "2025-12-31",
+        "esperanza_entreno": 0.211,
+        "esperanza_prueba": -0.146,
         "trades_prueba": 5
       },
       {
-        "entreno_hasta": "2026-03-24",
-        "prueba_hasta": "2026-06-22",
-        "esperanza_entreno": 0.479,
-        "esperanza_prueba": -0.7,
+        "entreno_hasta": "2025-12-31",
+        "prueba_hasta": "2026-03-31",
+        "esperanza_entreno": 0.581,
+        "esperanza_prueba": -0.358,
         "trades_prueba": 6
       },
       {
-        "entreno_hasta": "2026-06-22",
-        "prueba_hasta": "2026-09-20",
-        "esperanza_entreno": 0.429,
-        "esperanza_prueba": 0.3,
-        "trades_prueba": 9
+        "entreno_hasta": "2026-03-31",
+        "prueba_hasta": "2026-06-29",
+        "esperanza_entreno": 0.306,
+        "esperanza_prueba": -0.063,
+        "trades_prueba": 15
+      },
+      {
+        "entreno_hasta": "2026-06-29",
+        "prueba_hasta": "2026-09-27",
+        "esperanza_entreno": 0.342,
+        "esperanza_prueba": 0.242,
+        "trades_prueba": 8
       }
     ],
     "laboratorio": {
       "ruptura": {
-        "n": 92,
-        "esperanza": -0.048,
-        "prob_positiva": 0.32
+        "n": 86,
+        "esperanza": -0.124,
+        "prob_positiva": 0.09
       },
       "inside": {
-        "n": 63,
-        "esperanza": -0.15,
-        "prob_positiva": 0.06
+        "n": 68,
+        "esperanza": -0.069,
+        "prob_positiva": 0.23
+      },
+      "apoyo": {
+        "n": 77,
+        "esperanza": 0.017,
+        "prob_positiva": 0.58
       },
       "macd": {
         "n": 48,
-        "esperanza": -0.088,
-        "prob_positiva": 0.2
+        "esperanza": -0.114,
+        "prob_positiva": 0.14
       },
       "cruce": {
-        "n": 60,
-        "esperanza": 0.024,
-        "prob_positiva": 0.59
-      },
-      "apoyo": {
-        "n": 63,
-        "esperanza": 0.111,
-        "prob_positiva": 0.89
+        "n": 74,
+        "esperanza": -0.032,
+        "prob_positiva": 0.37
       }
     },
     "degradada": false,
@@ -11829,6 +12165,23 @@
           "entrada": "apoyo"
         },
         "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:53",
+        "params": {
+          "ema": 50,
+          "adx_min": 15,
+          "sl_atr": 1.5,
+          "tp_r": 0.75,
+          "sentido": "ambos",
+          "ruptura_n": 10,
+          "rsi_nivel": 35,
+          "orb_hora": 9,
+          "max_velas": 10,
+          "franja": false,
+          "entrada": "apoyo"
+        },
+        "estado": "EN OBSERVACIÓN"
       }
     ],
     "reales": {
@@ -11854,11 +12207,11 @@
         "2024-08-27",
         "2024-09-02",
         "2024-09-03",
-        "2024-09-18",
         "2024-09-30",
         "2024-10-01",
         "2024-10-02",
         "2024-10-16",
+        "2024-10-17",
         "2024-10-21",
         "2024-10-21",
         "2024-11-13",
@@ -11871,7 +12224,6 @@
         "2024-12-18",
         "2024-12-19",
         "2024-12-31",
-        "2025-01-02",
         "2025-01-06",
         "2025-01-09",
         "2025-01-10",
@@ -11880,6 +12232,7 @@
         "2025-01-21",
         "2025-01-24",
         "2025-01-29",
+        "2025-02-12",
         "2025-02-18",
         "2025-03-04",
         "2025-03-21",
@@ -11887,7 +12240,6 @@
         "2025-03-27",
         "2025-04-02",
         "2025-04-04",
-        "2025-04-09",
         "2025-04-17",
         "2025-04-29",
         "2025-05-06",
@@ -11902,9 +12254,9 @@
         "2025-07-01",
         "2025-07-22",
         "2025-07-23",
+        "2025-07-23",
         "2025-07-25",
         "2025-08-01",
-        "2025-08-07",
         "2025-08-14",
         "2025-08-17",
         "2025-08-22",
@@ -11921,8 +12273,8 @@
         "2025-10-29",
         "2025-10-30",
         "2025-11-04",
-        "2025-11-06",
         "2025-11-10",
+        "2025-11-24",
         "2025-12-01",
         "2025-12-02",
         "2025-12-08",
@@ -11938,12 +12290,12 @@
         "2026-02-20",
         "2026-02-23",
         "2026-03-03",
-        "2026-03-06",
         "2026-03-10",
         "2026-03-18",
         "2026-03-20",
         "2026-04-01",
         "2026-04-03",
+        "2026-04-20",
         "2026-04-30",
         "2026-05-11",
         "2026-05-14",
@@ -11954,7 +12306,6 @@
         "2026-05-24",
         "2026-05-28",
         "2026-06-04",
-        "2026-06-08",
         "2026-06-11",
         "2026-06-11",
         "2026-06-15",
@@ -11964,12 +12315,14 @@
         "2026-07-03",
         "2026-07-06",
         "2026-07-08",
-        "2026-07-15",
+        "2026-07-10",
+        "2026-07-14",
+        "2026-07-21",
+        "2026-07-28",
         "2026-07-30",
         "2026-08-10",
         "2026-08-31",
         "2026-09-02",
-        "2026-09-18",
         "2026-10-01",
         "2026-10-07",
         "2026-10-12",
@@ -12006,11 +12359,11 @@
         -3.82,
         -3.09,
         -2.37,
-        -1.64,
         -0.9,
         -1.92,
         -1.18,
         -2.22,
+        -3.25,
         -2.53,
         -1.81,
         -2.84,
@@ -12023,7 +12376,6 @@
         -4.76,
         -4.03,
         -3.3,
-        -2.57,
         -1.85,
         -1.12,
         -2.15,
@@ -12032,6 +12384,7 @@
         -3.46,
         -2.74,
         -3.12,
+        -2.39,
         -1.66,
         -2.67,
         -3.69,
@@ -12039,7 +12392,6 @@
         -3.28,
         -4.3,
         -5.31,
-        -6.33,
         -7.17,
         -6.45,
         -5.73,
@@ -12053,10 +12405,10 @@
         -5.63,
         -4.91,
         -5.94,
+        -6.97,
         -8.0,
         -7.27,
         -8.29,
-        -7.57,
         -6.85,
         -6.13,
         -5.41,
@@ -12073,8 +12425,8 @@
         -0.96,
         -0.24,
         -1.27,
-        -0.55,
         0.17,
+        0.89,
         -0.14,
         0.57,
         1.29,
@@ -12090,12 +12442,12 @@
         3.25,
         2.22,
         2.94,
-        3.66,
         4.39,
         5.02,
         5.74,
         6.46,
         6.33,
+        5.3,
         4.28,
         4.99,
         5.7,
@@ -12106,7 +12458,6 @@
         8.45,
         7.4,
         8.1,
-        8.81,
         8.72,
         9.42,
         10.13,
@@ -12116,34 +12467,36 @@
         11.56,
         12.28,
         12.98,
-        11.94,
-        13.37,
-        14.09,
-        14.79,
-        13.74,
-        14.47,
-        15.19,
-        15.91,
-        14.89,
-        15.6,
-        14.57,
-        13.54,
-        14.26,
-        14.98,
-        13.95,
-        12.92,
-        13.63,
-        14.35,
-        15.07,
-        15.8,
-        16.1,
-        15.07,
-        14.0
+        13.69,
+        13.86,
+        14.55,
+        15.24,
+        15.97,
+        16.7,
+        17.4,
+        16.35,
+        17.79,
+        18.52,
+        17.49,
+        18.21,
+        17.17,
+        16.14,
+        16.86,
+        17.59,
+        16.56,
+        15.52,
+        16.24,
+        16.96,
+        17.68,
+        18.4,
+        18.71,
+        17.68,
+        16.61
       ]
     }
   },
   "EURJPY_H1": {
-    "actualizado": "2026-12-20T20:53",
+    "actualizado": "2026-12-27T21:40",
     "params": {
       "ema": 50,
       "adx_min": 25,
@@ -12160,130 +12513,130 @@
     "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 162,
-      "esperanza": 0.002,
-      "acierto": 0.623,
-      "gana_med": 0.577,
-      "pierde_med": -0.951,
-      "pf": 1.005,
-      "max_dd": 8.62,
-      "sqn": 0.025,
-      "total_R": 0.319
+      "n": 186,
+      "esperanza": -0.086,
+      "acierto": 0.543,
+      "gana_med": 0.542,
+      "pierde_med": -0.833,
+      "pf": 0.773,
+      "max_dd": 17.218,
+      "sqn": -1.152,
+      "total_R": -16.042
     },
     "monte_carlo": {
-      "p5_esperanza": -0.099,
-      "prob_positiva": 0.531
+      "p5_esperanza": -0.175,
+      "prob_positiva": 0.057
     },
     "historico_completo": {
-      "n": 68,
-      "esperanza": -0.016,
-      "acierto": 0.662,
+      "n": 67,
+      "esperanza": -0.001,
+      "acierto": 0.672,
       "gana_med": 0.425,
-      "pierde_med": -0.879,
-      "pf": 0.945,
-      "max_dd": 7.899,
-      "sqn": -0.207,
-      "total_R": -1.102
+      "pierde_med": -0.871,
+      "pf": 0.997,
+      "max_dd": 6.856,
+      "sqn": -0.011,
+      "total_R": -0.059
     },
-    "trades_por_semana": 0.47,
+    "trades_por_semana": 0.46,
     "ventanas": [
       {
-        "entreno_hasta": "2024-11-29",
-        "prueba_hasta": "2025-02-27",
-        "esperanza_entreno": 0.334,
-        "esperanza_prueba": 0.29,
-        "trades_prueba": 21
+        "entreno_hasta": "2024-12-06",
+        "prueba_hasta": "2025-03-06",
+        "esperanza_entreno": 0.188,
+        "esperanza_prueba": 0.02,
+        "trades_prueba": 20
       },
       {
-        "entreno_hasta": "2025-02-27",
-        "prueba_hasta": "2025-05-28",
-        "esperanza_entreno": 0.316,
-        "esperanza_prueba": -0.121,
-        "trades_prueba": 13
+        "entreno_hasta": "2025-03-06",
+        "prueba_hasta": "2025-06-04",
+        "esperanza_entreno": 0.266,
+        "esperanza_prueba": -0.336,
+        "trades_prueba": 4
       },
       {
-        "entreno_hasta": "2025-05-28",
-        "prueba_hasta": "2025-08-26",
-        "esperanza_entreno": 0.16,
-        "esperanza_prueba": -0.292,
-        "trades_prueba": 11
+        "entreno_hasta": "2025-06-04",
+        "prueba_hasta": "2025-09-02",
+        "esperanza_entreno": 0.223,
+        "esperanza_prueba": -0.622,
+        "trades_prueba": 12
       },
       {
-        "entreno_hasta": "2025-08-26",
-        "prueba_hasta": "2025-11-24",
-        "esperanza_entreno": 0.226,
-        "esperanza_prueba": -0.1,
-        "trades_prueba": 24
+        "entreno_hasta": "2025-09-02",
+        "prueba_hasta": "2025-12-01",
+        "esperanza_entreno": 0.159,
+        "esperanza_prueba": -0.037,
+        "trades_prueba": 28
       },
       {
-        "entreno_hasta": "2025-11-24",
-        "prueba_hasta": "2026-02-20",
-        "esperanza_entreno": 0.248,
-        "esperanza_prueba": 0.122,
-        "trades_prueba": 26
+        "entreno_hasta": "2025-12-01",
+        "prueba_hasta": "2026-02-27",
+        "esperanza_entreno": 0.24,
+        "esperanza_prueba": 0.077,
+        "trades_prueba": 27
       },
       {
-        "entreno_hasta": "2026-02-20",
-        "prueba_hasta": "2026-05-22",
-        "esperanza_entreno": 0.237,
-        "esperanza_prueba": -0.02,
-        "trades_prueba": 48
+        "entreno_hasta": "2026-02-27",
+        "prueba_hasta": "2026-05-29",
+        "esperanza_entreno": 0.291,
+        "esperanza_prueba": -0.041,
+        "trades_prueba": 46
       },
       {
-        "entreno_hasta": "2026-05-22",
-        "prueba_hasta": "2026-08-21",
-        "esperanza_entreno": 0.157,
-        "esperanza_prueba": 0.078,
-        "trades_prueba": 17
+        "entreno_hasta": "2026-05-29",
+        "prueba_hasta": "2026-08-28",
+        "esperanza_entreno": 0.253,
+        "esperanza_prueba": -0.118,
+        "trades_prueba": 22
       },
       {
-        "entreno_hasta": "2026-08-21",
-        "prueba_hasta": "2026-11-19",
-        "esperanza_entreno": 0.273,
-        "esperanza_prueba": -1.057,
-        "trades_prueba": 2
+        "entreno_hasta": "2026-08-28",
+        "prueba_hasta": "2026-11-26",
+        "esperanza_entreno": 0.26,
+        "esperanza_prueba": -0.155,
+        "trades_prueba": 27
       }
     ],
     "laboratorio": {
       "ruptura": {
-        "n": 144,
-        "esperanza": 0.147,
-        "prob_positiva": 0.98
-      },
-      "bollinger": {
-        "n": 40,
-        "esperanza": 0.056,
-        "prob_positiva": 0.67
-      },
-      "inside": {
-        "n": 139,
-        "esperanza": -0.123,
-        "prob_positiva": 0.04
-      },
-      "apoyo": {
-        "n": 277,
-        "esperanza": -0.057,
-        "prob_positiva": 0.1
+        "n": 186,
+        "esperanza": -0.03,
+        "prob_positiva": 0.27
       },
       "orb": {
-        "n": 102,
-        "esperanza": 0.086,
-        "prob_positiva": 0.85
+        "n": 155,
+        "esperanza": -0.038,
+        "prob_positiva": 0.24
+      },
+      "bollinger": {
+        "n": 79,
+        "esperanza": 0.031,
+        "prob_positiva": 0.65
+      },
+      "inside": {
+        "n": 116,
+        "esperanza": -0.181,
+        "prob_positiva": 0.01
       },
       "cruce": {
-        "n": 204,
-        "esperanza": -0.056,
-        "prob_positiva": 0.17
+        "n": 206,
+        "esperanza": -0.013,
+        "prob_positiva": 0.41
       },
       "macd": {
-        "n": 103,
-        "esperanza": 0.006,
-        "prob_positiva": 0.54
+        "n": 186,
+        "esperanza": -0.044,
+        "prob_positiva": 0.23
+      },
+      "apoyo": {
+        "n": 261,
+        "esperanza": -0.182,
+        "prob_positiva": 0.0
       },
       "rsi": {
-        "n": 59,
-        "esperanza": -0.12,
-        "prob_positiva": 0.11
+        "n": 77,
+        "esperanza": -0.138,
+        "prob_positiva": 0.08
       }
     },
     "degradada": false,
@@ -12406,6 +12759,23 @@
           "entrada": "macd"
         },
         "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:53",
+        "params": {
+          "ema": 50,
+          "adx_min": 25,
+          "sl_atr": 2.0,
+          "tp_r": 0.5,
+          "sentido": "largos",
+          "ruptura_n": 55,
+          "rsi_nivel": 35,
+          "orb_hora": 9,
+          "max_velas": 10,
+          "franja": false,
+          "entrada": "macd"
+        },
+        "estado": "EN OBSERVACIÓN"
       }
     ],
     "reales": {
@@ -12470,7 +12840,6 @@
         "2026-05-12",
         "2026-07-01",
         "2026-07-08",
-        "2026-07-15",
         "2026-08-10",
         "2026-08-13",
         "2026-08-14",
@@ -12541,22 +12910,21 @@
         -2.39,
         -1.95,
         -1.5,
-        -1.05,
-        -0.62,
-        -0.2,
+        -1.07,
+        -0.65,
+        -0.22,
         0.23,
-        0.68,
-        1.11,
-        1.57,
-        2.03,
-        2.49,
-        1.43,
-        0.39
+        0.66,
+        1.12,
+        1.58,
+        2.04,
+        0.98,
+        -0.06
       ]
     }
   },
   "GBPJPY_D1": {
-    "actualizado": "2026-12-20T20:53",
+    "actualizado": "2026-12-27T21:40",
     "params": {
       "ema": 50,
       "adx_min": 0,
@@ -12573,19 +12941,19 @@
     "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 71,
-      "esperanza": 0.059,
-      "acierto": 0.577,
-      "gana_med": 0.746,
-      "pierde_med": -0.881,
-      "pf": 1.157,
-      "max_dd": 9.473,
-      "sqn": 0.552,
-      "total_R": 4.16
+      "n": 94,
+      "esperanza": -0.033,
+      "acierto": 0.596,
+      "gana_med": 0.613,
+      "pierde_med": -0.985,
+      "pf": 0.918,
+      "max_dd": 8.93,
+      "sqn": -0.39,
+      "total_R": -3.084
     },
     "monte_carlo": {
-      "p5_esperanza": -0.115,
-      "prob_positiva": 0.707
+      "p5_esperanza": -0.17,
+      "prob_positiva": 0.344
     },
     "historico_completo": {
       "n": 87,
@@ -12601,75 +12969,75 @@
     "trades_por_semana": 0.17,
     "ventanas": [
       {
-        "entreno_hasta": "2019-12-18",
-        "prueba_hasta": "2020-12-17",
-        "esperanza_entreno": 0.48,
-        "esperanza_prueba": -0.036,
+        "entreno_hasta": "2019-12-25",
+        "prueba_hasta": "2020-12-24",
+        "esperanza_entreno": 0.365,
+        "esperanza_prueba": -0.251,
+        "trades_prueba": 14
+      },
+      {
+        "entreno_hasta": "2020-12-24",
+        "prueba_hasta": "2021-12-24",
+        "esperanza_entreno": 0.498,
+        "esperanza_prueba": -0.322,
+        "trades_prueba": 10
+      },
+      {
+        "entreno_hasta": "2021-12-24",
+        "prueba_hasta": "2022-12-23",
+        "esperanza_entreno": 0.15,
+        "esperanza_prueba": 0.125,
+        "trades_prueba": 21
+      },
+      {
+        "entreno_hasta": "2022-12-23",
+        "prueba_hasta": "2023-12-22",
+        "esperanza_entreno": 0.198,
+        "esperanza_prueba": 0.167,
+        "trades_prueba": 17
+      },
+      {
+        "entreno_hasta": "2023-12-22",
+        "prueba_hasta": "2024-12-23",
+        "esperanza_entreno": 0.198,
+        "esperanza_prueba": -0.295,
         "trades_prueba": 13
       },
       {
-        "entreno_hasta": "2020-12-17",
-        "prueba_hasta": "2021-12-17",
-        "esperanza_entreno": 0.498,
-        "esperanza_prueba": -0.357,
+        "entreno_hasta": "2024-12-23",
+        "prueba_hasta": "2025-12-23",
+        "esperanza_entreno": 0.326,
+        "esperanza_prueba": 0.031,
         "trades_prueba": 9
       },
       {
-        "entreno_hasta": "2021-12-17",
-        "prueba_hasta": "2022-12-16",
-        "esperanza_entreno": 0.151,
-        "esperanza_prueba": -1.102,
-        "trades_prueba": 3
-      },
-      {
-        "entreno_hasta": "2022-12-16",
-        "prueba_hasta": "2023-12-15",
-        "esperanza_entreno": 0.198,
-        "esperanza_prueba": 0.185,
-        "trades_prueba": 18
-      },
-      {
-        "entreno_hasta": "2023-12-15",
-        "prueba_hasta": "2024-12-16",
-        "esperanza_entreno": 0.463,
-        "esperanza_prueba": 1.198,
-        "trades_prueba": 5
-      },
-      {
-        "entreno_hasta": "2024-12-16",
-        "prueba_hasta": "2025-12-16",
-        "esperanza_entreno": 0.389,
-        "esperanza_prueba": -0.014,
-        "trades_prueba": 13
-      },
-      {
-        "entreno_hasta": "2025-12-16",
-        "prueba_hasta": "2026-12-16",
+        "entreno_hasta": "2025-12-23",
+        "prueba_hasta": "2026-12-23",
         "esperanza_entreno": 0.239,
-        "esperanza_prueba": 0.202,
+        "esperanza_prueba": 0.173,
         "trades_prueba": 10
       }
     ],
     "laboratorio": {
       "cruce": {
-        "n": 88,
-        "esperanza": 0.112,
-        "prob_positiva": 0.88
+        "n": 94,
+        "esperanza": -0.033,
+        "prob_positiva": 0.34
       },
       "apoyo": {
-        "n": 17,
-        "esperanza": 0.008,
-        "prob_positiva": 0.52
+        "n": 16,
+        "esperanza": 0.023,
+        "prob_positiva": 0.55
       },
       "macd": {
-        "n": 11,
-        "esperanza": 0.02,
-        "prob_positiva": 0.59
+        "n": 22,
+        "esperanza": 0.079,
+        "prob_positiva": 0.68
       },
       "ruptura": {
-        "n": 35,
-        "esperanza": -0.225,
-        "prob_positiva": 0.08
+        "n": 37,
+        "esperanza": -0.185,
+        "prob_positiva": 0.09
       }
     },
     "degradada": false,
@@ -12778,6 +13146,23 @@
       },
       {
         "fecha": "2026-12-14T07:16",
+        "params": {
+          "ema": 50,
+          "adx_min": 0,
+          "sl_atr": 1.0,
+          "tp_r": 0.75,
+          "sentido": "largos",
+          "ruptura_n": 55,
+          "rsi_nivel": 35,
+          "orb_hora": 15,
+          "max_velas": 20,
+          "franja": false,
+          "entrada": "cruce"
+        },
+        "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:53",
         "params": {
           "ema": 50,
           "adx_min": 0,
@@ -12980,7 +13365,7 @@
     }
   },
   "GBPJPY_H4": {
-    "actualizado": "2026-12-20T20:53",
+    "actualizado": "2026-12-27T21:40",
     "params": {
       "ema": 50,
       "adx_min": 0,
@@ -12997,108 +13382,108 @@
     "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 65,
-      "esperanza": 0.069,
-      "acierto": 0.692,
-      "gana_med": 0.511,
-      "pierde_med": -0.924,
-      "pf": 1.244,
-      "max_dd": 3.774,
-      "sqn": 0.787,
-      "total_R": 4.504
+      "n": 67,
+      "esperanza": -0.043,
+      "acierto": 0.612,
+      "gana_med": 0.528,
+      "pierde_med": -0.943,
+      "pf": 0.883,
+      "max_dd": 9.174,
+      "sqn": -0.46,
+      "total_R": -2.868
     },
     "monte_carlo": {
-      "p5_esperanza": -0.079,
-      "prob_positiva": 0.777
+      "p5_esperanza": -0.196,
+      "prob_positiva": 0.329
     },
     "historico_completo": {
       "n": 128,
-      "esperanza": 0.119,
-      "acierto": 0.758,
+      "esperanza": 0.115,
+      "acierto": 0.75,
       "gana_med": 0.483,
-      "pierde_med": -1.02,
-      "pf": 1.482,
+      "pierde_med": -0.988,
+      "pf": 1.467,
       "max_dd": 6.717,
-      "sqn": 1.839,
-      "total_R": 15.238
+      "sqn": 1.783,
+      "total_R": 14.754
     },
     "trades_por_semana": 0.88,
     "ventanas": [
       {
-        "entreno_hasta": "2024-12-27",
-        "prueba_hasta": "2025-03-28",
-        "esperanza_entreno": 0.564,
-        "esperanza_prueba": -0.149,
+        "entreno_hasta": "2025-01-03",
+        "prueba_hasta": "2025-04-04",
+        "esperanza_entreno": 0.407,
+        "esperanza_prueba": -0.168,
         "trades_prueba": 14
       },
       {
-        "entreno_hasta": "2025-03-28",
-        "prueba_hasta": "2025-06-27",
-        "esperanza_entreno": 0.294,
-        "esperanza_prueba": 0.482,
-        "trades_prueba": 4
-      },
-      {
-        "entreno_hasta": "2025-06-27",
-        "prueba_hasta": "2025-09-25",
-        "esperanza_entreno": 0.219,
-        "esperanza_prueba": 0.062,
-        "trades_prueba": 11
-      },
-      {
-        "entreno_hasta": "2025-09-25",
-        "prueba_hasta": "2025-12-24",
-        "esperanza_entreno": 0.208,
-        "esperanza_prueba": 0.145,
-        "trades_prueba": 9
-      },
-      {
-        "entreno_hasta": "2025-12-24",
-        "prueba_hasta": "2026-03-24",
-        "esperanza_entreno": 0.386,
-        "esperanza_prueba": 0.194,
-        "trades_prueba": 11
-      },
-      {
-        "entreno_hasta": "2026-03-24",
-        "prueba_hasta": "2026-06-22",
-        "esperanza_entreno": 0.309,
-        "esperanza_prueba": 0.068,
+        "entreno_hasta": "2025-04-04",
+        "prueba_hasta": "2025-07-04",
+        "esperanza_entreno": 0.479,
+        "esperanza_prueba": -0.175,
         "trades_prueba": 10
       },
       {
-        "entreno_hasta": "2026-06-22",
-        "prueba_hasta": "2026-09-20",
+        "entreno_hasta": "2025-07-04",
+        "prueba_hasta": "2025-10-02",
+        "esperanza_entreno": 0.307,
+        "esperanza_prueba": -0.629,
+        "trades_prueba": 4
+      },
+      {
+        "entreno_hasta": "2025-10-02",
+        "prueba_hasta": "2025-12-31",
+        "esperanza_entreno": 0.199,
+        "esperanza_prueba": 0.131,
+        "trades_prueba": 10
+      },
+      {
+        "entreno_hasta": "2025-12-31",
+        "prueba_hasta": "2026-03-31",
         "esperanza_entreno": 0.33,
-        "esperanza_prueba": -0.022,
+        "esperanza_prueba": 0.168,
+        "trades_prueba": 13
+      },
+      {
+        "entreno_hasta": "2026-03-31",
+        "prueba_hasta": "2026-06-29",
+        "esperanza_entreno": 0.27,
+        "esperanza_prueba": 0.188,
+        "trades_prueba": 10
+      },
+      {
+        "entreno_hasta": "2026-06-29",
+        "prueba_hasta": "2026-09-27",
+        "esperanza_entreno": 0.335,
+        "esperanza_prueba": -0.272,
         "trades_prueba": 6
       }
     ],
     "laboratorio": {
       "inside": {
-        "n": 64,
-        "esperanza": -0.016,
-        "prob_positiva": 0.43
+        "n": 53,
+        "esperanza": -0.264,
+        "prob_positiva": 0.01
       },
       "ruptura": {
-        "n": 59,
-        "esperanza": -0.012,
-        "prob_positiva": 0.47
+        "n": 45,
+        "esperanza": -0.186,
+        "prob_positiva": 0.09
       },
       "apoyo": {
-        "n": 99,
-        "esperanza": -0.073,
-        "prob_positiva": 0.16
+        "n": 80,
+        "esperanza": -0.033,
+        "prob_positiva": 0.35
       },
       "cruce": {
-        "n": 76,
-        "esperanza": 0.035,
-        "prob_positiva": 0.66
+        "n": 85,
+        "esperanza": -0.033,
+        "prob_positiva": 0.38
       },
       "macd": {
-        "n": 68,
-        "esperanza": 0.046,
-        "prob_positiva": 0.7
+        "n": 76,
+        "esperanza": 0.03,
+        "prob_positiva": 0.65
       }
     },
     "degradada": false,
@@ -13207,6 +13592,23 @@
       },
       {
         "fecha": "2026-12-14T07:16",
+        "params": {
+          "ema": 50,
+          "adx_min": 0,
+          "sl_atr": 2.5,
+          "tp_r": 0.5,
+          "sentido": "largos",
+          "ruptura_n": 10,
+          "rsi_nivel": 35,
+          "orb_hora": 15,
+          "max_velas": 100,
+          "franja": false,
+          "entrada": "apoyo"
+        },
+        "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:53",
         "params": {
           "ema": 50,
           "adx_min": 0,
@@ -13486,12 +13888,12 @@
         13.81,
         14.28,
         14.76,
-        14.71
+        14.75
       ]
     }
   },
   "GBPJPY_H1": {
-    "actualizado": "2026-12-20T20:53",
+    "actualizado": "2026-12-27T21:40",
     "params": {
       "ema": 50,
       "adx_min": 25,
@@ -13508,130 +13910,130 @@
     "motivo": "el campeón anterior sigue siendo mejor",
     "estado": "EN OBSERVACIÓN",
     "fuera_de_muestra": {
-      "n": 105,
-      "esperanza": -0.038,
-      "acierto": 0.638,
-      "gana_med": 0.47,
-      "pierde_med": -0.935,
-      "pf": 0.887,
-      "max_dd": 7.093,
-      "sqn": -0.541,
-      "total_R": -4.03
+      "n": 175,
+      "esperanza": -0.052,
+      "acierto": 0.554,
+      "gana_med": 0.528,
+      "pierde_med": -0.772,
+      "pf": 0.85,
+      "max_dd": 9.957,
+      "sqn": -0.695,
+      "total_R": -9.014
     },
     "monte_carlo": {
-      "p5_esperanza": -0.153,
-      "prob_positiva": 0.285
+      "p5_esperanza": -0.143,
+      "prob_positiva": 0.175
     },
     "historico_completo": {
-      "n": 71,
-      "esperanza": 0.116,
-      "acierto": 0.577,
+      "n": 70,
+      "esperanza": 0.133,
+      "acierto": 0.586,
       "gana_med": 0.626,
-      "pierde_med": -0.581,
-      "pf": 1.473,
-      "max_dd": 5.103,
-      "sqn": 1.323,
-      "total_R": 8.244
+      "pierde_med": -0.565,
+      "pf": 1.566,
+      "max_dd": 4.061,
+      "sqn": 1.518,
+      "total_R": 9.286
     },
-    "trades_por_semana": 0.49,
+    "trades_por_semana": 0.48,
     "ventanas": [
       {
-        "entreno_hasta": "2024-11-29",
-        "prueba_hasta": "2025-02-27",
-        "esperanza_entreno": 0.242,
+        "entreno_hasta": "2024-12-06",
+        "prueba_hasta": "2025-03-06",
+        "esperanza_entreno": 0.229,
         "esperanza_prueba": -0.026,
         "trades_prueba": 15
       },
       {
-        "entreno_hasta": "2025-02-27",
-        "prueba_hasta": "2025-05-28",
-        "esperanza_entreno": 0.456,
-        "esperanza_prueba": -0.48,
-        "trades_prueba": 4
+        "entreno_hasta": "2025-03-06",
+        "prueba_hasta": "2025-06-04",
+        "esperanza_entreno": 0.162,
+        "esperanza_prueba": -0.142,
+        "trades_prueba": 20
       },
       {
-        "entreno_hasta": "2025-05-28",
-        "prueba_hasta": "2025-08-26",
-        "esperanza_entreno": 0.292,
-        "esperanza_prueba": 0.175,
-        "trades_prueba": 15
+        "entreno_hasta": "2025-06-04",
+        "prueba_hasta": "2025-09-02",
+        "esperanza_entreno": 0.235,
+        "esperanza_prueba": -0.1,
+        "trades_prueba": 40
       },
       {
-        "entreno_hasta": "2025-08-26",
-        "prueba_hasta": "2025-11-24",
-        "esperanza_entreno": 0.323,
-        "esperanza_prueba": -0.407,
+        "entreno_hasta": "2025-09-02",
+        "prueba_hasta": "2025-12-01",
+        "esperanza_entreno": 0.177,
+        "esperanza_prueba": 0.141,
+        "trades_prueba": 28
+      },
+      {
+        "entreno_hasta": "2025-12-01",
+        "prueba_hasta": "2026-02-27",
+        "esperanza_entreno": 0.189,
+        "esperanza_prueba": -0.14,
+        "trades_prueba": 24
+      },
+      {
+        "entreno_hasta": "2026-02-27",
+        "prueba_hasta": "2026-05-29",
+        "esperanza_entreno": 0.222,
+        "esperanza_prueba": 0.149,
         "trades_prueba": 10
       },
       {
-        "entreno_hasta": "2025-11-24",
-        "prueba_hasta": "2026-02-20",
-        "esperanza_entreno": 0.237,
-        "esperanza_prueba": -0.06,
-        "trades_prueba": 34
+        "entreno_hasta": "2026-05-29",
+        "prueba_hasta": "2026-08-28",
+        "esperanza_entreno": 0.51,
+        "esperanza_prueba": 0.244,
+        "trades_prueba": 10
       },
       {
-        "entreno_hasta": "2026-02-20",
-        "prueba_hasta": "2026-05-22",
-        "esperanza_entreno": 0.153,
-        "esperanza_prueba": 0.085,
-        "trades_prueba": 11
-      },
-      {
-        "entreno_hasta": "2026-05-22",
-        "prueba_hasta": "2026-08-21",
-        "esperanza_entreno": 0.261,
-        "esperanza_prueba": 0.046,
-        "trades_prueba": 9
-      },
-      {
-        "entreno_hasta": "2026-08-21",
-        "prueba_hasta": "2026-11-19",
-        "esperanza_entreno": 0.325,
-        "esperanza_prueba": 0.061,
-        "trades_prueba": 7
+        "entreno_hasta": "2026-08-28",
+        "prueba_hasta": "2026-11-26",
+        "esperanza_entreno": 0.214,
+        "esperanza_prueba": -0.225,
+        "trades_prueba": 28
       }
     ],
     "laboratorio": {
       "orb": {
-        "n": 154,
+        "n": 152,
+        "esperanza": -0.067,
+        "prob_positiva": 0.17
+      },
+      "inside": {
+        "n": 146,
+        "esperanza": 0.055,
+        "prob_positiva": 0.8
+      },
+      "cruce": {
+        "n": 172,
+        "esperanza": -0.125,
+        "prob_positiva": 0.04
+      },
+      "ruptura": {
+        "n": 209,
         "esperanza": -0.086,
         "prob_positiva": 0.06
       },
-      "inside": {
-        "n": 132,
-        "esperanza": -0.014,
-        "prob_positiva": 0.42
-      },
-      "ruptura": {
-        "n": 153,
-        "esperanza": -0.0,
-        "prob_positiva": 0.48
+      "rsi": {
+        "n": 26,
+        "esperanza": -0.168,
+        "prob_positiva": 0.17
       },
       "apoyo": {
-        "n": 238,
-        "esperanza": -0.082,
-        "prob_positiva": 0.05
-      },
-      "cruce": {
-        "n": 183,
-        "esperanza": -0.001,
-        "prob_positiva": 0.5
+        "n": 165,
+        "esperanza": -0.006,
+        "prob_positiva": 0.44
       },
       "macd": {
-        "n": 119,
-        "esperanza": 0.049,
-        "prob_positiva": 0.75
-      },
-      "rsi": {
-        "n": 31,
-        "esperanza": -0.424,
-        "prob_positiva": 0.01
+        "n": 135,
+        "esperanza": -0.03,
+        "prob_positiva": 0.31
       },
       "bollinger": {
-        "n": 47,
-        "esperanza": -0.158,
-        "prob_positiva": 0.08
+        "n": 52,
+        "esperanza": -0.289,
+        "prob_positiva": 0.01
       }
     },
     "degradada": false,
@@ -13754,6 +14156,23 @@
           "entrada": "macd"
         },
         "estado": "EN OBSERVACIÓN"
+      },
+      {
+        "fecha": "2026-12-20T20:53",
+        "params": {
+          "ema": 50,
+          "adx_min": 25,
+          "sl_atr": 2.5,
+          "tp_r": 1.5,
+          "sentido": "largos",
+          "ruptura_n": 10,
+          "rsi_nivel": 30,
+          "orb_hora": 15,
+          "max_velas": 10,
+          "franja": false,
+          "entrada": "macd"
+        },
+        "estado": "EN OBSERVACIÓN"
       }
     ],
     "reales": {
@@ -13820,7 +14239,7 @@
         "2026-07-01",
         "2026-07-03",
         "2026-07-08",
-        "2026-07-15",
+        "2026-07-14",
         "2026-08-10",
         "2026-08-13",
         "2026-08-14",
@@ -13892,18 +14311,18 @@
         5.91,
         4.86,
         4.93,
-        6.47,
-        7.93,
-        7.99,
-        9.41,
-        10.35,
-        10.91,
-        10.05,
-        10.34,
-        10.52,
-        10.74,
-        10.99,
-        10.88
+        4.89,
+        6.35,
+        6.41,
+        7.83,
+        8.77,
+        9.33,
+        8.47,
+        8.74,
+        8.92,
+        9.15,
+        9.4,
+        9.29
       ]
     }
   }
