@@ -1439,13 +1439,14 @@
       "entrada": "apoyo"
     },
     "clave": "(('adx_min', 0), ('ema', 50), ('entrada', 'apoyo'), ('franja', False), ('max_velas', 100), ('orb_hora', 15), ('rsi_nivel', 35), ('ruptura_n', 10), ('sentido', 'largos'), ('sl_atr', 2.5), ('tp_r', 0.5))",
-    "estado": "abierta",
+    "estado": "cerrada",
     "vela": "2026-12-24 12:00:00",
     "dir": "LARGO",
     "entrada": 207.1929931640625,
     "sl": 205.86248096642893,
     "tp": 207.8582492628793,
-    "dist_sl": 1.3305121976335692
+    "dist_sl": 1.3305121976335692,
+    "R": 0.477
   },
   {
     "activo": "EURJPY",
@@ -1464,13 +1465,14 @@
       "entrada": "apoyo"
     },
     "clave": "(('adx_min', 15), ('ema', 50), ('entrada', 'apoyo'), ('franja', False), ('max_velas', 10), ('orb_hora', 9), ('rsi_nivel', 35), ('ruptura_n', 10), ('sentido', 'ambos'), ('sl_atr', 1.5), ('tp_r', 0.75))",
-    "estado": "abierta",
+    "estado": "cerrada",
     "vela": "2026-12-25 04:00:00",
     "dir": "CORTO",
     "entrada": 173.01800537109375,
     "sl": 173.61428652197904,
     "tp": 172.57079450792978,
-    "dist_sl": 0.5962811508852811
+    "dist_sl": 0.5962811508852811,
+    "R": -1.034
   },
   {
     "activo": "ETHUSD",
@@ -1489,13 +1491,14 @@
       "entrada": "apoyo"
     },
     "clave": "(('adx_min', 20), ('ema', 200), ('entrada', 'apoyo'), ('franja', False), ('max_velas', 100), ('orb_hora', 9), ('rsi_nivel', 35), ('ruptura_n', 55), ('sentido', 'ambos'), ('sl_atr', 1.5), ('tp_r', 0.5))",
-    "estado": "abierta",
+    "estado": "cerrada",
     "vela": "2026-12-25 12:00:00",
     "dir": "CORTO",
     "entrada": 1573.489990234375,
     "sl": 1626.7333631636718,
     "tp": 1546.8683037697265,
-    "dist_sl": 53.243372929296875
+    "dist_sl": 53.243372929296875,
+    "R": 0.462
   },
   {
     "activo": "GBPJPY",
@@ -1514,12 +1517,63 @@
       "entrada": "apoyo"
     },
     "clave": "(('adx_min', 0), ('ema', 50), ('entrada', 'apoyo'), ('franja', False), ('max_velas', 100), ('orb_hora', 15), ('rsi_nivel', 35), ('ruptura_n', 10), ('sentido', 'largos'), ('sl_atr', 2.5), ('tp_r', 0.5))",
-    "estado": "abierta",
+    "estado": "cerrada",
     "vela": "2026-12-25 08:00:00",
     "dir": "LARGO",
     "entrada": 207.16099548339844,
     "sl": 205.69379745614958,
     "tp": 207.89459449702287,
-    "dist_sl": 1.4671980272488647
+    "dist_sl": 1.4671980272488647,
+    "R": 0.48
+  },
+  {
+    "activo": "XRPUSD",
+    "tf": "D1",
+    "params": {
+      "ema": 20,
+      "adx_min": 20,
+      "sl_atr": 1.5,
+      "tp_r": 0.75,
+      "sentido": "cortos",
+      "ruptura_n": 10,
+      "rsi_nivel": 40,
+      "orb_hora": 9,
+      "max_velas": 10,
+      "franja": false,
+      "entrada": "apoyo"
+    },
+    "clave": "(('adx_min', 20), ('ema', 20), ('entrada', 'apoyo'), ('franja', False), ('max_velas', 10), ('orb_hora', 9), ('rsi_nivel', 40), ('ruptura_n', 10), ('sentido', 'cortos'), ('sl_atr', 1.5), ('tp_r', 0.75))",
+    "estado": "abierta",
+    "vela": "2026-12-27 00:00:00",
+    "dir": "CORTO",
+    "entrada": 0.7892600297927856,
+    "sl": 0.8470453777502345,
+    "tp": 0.7459210188246991,
+    "dist_sl": 0.057785347957448815
+  },
+  {
+    "activo": "XRPUSD",
+    "tf": "H4",
+    "params": {
+      "ema": 200,
+      "adx_min": 0,
+      "sl_atr": 2.5,
+      "tp_r": 1.0,
+      "sentido": "cortos",
+      "ruptura_n": 55,
+      "rsi_nivel": 40,
+      "orb_hora": 9,
+      "max_velas": 20,
+      "franja": false,
+      "entrada": "inside"
+    },
+    "clave": "(('adx_min', 0), ('ema', 200), ('entrada', 'inside'), ('franja', False), ('max_velas', 20), ('orb_hora', 9), ('rsi_nivel', 40), ('ruptura_n', 55), ('sentido', 'cortos'), ('sl_atr', 2.5), ('tp_r', 1.0))",
+    "estado": "abierta",
+    "vela": "2026-12-28 12:00:00",
+    "dir": "CORTO",
+    "entrada": 0.7595999836921692,
+    "sl": 0.7918328864616831,
+    "tp": 0.7273670809226552,
+    "dist_sl": 0.03223290276951397
   }
 ]
