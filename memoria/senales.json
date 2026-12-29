@@ -1576,5 +1576,30 @@
     "sl": 0.7918328864616831,
     "tp": 0.7273670809226552,
     "dist_sl": 0.03223290276951397
+  },
+  {
+    "activo": "XRPUSD",
+    "tf": "H4",
+    "params": {
+      "ema": 200,
+      "adx_min": 0,
+      "sl_atr": 2.5,
+      "tp_r": 1.0,
+      "sentido": "cortos",
+      "ruptura_n": 55,
+      "rsi_nivel": 40,
+      "orb_hora": 9,
+      "max_velas": 20,
+      "franja": false,
+      "entrada": "inside"
+    },
+    "clave": "(('adx_min', 0), ('ema', 200), ('entrada', 'inside'), ('franja', False), ('max_velas', 20), ('orb_hora', 9), ('rsi_nivel', 40), ('ruptura_n', 55), ('sentido', 'cortos'), ('sl_atr', 2.5), ('tp_r', 1.0))",
+    "estado": "abierta",
+    "vela": "2026-12-29 04:00:00",
+    "dir": "CORTO",
+    "entrada": 0.7590000033378601,
+    "sl": 0.7903729673107674,
+    "tp": 0.7276270393649528,
+    "dist_sl": 0.03137296397290739
   }
 ]
