@@ -1388,13 +1388,14 @@
       "entrada": "ruptura"
     },
     "clave": "(('adx_min', 20), ('ema', 50), ('entrada', 'ruptura'), ('franja', False), ('max_velas', 10), ('orb_hora', 15), ('rsi_nivel', 30), ('ruptura_n', 10), ('sentido', 'largos'), ('sl_atr', 1.5), ('tp_r', 0.5))",
-    "estado": "abierta",
+    "estado": "cerrada",
     "vela": "2026-12-21 00:00:00",
     "dir": "LARGO",
     "entrada": 27897.916015625,
     "sl": 26853.214104892057,
     "tp": 28420.26697099147,
-    "dist_sl": 1044.701910732943
+    "dist_sl": 1044.701910732943,
+    "R": 0.499
   },
   {
     "activo": "EURJPY",
