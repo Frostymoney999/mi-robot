@@ -1570,13 +1570,14 @@
       "entrada": "inside"
     },
     "clave": "(('adx_min', 0), ('ema', 200), ('entrada', 'inside'), ('franja', False), ('max_velas', 20), ('orb_hora', 9), ('rsi_nivel', 40), ('ruptura_n', 55), ('sentido', 'cortos'), ('sl_atr', 2.5), ('tp_r', 1.0))",
-    "estado": "abierta",
+    "estado": "cerrada",
     "vela": "2026-12-28 12:00:00",
     "dir": "CORTO",
     "entrada": 0.7595999836921692,
     "sl": 0.7918328864616831,
     "tp": 0.7273670809226552,
-    "dist_sl": 0.03223290276951397
+    "dist_sl": 0.03223290276951397,
+    "R": 0.549
   },
   {
     "activo": "XRPUSD",
@@ -1678,5 +1679,30 @@
     "sl": 27347.50927229722,
     "tp": 26940.905155152086,
     "dist_sl": 232.34520979721964
+  },
+  {
+    "activo": "EURUSD",
+    "tf": "D1",
+    "params": {
+      "ema": 20,
+      "adx_min": 0,
+      "sl_atr": 2.5,
+      "tp_r": 0.5,
+      "sentido": "ambos",
+      "ruptura_n": 10,
+      "rsi_nivel": 40,
+      "orb_hora": 9,
+      "max_velas": 50,
+      "franja": false,
+      "entrada": "macd"
+    },
+    "clave": "(('adx_min', 0), ('ema', 20), ('entrada', 'macd'), ('franja', False), ('max_velas', 50), ('orb_hora', 9), ('rsi_nivel', 40), ('ruptura_n', 10), ('sentido', 'ambos'), ('sl_atr', 2.5), ('tp_r', 0.5))",
+    "estado": "abierta",
+    "vela": "2026-12-31 00:00:00",
+    "dir": "CORTO",
+    "entrada": 1.059714913368225,
+    "sl": 1.0764748002309499,
+    "tp": 1.0513349699368628,
+    "dist_sl": 0.01675988686272473
   }
 ]
